@@ -77,7 +77,9 @@ const OH = (() => {
     <div class="item">${icon(i, 'icon')}<div><h3>${nameLink(i)}</h3><p>${esc(i.desc_th)}</p></div></div>`).join('');
 
   // Popup เพิ่ม Build: ส่งงานให้ tools/local_server.py ในเครื่อง (เปิดด้วย Add_Build_OHM.cmd) แล้วเซิร์ฟเวอร์ push ขึ้น GitHub เอง
-  const API = 'http://127.0.0.1:8765/api';
+  // ปุ่มแสดงเฉพาะเว็บที่เปิดจากเซิร์ฟเวอร์นั้น เว็บบน GitHub Pages ไม่มีปุ่ม
+  const API = '/api';
+  const CAN_ADD = ['127.0.0.1', 'localhost'].includes(location.hostname) && location.port === '8765';
   ['oh-gh-token', 'oh-last-issue'].forEach((k) => localStorage.removeItem(k)); // ล้าง token ของ popup รุ่นเก่า
 
   const videoId = (text) => {
@@ -93,7 +95,7 @@ const OH = (() => {
   async function api(path, options) {
     let r;
     try { r = await fetch(API + path, { cache: 'no-store', ...options }); }
-    catch { throw new Error('ติดต่อเครื่องไม่ได้ เปิด Add_Build_OHM.cmd ก่อน และกดอนุญาตถ้าเบราว์เซอร์ถามเรื่องเข้าถึงเครือข่ายในเครื่อง'); }
+    catch { throw new Error('ติดต่อเครื่องไม่ได้ เปิด Add_Build_OHM.cmd ก่อน'); }
     const data = await r.json();
     if (!r.ok) throw new Error(data.error || `เซิร์ฟเวอร์ตอบกลับ ${r.status}`);
     return data;
@@ -176,13 +178,13 @@ const OH = (() => {
     el.innerHTML = `
       <details>
         <summary>เมนู Build</summary>
-        <button type="button" class="btn add">+ เพิ่ม Build</button>
+        ${CAN_ADD ? '<button type="button" class="btn add">+ เพิ่ม Build</button>' : ''}
         <nav aria-label="รายการ Build">
           <a class="side-link" href="./"${current ? '' : ' aria-current="page"'}>คลัง Build</a>
           <ul class="side-sub"><li class="muted small">กำลังโหลด...</li></ul>
         </nav>
       </details>`;
-    el.querySelector('.add').addEventListener('click', addDialog());
+    if (CAN_ADD) el.querySelector('.add').addEventListener('click', addDialog());
     const wide = matchMedia('(min-width: 901px)');
     const sync = () => { el.querySelector('details').open = wide.matches; };
     sync();

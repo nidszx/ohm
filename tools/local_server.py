@@ -25,7 +25,7 @@ BUILDS = ROOT / 'data' / 'builds'
 ITEMS = ROOT / 'assets' / 'img' / 'items'
 PORT = 8765
 LOCAL = {f'127.0.0.1:{PORT}', f'localhost:{PORT}'}
-ORIGINS = {'https://nidszx.github.io'} | {f'http://{h}' for h in LOCAL}
+ORIGINS = {f'http://{h}' for h in LOCAL}
 SITE = 'https://nidszx.github.io/ohm'
 REQUIRED = ['id', 'title', 'youtube', 'source_title', 'author', 'author_url', 'tags', 'summary_th',
             'sources', 'primary', 'armor', 'set_effects_th', 'deviation', 'cradle', 'food']
@@ -289,16 +289,8 @@ class Handler(SimpleHTTPRequestHandler):
         self.send_header('Content-Type', 'application/json; charset=utf-8')
         self.send_header('Content-Length', str(len(body)))
         self.send_header('Cache-Control', 'no-store')
-        if self.headers.get('Origin') in ORIGINS:
-            self.send_header('Access-Control-Allow-Origin', self.headers['Origin'])
-            self.send_header('Vary', 'Origin')
-            self.send_header('Access-Control-Allow-Headers', 'Content-Type')
-            self.send_header('Access-Control-Allow-Private-Network', 'true')
         self.end_headers()
         self.wfile.write(body)
-
-    def do_OPTIONS(self):
-        self.reply(200 if self.allowed() else 403)
 
     def do_HEAD(self):
         self.reply(405)
@@ -314,7 +306,7 @@ class Handler(SimpleHTTPRequestHandler):
         return super().do_GET()
 
     def do_POST(self):
-        # ต้องมี Origin ที่อนุญาตและเป็น JSON เพื่อบังคับให้เบราว์เซอร์ทำ preflight
+        # รับเฉพาะหน้าเว็บของเซิร์ฟเวอร์นี้ และต้องเป็น JSON
         if not self.allowed() or not self.headers.get('Origin') or self.headers.get('Content-Type') != 'application/json':
             return self.reply(403, {'error': 'ไม่อนุญาต'})
         if self.path != '/api/builds':
