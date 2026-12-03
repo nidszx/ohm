@@ -27,26 +27,31 @@ const OH = (() => {
 
   const weapon = (w) => {
     if (!w) return '<p class="muted">—</p>';
+    // ซ้าย: อาวุธ / ขวา: Mod + คำอธิบาย Mod / ล่าง: Accessory
+    const mods = (w.mods || []).map((m) => `
+      <div class="mod-card">${icon(m, 'icon md')}<div>
+        <h4>${nameLink(m)}</h4>
+        ${m.variant ? `<div class="muted small">${esc(m.variant)}</div>` : ''}
+        <p class="small">${esc(m.desc_th)}</p></div></div>`).join('');
     const acc = (w.accessories || []).map((a) => `
-      <li>${icon(a, 'icon sm')}<div><span class="slot">${esc(a.slot)}</span> ${nameLink(a)}
-      ${a.desc_th ? `<div class="muted small">${esc(a.desc_th)}</div>` : ''}</div></li>`).join('');
-    const modNames = (w.mods || []).map((m) => `<div class="cell-item">${icon(m, 'icon sm')}${nameLink(m)}</div>`).join('') || '—';
-    const modDesc = (w.mods || []).map((m) => `<p><b>${esc(m.name)}</b>: ${esc(m.desc_th)}</p>`).join('') || '—';
+      <div class="acc-card">${icon(a, 'icon md')}<div>
+        <div class="slot">${esc(a.slot)}</div>
+        <div>${nameLink(a)}</div>
+        ${a.desc_th ? `<div class="muted small">${esc(a.desc_th)}</div>` : ''}</div></div>`).join('');
     return `
-      <div class="weapon-head">${icon(w, 'icon lg')}<div>
-        <h3>${nameLink(w)}</h3>
-        <p>${esc(w.desc_th)}</p>
-        ${w.calibration_th ? `<p class="pill">${esc(w.calibration_th)}</p>` : ''}
-      </div></div>
-      <div class="table-wrap"><table>
-        <thead><tr><th>อาวุธ</th><th>Accessory</th><th>Mod</th><th>คำอธิบาย Mod</th></tr></thead>
-        <tbody><tr>
-          <td>${esc(w.name)}</td>
-          <td>${acc ? `<ul class="acc">${acc}</ul>` : '—'}</td>
-          <td>${modNames}</td>
-          <td>${modDesc}</td>
-        </tr></tbody>
-      </table></div>`;
+      <div class="weapon-grid">
+        <div class="weapon-main">
+          ${icon(w, 'icon lg')}
+          <h3>${nameLink(w)}</h3>
+          <p>${esc(w.desc_th)}</p>
+          ${w.calibration_th ? `<p class="pill">${esc(w.calibration_th)}</p>` : ''}
+        </div>
+        <div class="weapon-mods">
+          <div class="label">Mod</div>
+          ${mods || '<p class="muted">—</p>'}
+        </div>
+      </div>
+      ${acc ? `<div class="label">Accessory</div><div class="acc-grid">${acc}</div>` : ''}`;
   };
 
   const armor = (b) => {
