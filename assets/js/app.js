@@ -76,6 +76,35 @@ const OH = (() => {
   const itemList = (items) => (items || []).map((i) => `
     <div class="item">${icon(i, 'icon')}<div><h3>${nameLink(i)}</h3><p>${esc(i.desc_th)}</p></div></div>`).join('');
 
+  // เมนูซ้าย: ปุ่มเพิ่ม Build + รายการ Build ทั้งหมดเป็นเมนูย่อย (จอเล็กพับเก็บได้)
+  const ADD_URL = 'https://github.com/nidszx/ohm/issues/new?template=new-build.yml';
+  async function renderSidebar() {
+    const el = document.getElementById('sidebar');
+    const current = new URLSearchParams(location.search).get('id');
+    el.innerHTML = `
+      <details>
+        <summary>เมนู Build</summary>
+        <a class="btn add" href="${ADD_URL}" target="_blank" rel="noopener">+ เพิ่ม Build</a>
+        <nav aria-label="รายการ Build">
+          <a class="side-link" href="./"${current ? '' : ' aria-current="page"'}>คลัง Build</a>
+          <ul class="side-sub"><li class="muted small">กำลังโหลด...</li></ul>
+        </nav>
+      </details>`;
+    const wide = matchMedia('(min-width: 901px)');
+    const sync = () => { el.querySelector('details').open = wide.matches; };
+    sync();
+    wide.addEventListener('change', sync);
+    const ul = el.querySelector('.side-sub');
+    try {
+      const ids = await getJSON('data/builds/index.json');
+      const builds = await Promise.all(ids.map((id) => getJSON(`data/builds/${id}.json`)));
+      ul.innerHTML = builds.map((b) => `
+        <li><a class="side-link" href="build.html?id=${encodeURIComponent(b.id)}"${b.id === current ? ' aria-current="page"' : ''}>${esc(b.title)}</a></li>`).join('');
+    } catch {
+      ul.innerHTML = '<li class="muted small">โหลดรายการไม่สำเร็จ</li>';
+    }
+  }
+
   async function renderIndex() {
     const list = document.getElementById('list');
     try {
@@ -148,5 +177,5 @@ const OH = (() => {
     });
   }
 
-  return { renderIndex, renderBuild };
+  return { renderSidebar, renderIndex, renderBuild };
 })();

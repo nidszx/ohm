@@ -27,7 +27,7 @@
       {
         "slot": "Muzzle",
         "name": "Extended Brake",
-        "image": "",
+        "image": "assets/img/items/extended-brake.webp",
         "wiki": "https://wikily.gg/once-human/items/16200540/",
         "desc_th": "Bullet Velocity +10%, Accuracy +22% ใช้กับ ACS12, S870, ไรเฟิลจู่โจม และ LMG"
       },
@@ -78,7 +78,7 @@
   },
   "secondary": {
     "name": "AWS.338 - Bullseye",
-    "image": "",
+    "image": "assets/img/items/aws-338-bullseye.webp",
     "wiki": "https://wikily.gg/once-human/items/10521499",
     "desc_th": "สไนเปอร์ไรเฟิล ฟีเจอร์ The Bull's Eye: มาร์กเป้าหมายและทำให้ติดสถานะ Vulnerability (ใช้คู่กับ Cradle Marked Strike) ส่วนอาวุธระยะประชิดแนะนำ Kukri เพื่อดาเมจสูงสุด",
     "calibration_th": "Calibration: Rapid Shot Style + Weakspot DMG (Bolt-pulling Speed +50%, Post-Fire Delay -50%, Reload Efficiency +15%, Attack -10%)",
@@ -106,7 +106,7 @@
     {
       "slot": "Mask",
       "name": "Bastille Mask",
-      "image": "",
+      "image": "assets/img/items/bastille-mask.webp",
       "wiki": "https://wikily.gg/once-human/items/26001205/",
       "mod": {
         "name": "Pinpoint Strike",
@@ -166,7 +166,7 @@
     {
       "slot": "Shoes",
       "name": "Dark Resonance Shoes",
-      "image": "",
+      "image": "assets/img/items/dark-resonance-shoes.webp",
       "wiki": "https://wikily.gg/once-human/items/24003805/",
       "mod": {
         "name": "Rush Hour",
@@ -203,49 +203,49 @@
     "items": [
       {
         "name": "Light Weapon Mastery",
-        "image": "",
+        "image": "assets/img/items/cradle-light-weapon-mastery.webp",
         "wiki": "",
         "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
       },
       {
         "name": "Tactical Combo",
-        "image": "",
+        "image": "assets/img/items/cradle-tactical-combo.webp",
         "wiki": "",
         "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด"
       },
       {
         "name": "Status Enhancement",
-        "image": "",
+        "image": "assets/img/items/cradle-status-enhancement.webp",
         "wiki": "",
         "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot"
       },
       {
         "name": "Deviant Energy Defense",
-        "image": "",
+        "image": "assets/img/items/cradle-deviant-energy-defense.webp",
         "wiki": "",
         "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)"
       },
       {
         "name": "Shield Protection",
-        "image": "",
+        "image": "assets/img/items/cradle-shield-protection.webp",
         "wiki": "",
         "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%"
       },
       {
         "name": "Elemental Sense",
-        "image": "",
+        "image": "assets/img/items/cradle-elemental-sense.webp",
         "wiki": "",
         "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที"
       },
       {
         "name": "Marked Strike",
-        "image": "",
+        "image": "assets/img/items/cradle-marked-strike.webp",
         "wiki": "",
         "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye"
       },
       {
         "name": "Explosives Bonus",
-        "image": "",
+        "image": "assets/img/items/cradle-explosives-bonus.webp",
         "wiki": "",
         "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
       }
@@ -257,13 +257,13 @@
     "items": [
       {
         "name": "Layered Galaxy",
-        "image": "",
+        "image": "assets/img/items/layered-galaxy.webp",
         "wiki": "https://wikily.gg/once-human/items/30110389",
         "desc_th": "บัฟ Sweet Layers: Elemental DMG +41% ขณะลอยอยู่กลางอากาศ นาน 30 นาที"
       },
       {
         "name": "Bone-in Deviated Sausage",
-        "image": "",
+        "image": "assets/img/items/bone-in-deviated-sausage.webp",
         "wiki": "https://wikily.gg/once-human/items/30110324",
         "desc_th": "บัฟ Boss Scourge: ดาเมจต่อบอส +20% นาน 30 นาที"
       },
@@ -275,13 +275,13 @@
       },
       {
         "name": "Stardust Mushroom Soup",
-        "image": "",
+        "image": "assets/img/items/stardust-mushroom-soup.webp",
         "wiki": "https://wikily.gg/once-human/items/30110313",
         "desc_th": "บัฟ Inexhaustible Stamina: Max Stamina +27% และความเร็วฟื้น Stamina +41% นาน 30 นาที"
       },
       {
         "name": "Crumbly Bread",
-        "image": "",
+        "image": "assets/img/items/crumbly-bread.webp",
         "wiki": "https://wikily.gg/once-human/items/30110345",
         "desc_th": "บัฟ Weapon Pro: Weapon DMG +34% นาน 30 นาที (แสดงในคลิปแวบเดียว)"
       }
