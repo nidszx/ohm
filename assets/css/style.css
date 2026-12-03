@@ -129,6 +129,10 @@ ul.bullets { margin: .3rem 0; padding-left: 1.2rem; }
 .add-dialog::backdrop { background: rgba(0,0,0,.65); }
 .add-dialog label { display: block; margin: 12px 0; font-weight: 600; font-size: .9rem; }
 .add-dialog input, .add-dialog textarea { display: block; width: 100%; margin-top: 4px; padding: 9px 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; font-weight: 400; resize: vertical; }
+.add-progress { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.add-progress progress { flex: 1; height: 12px; accent-color: var(--accent); }
+.add-progress b { min-width: 3em; text-align: right; color: var(--accent); }
+.add-progress.failed { opacity: .5; }
 .add-status { min-height: 1.6em; font-size: .9rem; }
 .add-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 8px; }
 [hidden] { display: none !important; }

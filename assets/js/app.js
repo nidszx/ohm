@@ -76,12 +76,9 @@ const OH = (() => {
   const itemList = (items) => (items || []).map((i) => `
     <div class="item">${icon(i, 'icon')}<div><h3>${nameLink(i)}</h3><p>${esc(i.desc_th)}</p></div></div>`).join('');
 
-  // Popup เพิ่ม Build: สร้าง issue ผ่าน GitHub API ให้ workflow add-build.yml ทำงานต่อ
-  // token เก็บใน localStorage ของเบราว์เซอร์นี้เท่านั้น ห้ามใส่ลงไฟล์ใน repo
-  const API = 'https://api.github.com/repos/nidszx/ohm/issues';
-  const TOKEN_KEY = 'oh-gh-token';
-  const ISSUE_KEY = 'oh-last-issue';
-  const TOKEN_URL = 'https://github.com/settings/personal-access-tokens/new?name=ohm-add-build&target_name=nidszx&issues=write&expires_in=90';
+  // Popup เพิ่ม Build: ส่งงานให้ tools/local_server.py ในเครื่อง (เปิดด้วย start-local.cmd) แล้วเซิร์ฟเวอร์ push ขึ้น GitHub เอง
+  const API = 'http://127.0.0.1:8765/api';
+  ['oh-gh-token', 'oh-last-issue'].forEach((k) => localStorage.removeItem(k)); // ล้าง token ของ popup รุ่นเก่า
 
   const videoId = (text) => {
     try {
@@ -93,19 +90,13 @@ const OH = (() => {
     } catch { return ''; }
   };
 
-  async function gh(path, options = {}) {
-    const r = await fetch(API + path, {
-      ...options,
-      cache: 'no-store',
-      headers: { Accept: 'application/vnd.github+json', Authorization: `Bearer ${localStorage.getItem(TOKEN_KEY)}` },
-    });
-    if (r.ok) return r.json();
-    if (r.status === 401) {
-      localStorage.removeItem(TOKEN_KEY);
-      throw new Error('Token ไม่ถูกต้องหรือหมดอายุ ใส่ใหม่อีกครั้ง');
-    }
-    if (r.status === 403 || r.status === 404) throw new Error('Token ไม่มีสิทธิ์ ต้องเลือก repo ohm และให้ Issues: Read and write');
-    throw new Error(`GitHub ตอบกลับ ${r.status}`);
+  async function api(path, options) {
+    let r;
+    try { r = await fetch(API + path, { cache: 'no-store', ...options }); }
+    catch { throw new Error('ติดต่อเครื่องไม่ได้ เปิด start-local.cmd ก่อน และกดอนุญาตถ้าเบราว์เซอร์ถามเรื่องเข้าถึงเครือข่ายในเครื่อง'); }
+    const data = await r.json();
+    if (!r.ok) throw new Error(data.error || `เซิร์ฟเวอร์ตอบกลับ ${r.status}`);
+    return data;
   }
 
   function addDialog() {
@@ -119,18 +110,10 @@ const OH = (() => {
           <input name="url" type="url" required placeholder="https://www.youtube.com/watch?v=..."></label>
         <label>หมายเหตุ (ไม่บังคับ)
           <textarea name="notes" rows="3" placeholder="เช่น ชื่อ Deviation / Cradle ที่เห็นในคลิป"></textarea></label>
-        <div data-token>
-          <label>GitHub token (ใส่ครั้งเดียว)
-            <input name="token" type="password" autocomplete="off" spellcheck="false" placeholder="github_pat_..."></label>
-          <p class="muted small"><a href="${TOKEN_URL}" target="_blank" rel="noopener">สร้าง token</a>
-            เลือก Only select repositories เป็น <b>ohm</b> และสิทธิ์ Issues: Read and write เท่านั้น
-            token เก็บในเบราว์เซอร์นี้ อย่าใช้บนเครื่องสาธารณะ</p>
-        </div>
+        <p class="muted small">สร้างบนเครื่องนี้ ต้องเปิด start-local.cmd ค้างไว้จนเสร็จ ปิด popup ได้</p>
+        <div class="add-progress" hidden><progress max="100" value="0" aria-label="ความคืบหน้า"></progress><b></b></div>
         <p class="add-status" role="status"></p>
-        <div class="add-actions">
-          <button type="button" class="btn ghost" data-forget>ลบ token</button>
-          <button class="btn" data-send>สร้าง Build</button>
-        </div>
+        <div class="add-actions"><button class="btn" data-send>สร้าง Build</button></div>
       </form>`;
     document.body.append(d);
     const form = d.querySelector('form');
@@ -138,79 +121,52 @@ const OH = (() => {
     const send = d.querySelector('[data-send]');
     let timer;
 
-    const syncToken = () => {
-      const has = !!localStorage.getItem(TOKEN_KEY);
-      d.querySelector('[data-token]').hidden = has;
-      d.querySelector('[data-forget]').hidden = !has;
-      form.token.required = !has;
-    };
+    const bar = d.querySelector('.add-progress');
 
-    // ติดตามผลของ issue ล่าสุดจากคอมเมนต์ของ workflow ระหว่างที่ popup เปิดอยู่
+    const show = (s) => {
+      bar.hidden = s.state === 'idle';
+      bar.classList.toggle('failed', s.state === 'error');
+      bar.querySelector('progress').value = s.percent || 0;
+      bar.querySelector('b').textContent = `${s.percent || 0}%`;
+      send.disabled = s.state === 'running';
+      if (s.state === 'running') status.textContent = `${s.video}: ${s.message}...`;
+      else if (s.state === 'done') status.innerHTML = `เสร็จแล้ว: <a href="build.html?id=${encodeURIComponent(s.id)}">เปิด Build</a> (เว็บบน GitHub อาจใช้เวลาอัปเดต 1-2 นาที)`;
+      else if (s.state === 'error') status.textContent = `ไม่สำเร็จ: ${s.message}`;
+    };
     async function poll() {
       clearTimeout(timer);
-      const n = localStorage.getItem(ISSUE_KEY);
-      if (!n || !localStorage.getItem(TOKEN_KEY)) return;
-      const link = `<a href="https://github.com/nidszx/ohm/issues/${encodeURIComponent(n)}" target="_blank" rel="noopener">คำขอ #${esc(n)}</a>`;
       try {
-        const [issue, comments] = await Promise.all([gh(`/${n}`), gh(`/${n}/comments?per_page=100`)]);
-        const last = comments.filter((c) => c.user?.login === 'github-actions[bot]').pop()?.body || '';
-        const id = last.match(/build\.html\?id=([a-z0-9-]+)/)?.[1];
-        if (id) {
-          status.innerHTML = `${link} เสร็จแล้ว: <a href="build.html?id=${id}">เปิด Build</a> (เว็บอาจใช้เวลาอัปเดต 1-2 นาที)`;
-          return;
-        }
-        if (last || issue.state === 'closed') {
-          status.innerHTML = `${link} ${last ? esc(last) : 'ถูกปิดแล้ว'}`;
-          return;
-        }
-        status.innerHTML = `${link} กำลังสร้าง ปิดหน้านี้ได้ ระบบทำงานต่อเอง`;
+        const s = await api('/status');
+        show(s);
+        if (d.open && s.state === 'running') timer = setTimeout(poll, 3000);
       } catch (e) {
-        status.innerHTML = `${link} เช็คสถานะไม่ได้: ${esc(e.message)}`;
-        syncToken();
-        return;
+        send.disabled = false;
+        status.textContent = e.message;
       }
-      if (d.open) timer = setTimeout(poll, 20000);
     }
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const id = videoId(form.url.value);
-      if (!id) { status.textContent = 'ลิงก์ YouTube ไม่ถูกต้อง'; form.url.focus(); return; }
-      clearTimeout(timer);
+      const video = videoId(form.url.value);
+      if (!video) { status.textContent = 'ลิงก์ YouTube ไม่ถูกต้อง'; form.url.focus(); return; }
       send.disabled = true;
       status.textContent = 'กำลังส่ง...';
       try {
-        if (form.token.value.trim()) localStorage.setItem(TOKEN_KEY, form.token.value.trim());
-        const notes = form.notes.value.trim();
-        const issue = await gh('', {
+        show(await api('/builds', {
           method: 'POST',
-          body: JSON.stringify({
-            title: `[Build] ${id}`,
-            body: `### ลิงก์ YouTube\n\nhttps://www.youtube.com/watch?v=${id}\n\n### หมายเหตุเพิ่มเติม (ไม่บังคับ)\n\n${notes || '_No response_'}`,
-          }),
-        });
-        localStorage.setItem(ISSUE_KEY, issue.number);
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ video, notes: form.notes.value.trim() }),
+        }));
         form.reset();
-        status.textContent = 'ส่งแล้ว';
-        poll();
+        timer = setTimeout(poll, 1500);
       } catch (err) {
-        // token ที่ใช้ไม่ได้ไม่ต้องจำไว้
-        if (form.token.value) localStorage.removeItem(TOKEN_KEY);
-        status.textContent = `ส่งไม่สำเร็จ: ${err.message}`;
-      } finally {
         send.disabled = false;
-        syncToken();
+        status.textContent = err.message;
       }
     });
     d.querySelector('[data-close]').addEventListener('click', () => d.close());
-    d.querySelector('[data-forget]').addEventListener('click', () => {
-      localStorage.removeItem(TOKEN_KEY);
-      clearTimeout(timer);
-      status.textContent = 'ลบ token ออกจากเบราว์เซอร์แล้ว';
-      syncToken();
-    });
     d.addEventListener('close', () => clearTimeout(timer));
-    return () => { status.textContent = ''; syncToken(); d.showModal(); form.url.focus(); poll(); };
+    return () => { status.textContent = ''; d.showModal(); form.url.focus(); poll(); };
   }
 
   // เมนูซ้าย: ปุ่มเพิ่ม Build + รายการ Build ทั้งหมดเป็นเมนูย่อย (จอเล็กพับเก็บได้)
