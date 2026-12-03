@@ -1,0 +1,464 @@
+{
+  "id": "sks-pathfinder-frost-vortex-low-hp",
+  "title": "SKS Pathfinder Weakspot + Frost Vortex — Low HP + Shield (ทางเลือกแทน SN700)",
+  "youtube": "ANkUzO3F43E",
+  "source_title": "SKS – THE BEST SN700 ALTERNATIVE? | Once Human",
+  "author": "Notlsane",
+  "author_url": "https://www.youtube.com/@Notlsane",
+  "tags": [
+    "Frost Vortex",
+    "Weakspot",
+    "Low HP",
+    "Shield",
+    "PvE",
+    "Sniper"
+  ],
+  "added": "2026-12-03",
+  "summary_th": "บิลด์ SKS - Pathfinder เน้น Weakspot DMG และ Frost Vortex DMG ผู้ทำคลิปเสนอเป็นทางเลือกแทน SN700 ใช้ได้ทั้งโซโล่และเล่นเป็นกลุ่ม ใส่ Savior 3 ชิ้น + Renegade 2 ชิ้น และ Key Armor Snowdrift Top ที่ช่วยเก็บชาร์จจาก Deviant Particles ใช้ AWS.338 - Bullseye เป็นอาวุธรองเพื่อติด Vulnerability และเก็บ Weakspot DMG เปิดด้วย Kukri และใช้ Voodoo Doll - Starfall Inversion มีพรีเซ็ตเสริมเพิ่ม Magazine Capacity ให้ได้กระสุนเกิน 50 นัด ค่าสถานะในคลิป (ขณะถือ SKS): Attack 1202, Fire Rate 257, Magazine Capacity 22, Psi Intensity 930, Max HP 16271",
+  "sources": [
+    "https://www.youtube.com/watch?v=ANkUzO3F43E",
+    "https://wikily.gg/once-human",
+    "https://www.oncehuman.game/news/update/20250110/40780_1205980.html"
+  ],
+  "primary": {
+    "name": "SKS - Pathfinder",
+    "image": "assets/img/items/sks-pathfinder.webp",
+    "wiki": "https://wikily.gg/once-human/items/10551405/",
+    "desc_th": "ยิงโดนทริกเกอร์ Frost Vortex (คูลดาวน์ 5 วินาที ทุกครั้งที่ยิงโดนลดลง 1 วินาที) และมีโอกาส 60% สร้าง Deviant Particles เก็บแล้วเข้าสถานะชาร์จ (สแตคชาร์จสูงสุด +10) ใช้ชาร์จเพื่อยิง Ice Spike ทะลุเป้าหมาย สร้าง Frost Elemental Status DMG 110% ของ Attack โดยได้รับโบนัส Frost Vortex DMG ด้วย (ทำดาเมจ 20% ต่อ Meta-Human) ได้ Frost Elemental DMG +30% และหลังยิงชาร์จได้ Frost Elemental DMG +8% นาน 15 วินาที ซ้อนได้สูงสุด 3 ครั้ง (ข้อมูลเอฟเฟกต์จาก wikily)",
+    "calibration_th": "Calibration: Frugal Style + Weakspot DMG (ยิงพลาดแล้วเติมกระสุน 1 นัดอัตโนมัติ และนัดถัดไปที่ยิงโดนได้ Attack +15%) ควรเลือกชิ้นที่มีค่า Attack สูงด้วย เพราะดาเมจของ SKS สเกลกับ Attack",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่แสดงชื่อ (นาที 2:04)",
+        "timestamp": 124
+      },
+      {
+        "slot": "Optic",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเห็นเฉพาะไอคอนที่ติดตั้ง ไม่แสดงชื่อ (นาที 2:04)",
+        "timestamp": 124
+      },
+      {
+        "slot": "Tactical",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่แสดงชื่อ (นาที 2:04)",
+        "timestamp": 124
+      },
+      {
+        "slot": "Magazine",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเห็นเฉพาะไอคอนที่ติดตั้ง ไม่แสดงชื่อ (นาที 2:06)",
+        "timestamp": 126
+      },
+      {
+        "slot": "Ammo",
+        "name": "Sniper Rifle AP Ammo",
+        "image": "assets/img/items/sniper-rifle-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150334/",
+        "desc_th": "กระสุนเจาะเกราะสำหรับสไนเปอร์ไรเฟิล"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Cryo Catalyst",
+        "image": "assets/img/items/cryo-catalyst.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19404035",
+        "variant": "Frost Vortex (Flash)",
+        "desc_th": "Frost Vortex DMG +10% และหลังทริกเกอร์ ice construct (Ice Spike, Ice Missile, Ice Crystal, Ice Shard, Ice Spear) ได้ Frost Vortex DMG +5% นาน 6 วินาที (Flash Effect: Frost Vortex DMG +5%) ค่าเสริม: Frost Vortex DMG +6%, Frost Vortex Duration +15%, Frost DMG +6% และ DMG Boost ทั้งหมด +3% — ผู้ทำคลิปบอกว่าใช้เวอร์ชัน exclusive หรือเวอร์ชันปกติก็ได้ ต่างกันเพียง 3.4%"
+      }
+    ],
+    "timestamp": 109
+  },
+  "secondary": {
+    "name": "AWS.338 - Bullseye",
+    "image": "assets/img/items/aws-338-bullseye.webp",
+    "wiki": "https://wikily.gg/once-human/items/10521499",
+    "desc_th": "ยิงโดน Weakspot มีโอกาส 70% ติด The Bull's Eye และนัดแรกที่ยิงโดนหลังสลับอาวุธจะติด The Bull's Eye (มาร์กเป้าหมายและทำให้ติด Vulnerability) ยิงโดนได้ Weakspot DMG +25% นาน 10 วินาที ซ้อนได้ 4 สแตค สลับอาวุธแล้วสแตคหายไปครึ่งหนึ่ง (ข้อมูลเอฟเฟกต์จาก wikily) — วิธีใช้ในคลิป: ยิง 4 นัดแล้วสลับไป SKS จะเหลือ Weakspot DMG +50% ชื่อปืนบนหน้าจอคือ \"Flugergehaimer\" แต่ผู้พากย์เรียกว่า AWS Bullseye และฟีเจอร์ตรงกัน — อาวุธระยะประชิดคือ Kukri [Light-striker Style]: กำจัดเป้าหมายแล้วอาวุธทุกชิ้นได้ Attack +30% และ Crit Rate +15% นาน 10 วินาที ถ้ากำจัดด้วยการโจมตีหนักได้ Psi Intensity +20% และฟื้น HP 200% ของ Psi Intensity",
+    "calibration_th": "Calibration: Rapid Shot Style (Bolt-pulling Speed +50%, Post-Fire Delay -50%, Reload Efficiency +15%, Attack -10%)",
+    "accessories": [
+      {
+        "slot": "Ammo",
+        "name": "Sniper Rifle AP Ammo",
+        "image": "assets/img/items/sniper-rifle-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150334/",
+        "desc_th": "กระสุนเจาะเกราะสำหรับสไนเปอร์ไรเฟิล"
+      },
+      {
+        "slot": "Muzzle / Optic / Tactical / Magazine",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่แสดงชื่ออุปกรณ์ช่องอื่น (นาที 2:08)",
+        "timestamp": 128
+      }
+    ],
+    "mods": [
+      {
+        "name": "Vulnerability Amplifier",
+        "image": "assets/img/items/vulnerability-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19405045",
+        "variant": "The Bull's Eye (Flash)",
+        "desc_th": "The Bull's Eye เพิ่ม Vulnerability +8% (Flash Effect: ดาเมจต่อเป้าหมายที่ติด The Bull's Eye +5%) ค่าเสริม: ระยะเวลา The Bull's Eye +15%, Crit DMG +18% และ Weakspot DMG +12% ต่อเป้าหมายที่ติด The Bull's Eye และ DMG Boost ทั้งหมด +3%"
+      }
+    ],
+    "timestamp": 128
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Renegade Hood",
+      "image": "assets/img/items/renegade-hood.webp",
+      "wiki": "https://wikily.gg/once-human/items/21000805",
+      "mod": {
+        "name": "Deviation Expert",
+        "image": "assets/img/items/deviation-expert.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201124",
+        "variant": "Crescent Deviant Energy (Flash)",
+        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% (Flash Effect: Status DMG +2%) ค่าเสริม: Elemental DMG +5% และ Status DMG +4% เพิ่มอีกตาม Shield สูงสุด +8% และ +6% (เมื่อ Shield ถึง 40%), DMG Boost ทั้งหมด +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Renegade",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Mask",
+      "name": "Savior Mask",
+      "image": "assets/img/items/savior-mask.webp",
+      "wiki": "https://wikily.gg/once-human/items/26000905/",
+      "mod": {
+        "name": "Frost Construct",
+        "image": "assets/img/items/frost-construct.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500489/",
+        "variant": "Frost Vortex (Flash)",
+        "desc_th": "Ice Construct (Ice Spike, Ice Missile, Ice Crystal, Ice Shard, Ice Spear) ดาเมจ +10% และถ้าเป้าหมายอยู่ในสถานะ Frost Vortex ดาเมจเพิ่มอีก +10% (Flash Effect: Frost Vortex DMG +2%) ค่าเสริม: Frost Vortex DMG +6%, Frost Vortex Duration +15%, Frost DMG +6% และ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Top",
+      "name": "Snowdrift Top",
+      "image": "assets/img/items/snowdrift-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22014105/",
+      "key": true,
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Lunar Deviant Energy (Flash)",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) (Flash Effect: Max HP +5%) ค่าเสริม: ยิ่ง HP ต่ำยิ่งได้ Elemental DMG (สูงสุด +16%), Status DMG (สูงสุด +12%) และ DMG Reduction ต่อ Deviant (สูงสุด +12%) กับ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "Key Armor: เมื่อเก็บ Deviant Particles ได้สแตคชาร์จเพิ่มอีก 1 และ Weapon DMG กับ Status DMG +25% นาน 25 วินาที",
+      "skin": "Lunar Wolf Skin"
+    },
+    {
+      "slot": "Pants",
+      "name": "Renegade Pants",
+      "image": "assets/img/items/renegade-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23000805/",
+      "mod": {
+        "name": "Distant Strike",
+        "image": "assets/img/items/distant-strike.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500663/",
+        "variant": "Resonance",
+        "desc_th": "Weakspot DMG +20% เมื่อยิงโดนเป้าหมายที่อยู่ไกลกว่า 20 เมตร และทุก 1 เมตรที่ไกลขึ้นได้เพิ่มอีก +1% สูงสุด +20% ค่าเสริม: สร้าง Weakspot DMG 1 ครั้งได้ Elemental DMG +1% นาน 6 วินาที ซ้อนได้ 8 ครั้ง, สร้าง Elemental DMG 1 ครั้งได้ Weakspot DMG +2% นาน 8 วินาที ซ้อนได้ 6 ครั้ง, DMG Boost ทั้งหมด +7.5%, Magazine Capacity +4.8%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Renegade",
+      "skin": "Lunar Wolf Skin"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Savior Gloves",
+      "image": "assets/img/items/savior-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25000905/",
+      "mod": {
+        "name": "Weakspot DMG Boost",
+        "image": "assets/img/items/weakspot-dmg-boost.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19205135/",
+        "variant": "Resonance",
+        "desc_th": "Weakspot DMG +25% ค่าเสริม: สร้าง Weakspot DMG 1 ครั้งได้ Elemental DMG +1% นาน 6 วินาที ซ้อนได้ 8 ครั้ง, สร้าง Elemental DMG 1 ครั้งได้ Weakspot DMG +2% นาน 8 วินาที ซ้อนได้ 6 ครั้ง, DMG Boost ทั้งหมด +7.5%, Magazine Capacity +4.8%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Savior Shoes",
+      "image": "assets/img/items/savior-shoes.webp",
+      "wiki": "https://wikily.gg/once-human/items/24000905",
+      "mod": {
+        "name": "Rush Hour",
+        "image": "assets/img/items/rush-hour.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19204135",
+        "variant": "Downstar Deviant Energy (Flash)",
+        "desc_th": "ทุกๆ HP ที่เสียไป 10% ได้รับ Melee, Weapon และ Status DMG +4% (Flash Effect: Melee/Weapon/Status DMG +1.5%) ค่าเสริม: Elemental DMG +8% และ Status DMG +6% (เพิ่มอีกสูงสุด +4% และ +3% เมื่อศัตรูอยู่ต่ำกว่าเรา สูงสุดที่ 5 เมตร), DMG Boost ทั้งหมด +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอในคลิป: Savior 3 ชิ้น (Mask, Gloves, Shoes) + Renegade 2 ชิ้น (Hood, Pants) + Key Armor เสื้อ Snowdrift Top — พรีเซ็ตเสริมเพิ่มกระสุน (ไม่บังคับ, นาที 3:20): Stormweaver 2 ชิ้น (Helmet, Mask) ได้ Magazine Capacity +15%, Gravity Tide 2 ชิ้น (Pants, Gloves) ได้ +15% และ Lonewolf 1 ชิ้น (Shoes) ได้ +10% รวม +40% ใส่ Mod แบบ <General> ที่ให้ Magazine Capacity สูงสุดเท่าที่มี (ในคลิปอาวุธใช้ Blaze Blessing <General> ให้ +12%) สลับมาพรีเซ็ตนี้ รีโหลด แล้วสลับกลับชุดหลัก จะมีกระสุนในแม็กกาซีนเกิน 50 นัด",
+  "armor_timestamp": 149,
+  "set_effects_th": {
+    "key_effect": "Snowdrift Top ทำให้เก็บ Deviant Particles แล้วได้สแตคชาร์จเพิ่ม และ Weapon DMG กับ Status DMG +25% นาน 25 วินาที — SKS - Pathfinder ต้องใช้ชาร์จเพื่อยิง Ice Spike ผู้ทำคลิปบอกว่าถ้าไม่มีเสื้อตัวนี้ การเก็บชาร์จจะลำบากมาก",
+    "set_bonus": [
+      "Savior 1: Medicine Cooldown Haste 0.2 (ค่าตามหน้าจอในคลิป)",
+      "Savior 2: ขณะมี Shield ได้ Weapon DMG และ Status DMG +10%",
+      "Savior 3: ยิงโดนจะใช้ HP 8% ของ HP ปัจจุบัน สร้าง Shield ชั่วคราว 5% ของ Max HP นาน 30 วินาที (คูลดาวน์ 0.5 วินาที) เมื่อ Shield เกิน 40% การยิงโดนจะรีเฟรชเวลา Shield และบัฟดาเมจโดยไม่เสีย HP ทุกครั้งที่ใช้ HP ได้ Weapon DMG และ Status DMG +5% ซ้อนได้ 4 สแตค นาน 12 วินาที",
+      "Renegade 1: Reload Speed +10%",
+      "Renegade 2: Weakspot DMG +10%"
+    ],
+    "playstyle": "หลักการ: (ถ้าใช้พรีเซ็ตเพิ่มกระสุน ให้รีโหลดด้วยพรีเซ็ตนั้นก่อนแล้วสลับกลับ) วางก้อนลูกบาศก์แล้วใช้ Kukri ฟันทำลาย 1 ก้อนเพื่อรับบัฟ Attack และ Crit Rate จากนั้นยิง AWS.338 - Bullseye 4 นัดให้เป้าหมายติด Vulnerability และเก็บ Weakspot DMG แล้วสลับมายิง SKS ใส่จุดอ่อน เก็บ Deviant Particles เพื่อชาร์จและยิง Ice Spike ในคลิป HP ต่ำมาก (159/15874) ซึ่งเข้ากับ Rush Hour, Rejuvenating แบบ Lunar และหนัง Lunar โดยอาศัย Shield จากชุด Savior ให้อึด ยิงขณะลอยกลางอากาศเพื่อรับโบนัส Soaring Leap และ Layered Galaxy"
+  },
+  "deviation": {
+    "name": "Voodoo Doll - Starfall Inversion",
+    "image": "assets/img/items/voodoo-doll-starfall-inversion.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/96104701/",
+    "desc_th": "Deviation สายต่อสู้ ช่วยรับดาเมจครึ่งหนึ่งแทนผู้เล่น สกิล Designated Target กำหนดเป้าหมาย: ถ้าเป็นเพื่อนจะช่วยแบ่งรับดาเมจ ถ้าเป็นศัตรูศัตรูจะรับดาเมจส่วนหนึ่งแทนผู้เล่น (ข้อมูล wikily เลเวล 1) ผู้ทำคลิปบอกว่าลดความต้านทานของบอสได้มาก ผลซ้อนกับ Voodoo Doll ของคนอื่นได้ และอยู่ในสนามรบได้นาน — ในคลิปแสดงสกิล Cursed Haven และ Life-Stealing Light, Skill Rating 5, Activity Rating 5 พร้อม Trait: Elemental DMG Bonus -3 (Elemental DMG +27% เมื่อเรียกใช้ใน Deviation: Survive, Capture, Preserve), Voodoo Doll - Fluffy Curse (Energy Recovery Speed +10%), Voodoo Doll - Starfall Inversion (ซิงค์สกิลแล้วฟื้น Deviant Power 1 หน่วยทุก 8 วินาที ผลเพิ่มขึ้น 50% ขณะลอยกลางอากาศ) และ Moonlight Assault (ฟื้น Deviant Energy และ Mood เร็วขึ้นตอนกลางคืน)",
+    "timestamp": 243
+  },
+  "cradle": {
+    "rows": [
+      {
+        "unlock_th": "",
+        "items": [
+          {
+            "name": "Light Weapon Mastery",
+            "image": "assets/img/items/cradle-light-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
+          },
+          {
+            "name": "Heavy Weapon Mastery",
+            "image": "assets/img/items/cradle-heavy-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ไรเฟิลจู่โจม, ลูกซอง หรืออาวุธหนัก"
+          },
+          {
+            "name": "Precision Weapon Mastery",
+            "image": "assets/img/items/cradle-precision-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้สไนเปอร์, SMG หรือหน้าไม้",
+            "used": true
+          },
+          {
+            "name": "Resilience",
+            "image": "assets/img/items/cradle-resilience.webp",
+            "wiki": "",
+            "desc_th": "Shield รับดาเมจจากมอนสเตอร์ลดลง 30%"
+          },
+          {
+            "name": "Rapid Aid",
+            "image": "assets/img/items/cradle-rapid-aid.webp",
+            "wiki": "",
+            "desc_th": "คูลดาวน์การใช้ยา -30% เมื่อ HP ต่ำกว่า 40% ใช้ยาเร็วขึ้น 30% และผลการฮีลของยา +15%"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 15 หรือ Scenario Phase 2",
+        "items": [
+          {
+            "name": "Tactical Combo",
+            "image": "assets/img/items/cradle-tactical-combo.webp",
+            "wiki": "",
+            "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด"
+          },
+          {
+            "name": "Status Enhancement",
+            "image": "assets/img/items/cradle-status-enhancement.webp",
+            "wiki": "",
+            "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot",
+            "used": true
+          },
+          {
+            "name": "Deviant Energy Defense",
+            "image": "assets/img/items/cradle-deviant-energy-defense.webp",
+            "wiki": "",
+            "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)",
+            "used": true
+          },
+          {
+            "name": "Energy Surge",
+            "image": "assets/img/items/cradle-energy-surge.webp",
+            "wiki": "",
+            "desc_th": "ช่วงกลางคืน (21:00–03:00) Deviation ฟื้น Deviant Power 1 หน่วยทุก 8 วินาที"
+          },
+          {
+            "name": "Shield Protection",
+            "image": "assets/img/items/cradle-shield-protection.webp",
+            "wiki": "",
+            "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 25 หรือ Scenario Phase 3",
+        "items": [
+          {
+            "name": "Deadly Combo",
+            "image": "assets/img/items/cradle-deadly-combo.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์เอฟเฟกต์กระสุน (Bounce และ Shrapnel) ดาเมจเอฟเฟกต์กระสุน +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Elemental Sense",
+            "image": "assets/img/items/cradle-elemental-sense.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที",
+            "used": true
+          },
+          {
+            "name": "Steady Hand",
+            "image": "assets/img/items/cradle-steady-hand.webp",
+            "wiki": "",
+            "desc_th": "เมื่อมีบัฟ (เช่น Fortress Warfare, Fast Gunner) Weapon DMG +10% และ Weakspot DMG +25%"
+          },
+          {
+            "name": "Marked Strike",
+            "image": "assets/img/items/cradle-marked-strike.webp",
+            "wiki": "",
+            "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye",
+            "used": true
+          },
+          {
+            "name": "Robust",
+            "image": "assets/img/items/cradle-robust.webp",
+            "wiki": "",
+            "desc_th": "โจมตีเบา Melee DMG +5% โจมตีหนัก Melee DMG +10% แต่ละผลซ้อนได้สูงสุด 25% นาน 8 วินาที",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Extreme Freezing",
+            "image": "assets/img/items/cradle-extreme-freezing.webp",
+            "wiki": "",
+            "desc_th": "เมื่อสร้าง Frost Elemental DMG ได้ Frost Vortex DMG +2.5% และทำให้ Deviant ติด Slowdown 3% นาน 8 วินาที ซ้อนได้ 10 สแตค ครบแล้วแช่แข็งเป้าหมาย (1 ครั้งต่อเป้าหมาย)",
+            "used": true
+          },
+          {
+            "name": "Blazing Detonation",
+            "image": "assets/img/items/cradle-blazing-detonation.webp",
+            "wiki": "",
+            "desc_th": "ทำให้ติด Burn ซ้ำบนเป้าที่ติด Burn อยู่แล้ว จะสร้าง Burn DMG ทันที 1 ครั้ง (คูลดาวน์ 3 วินาที) และได้ Burn DMG +25% นาน 10 วินาที"
+          },
+          {
+            "name": "Invincible Strike",
+            "image": "assets/img/items/cradle-invincible-strike.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Weakspot DMG ได้ Shrapnel DMG +2.5% และ Shrapnel Crit DMG +3.5% นาน 6 วินาที ซ้อนได้ 10 สแตค ครบแล้วดาเมจ Shrapnel ที่ลดตามระยะ -50%"
+          },
+          {
+            "name": "Bounce Rampage",
+            "image": "assets/img/items/cradle-bounce-rampage.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Bounce ได้ Bounce DMG +5% นาน 15 วินาที ซ้อนได้ 5 สแตค"
+          },
+          {
+            "name": "Explosives Bonus",
+            "image": "assets/img/items/cradle-explosives-bonus.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Heavy Strike",
+            "image": "assets/img/items/cradle-heavy-strike.webp",
+            "wiki": "",
+            "desc_th": "ระยะ Fortress Warfare +50% หลังเปิดใช้ได้ Weapon DMG +25% นาน 8 วินาที (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Transient Impact",
+            "image": "assets/img/items/cradle-transient-impact.webp",
+            "wiki": "",
+            "desc_th": "สร้าง Power Surge DMG แล้วได้ Power Surge DMG +2.5% นาน 6 วินาที ซ้อนได้ 10 สแตค"
+          },
+          {
+            "name": "Bounty Hunter",
+            "image": "assets/img/items/cradle-bounty-hunter.webp",
+            "wiki": "",
+            "desc_th": "มาร์กเป้าหมายครั้งแรกได้ Attack +2% นาน 15 วินาที ซ้อนได้ 5 สแตค มาร์กซ้ำได้ Weapon DMG +3% นาน 10 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Fast Pursuit",
+            "image": "assets/img/items/cradle-fast-pursuit.webp",
+            "wiki": "",
+            "desc_th": "ทริกเกอร์ Fast Gunner แล้วสุ่มได้ Attack +3%, Crit Rate +3% หรือ Crit DMG +8% นาน 12 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Brawl Boost",
+            "image": "assets/img/items/cradle-brawl-boost.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Melee DMG ได้ DMG Reduction +5% และ Movement Speed +5% นาน 6 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          }
+        ]
+      }
+    ],
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ (8 ช่อง อ่านจากเครื่องหมาย E บนหน้าจอในคลิป) คลิปแสดงเฉพาะไอคอน ชื่อและเอฟเฟกต์จึงเทียบจากตำแหน่งในผัง Cradle Override ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม โดยเฉพาะ Robust ที่ข้อมูลในเว็บเป็นโบนัสระยะประชิด ผู้ทำคลิปไม่ได้อธิบายเหตุผลที่เลือก ควรตรวจในเกมอีกครั้ง",
+    "timestamp": 227
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Stardust Mushroom Soup",
+        "image": "assets/img/items/stardust-mushroom-soup.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110313",
+        "desc_th": "บัฟ Inexhaustible Stamina: Max Stamina +27% และความเร็วฟื้น Stamina +41% นาน 30 นาที"
+      },
+      {
+        "name": "Whimsical Drink",
+        "image": "assets/img/items/whimsical-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110344",
+        "desc_th": "บัฟ Status Enhancement: Status DMG +42% นาน 30 นาที"
+      },
+      {
+        "name": "Layered Galaxy",
+        "image": "assets/img/items/layered-galaxy.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110389",
+        "desc_th": "บัฟ Sweet Layers: Elemental DMG +41% ขณะลอยอยู่กลางอากาศ นาน 30 นาที"
+      },
+      {
+        "name": "Mixed Fried Hot Dog",
+        "image": "assets/img/items/mixed-fried-hot-dog.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110328",
+        "desc_th": "บัฟ Enhanced Marking: ดาเมจต่อศัตรูที่ติด The Bull's Eye +27% นาน 30 นาที"
+      }
+    ],
+    "desc_th": "เครื่องดื่ม 2 อย่าง (Stardust Mushroom Soup, Whimsical Drink) และอาหาร 2 อย่าง (Layered Galaxy, Mixed Fried Hot Dog) ผู้ทำคลิปแนะนำให้ปรุงด้วยเนื้อวัว: Pristine Beef ให้ Frost Vortex DMG +3% (เห็นบน Soup และ Hot Dog) ตัวเลขเป็นค่าบนหน้าจอของผู้ทำคลิป (มีโบนัสจาก Stardust Fusion Stove และ Chefosaurus Rex 38%) ยกเว้น Layered Galaxy ที่ใช้ตัวเลขจากข้อมูลไอเทมที่มีอยู่แล้วในเว็บ อาจต่างจากในคลิป",
+    "timestamp": 230
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Lunar Rabbit Fur",
+        "image": "assets/img/items/lunar-rabbit-fur.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310123/",
+        "desc_th": "ใช้กับหมวก, หน้ากาก, ถุงมือ และรองเท้า — หมวก: DMG Reduction +7% ขณะลอยกลางอากาศ, หน้ากาก: Elemental DMG +5%, ถุงมือ: ผลผลิต Lunar Whisper +20%, รองเท้า: กระโดดสูง +8% ทุกผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30% — ผู้ทำคลิปบอกว่าใส่ครบ 4 ชิ้นได้ Weakspot DMG +20% (บัฟ Soaring Leap บนหน้าจอระบุว่าได้ผลขณะลอยกลางอากาศ) ซึ่งใช้ได้กับ SKS"
+      },
+      {
+        "name": "Lunar Wolf Skin",
+        "image": "assets/img/items/lunar-wolf-skin.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310122/",
+        "desc_th": "ใช้กับเสื้อและกางเกง: Max Stamina +15 และความเร็วเคลื่อนที่ขณะยิงจากสะโพก/ขณะเล็ง +5% ต่อชิ้น ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%"
+      }
+    ],
+    "timestamp": 170
+  }
+}
