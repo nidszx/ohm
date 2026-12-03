@@ -112,15 +112,16 @@ const OH = (() => {
           <input name="url" type="url" required placeholder="https://www.youtube.com/watch?v=..."></label>
         <label>หมายเหตุ (ไม่บังคับ)
           <textarea name="notes" rows="3" placeholder="เช่น ชื่อ Deviation / Cradle ที่เห็นในคลิป"></textarea></label>
-        <p class="muted small">สร้างบนเครื่องนี้ ต้องเปิด Add_Build_OHM.cmd ค้างไว้จนเสร็จ ปิด popup ได้</p>
+        <p class="muted small">สร้างบนเครื่องนี้ ต้องเปิด Add_Build_OHM.cmd ค้างไว้จนเสร็จ ปิด popup ได้ ถ้า limit ของ Claude เต็มจะรอแล้วทำต่อเอง</p>
         <div class="add-progress" hidden><progress max="100" value="0" aria-label="ความคืบหน้า"></progress><b></b></div>
         <p class="add-status" role="status"></p>
-        <div class="add-actions"><button class="btn" data-send>สร้าง Build</button></div>
+        <div class="add-actions"><button type="button" class="btn ghost" data-cancel hidden>ยกเลิกงานนี้</button><button class="btn" data-send>สร้าง Build</button></div>
       </form>`;
     document.body.append(d);
     const form = d.querySelector('form');
     const status = d.querySelector('.add-status');
     const send = d.querySelector('[data-send]');
+    const cancel = d.querySelector('[data-cancel]');
     let timer;
 
     const bar = d.querySelector('.add-progress');
@@ -130,8 +131,10 @@ const OH = (() => {
       bar.classList.toggle('failed', s.state === 'error');
       bar.querySelector('progress').value = s.percent || 0;
       bar.querySelector('b').textContent = `${s.percent || 0}%`;
-      send.disabled = s.state === 'running';
+      send.disabled = ['running', 'waiting'].includes(s.state);
+      cancel.hidden = s.state !== 'waiting';
       if (s.state === 'running') status.textContent = `${s.video}: ${s.message}...`;
+      else if (s.state === 'waiting') status.textContent = `${s.video}: ${s.message}`;
       else if (s.state === 'done') status.innerHTML = `เสร็จแล้ว: <a href="build.html?id=${encodeURIComponent(s.id)}">เปิด Build</a> (เว็บบน GitHub อาจใช้เวลาอัปเดต 1-2 นาที)`;
       else if (s.state === 'error') status.textContent = `ไม่สำเร็จ: ${s.message}`;
     };
@@ -140,7 +143,7 @@ const OH = (() => {
       try {
         const s = await api('/status');
         show(s);
-        if (d.open && s.state === 'running') timer = setTimeout(poll, 3000);
+        if (d.open && ['running', 'waiting'].includes(s.state)) timer = setTimeout(poll, 3000);
       } catch (e) {
         send.disabled = false;
         status.textContent = e.message;
@@ -165,6 +168,13 @@ const OH = (() => {
         send.disabled = false;
         status.textContent = err.message;
       }
+    });
+    cancel.addEventListener('click', async () => {
+      try {
+        await api('/cancel', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}' });
+      } catch (err) { status.textContent = err.message; }
+      clearTimeout(timer);
+      timer = setTimeout(poll, 500);
     });
     d.querySelector('[data-close]').addEventListener('click', () => d.close());
     d.addEventListener('close', () => clearTimeout(timer));

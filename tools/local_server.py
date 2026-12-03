@@ -1,6 +1,7 @@
 """เซิร์ฟเวอร์ในเครื่องสำหรับปุ่ม "+ เพิ่ม Build" (รันผ่าน Add_Build_OHM.cmd)
 
 ลำดับงาน: yt-dlp ดึงคลิป -> ffmpeg ตัดเฟรม -> Claude เขียน .work/build.json -> ตรวจ + โหลดรูป -> commit -> push
+ถ้า limit ของ Claude เต็มกลางทาง จะรอจน limit รีเซ็ตแล้วทำ session เดิมต่อ ปิดเซิร์ฟเวอร์ระหว่างรอได้ เปิดใหม่แล้วทำต่อจาก .build-job.json
 Claude รันแบบ --restricted (ไม่มี shell) และเขียนได้เฉพาะ .work/ เพราะเนื้อหาคลิปและเว็บเป็นข้อมูลที่ไม่น่าเชื่อถือ
 """
 import base64
@@ -12,7 +13,9 @@ import shutil
 import subprocess
 import sys
 import threading
+import time
 import urllib.request
+import uuid
 import webbrowser
 from datetime import date
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -21,6 +24,7 @@ from urllib.parse import unquote, urlparse
 
 ROOT = Path(__file__).resolve().parent.parent
 WORK = ROOT / '.work'
+JOB = ROOT / '.build-job.json'  # งานที่ยังไม่จบ อยู่นอก .work/ เพราะ Claude เขียนใน .work/ ได้
 BUILDS = ROOT / 'data' / 'builds'
 ITEMS = ROOT / 'assets' / 'img' / 'items'
 PORT = 8765
@@ -32,8 +36,11 @@ REQUIRED = ['id', 'title', 'youtube', 'source_title', 'author', 'author_url', 't
 
 # ช่วง % ของขั้น Claude และจำนวนครั้งที่ใช้เครื่องมือโดยประมาณ (ยิ่งมากแถบยิ่งขยับช้า)
 CLAUDE_FROM, CLAUDE_TO, CLAUDE_CALLS = 20, 90, 50
+# เผื่อเวลาหลัง limit รีเซ็ต, เวลารอเมื่อไม่รู้เวลารีเซ็ต (วินาที) และจำนวนรอบที่ยอมรอต่อการเปิดเซิร์ฟเวอร์หนึ่งครั้ง
+LIMIT_MARGIN, LIMIT_RETRY, LIMIT_ROUNDS = 60, 900, 20
 
 lock = threading.Lock()
+cancel = threading.Event()
 state = {'state': 'idle', 'message': '', 'video': '', 'id': '', 'percent': 0}
 
 PROMPT = '''สร้างข้อมูล Build ใหม่ของเว็บนี้จากคลิป YouTube {video}
@@ -50,9 +57,15 @@ PROMPT = '''สร้างข้อมูล Build ใหม่ของเว�
 หมายเหตุจากผู้ใช้: {notes}
 '''
 
+RESUME = 'งานถูกตัดกลางคัน ทำต่อจากที่ค้างไว้ตามคำสั่งเดิมจนเขียน .work/build.json เสร็จครบ ไม่ต้องอ่านสิ่งที่อ่านแล้วซ้ำ'
+
 
 class BuildError(Exception):
     """ข้อผิดพลาดที่แสดงใน popup ได้ตรงๆ"""
+
+
+class LimitReached(Exception):
+    """limit ของ Claude เต็ม: args[0] คือเวลา (epoch) ที่ควรลองใหม่"""
 
 
 def step(message, **extra):
@@ -105,16 +118,40 @@ def fetch_clip(video):
     clip.unlink()
 
 
-def ask_claude(video, notes):
-    step('Claude กำลังอ่านคลิปและหาข้อมูลไอเทม (คลิปสั้นราว 5 นาที คลิปยาวนานกว่านั้น)', percent=CLAUDE_FROM)
+def save_job(task):
+    tmp = JOB.with_suffix('.tmp')
+    tmp.write_text(json.dumps(task, ensure_ascii=False), encoding='utf-8')
+    tmp.replace(JOB)
+
+
+def wait_for_limit(task):
+    """รอจนถึงเวลาทำต่อ เทียบนาฬิกาจริงเป็นระยะเพราะเครื่องอาจ sleep ระหว่างรอ"""
+    until = task.get('resume_at', 0)
+    if until <= time.time():
+        return
+    cancel.clear()
+    step(f"limit ของ Claude เต็ม จะทำต่อเองเวลา {time.strftime('%d/%m %H:%M', time.localtime(until))}", state='waiting',
+         percent=claude_percent(task.get('calls', 0)))
+    while (left := until - time.time()) > 0:
+        if cancel.wait(min(left, 15)):
+            raise BuildError('ยกเลิกแล้ว')
+    state['state'] = 'running'
+
+
+def ask_claude(task):
+    resuming = any((Path.home() / '.claude' / 'projects').glob(f"*/{task['session']}.jsonl"))
+    calls = task.get('calls', 0)
+    step('Claude กำลังทำต่อจากที่ค้างไว้' if resuming else
+         'Claude กำลังอ่านคลิปและหาข้อมูลไอเทม (คลิปสั้นราว 5 นาที คลิปยาวนานกว่านั้น)', percent=claude_percent(calls))
     exe = shutil.which('claude') or str(Path.home() / '.local' / 'bin' / 'claude.exe')
     env = {k: v for k, v in os.environ.items() if not k.startswith('CLAUDE')}
-    args = [exe, '-p', '--restricted', '--strict-mcp-config', '--no-session-persistence',
+    args = [exe, '-p', '--restricted', '--strict-mcp-config',
+            '--resume' if resuming else '--session-id', task['session'],
             '--output-format', 'stream-json', '--verbose',
             '--tools', 'Read,Write,Edit,Glob,Grep,WebSearch,WebFetch',
             '--allowedTools', 'Edit(.work/**),WebSearch,WebFetch(domain:wikily.gg)']
-    result, calls = {}, 0
-    with open(WORK / 'claude.err', 'w', encoding='utf-8') as err, open(WORK / 'claude.jsonl', 'w', encoding='utf-8') as log:
+    result, limit, limited = {}, {}, False
+    with open(WORK / 'claude.err', 'w', encoding='utf-8') as err, open(WORK / 'claude.jsonl', 'a', encoding='utf-8') as log:
         try:
             p = subprocess.Popen(args, cwd=ROOT, env=env, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=err,
                                  text=True, encoding='utf-8', errors='replace')
@@ -123,7 +160,7 @@ def ask_claude(video, notes):
         timer = threading.Timer(3600, p.kill)
         timer.start()
         try:
-            p.stdin.write(PROMPT.format(video=video, notes=notes or '-'))
+            p.stdin.write(RESUME if resuming else PROMPT.format(video=task['video'], notes=task['notes'] or '-'))
             p.stdin.close()
             for line in p.stdout:
                 log.write(line)
@@ -133,22 +170,35 @@ def ask_claude(video, notes):
                     continue
                 if event.get('type') == 'result':
                     result = event
+                if event.get('type') == 'rate_limit_event':
+                    limit = event.get('rate_limit_info') or {}
                 if event.get('type') != 'assistant':
                     continue
+                limited = event.get('error') == 'rate_limit'
                 for c in event['message']['content']:
                     if c.get('type') == 'tool_use':
                         calls += 1
                         # ไม่รู้จำนวนขั้นล่วงหน้า จึงประมาณจากจำนวนครั้งที่ใช้เครื่องมือ: ขยับขึ้นเรื่อยๆ แต่ไม่ถึง 90
                         step(describe(c['name'], c.get('input') or {}),
-                             percent=int(CLAUDE_FROM + (CLAUDE_TO - CLAUDE_FROM) * (1 - math.exp(-calls / CLAUDE_CALLS))))
+                             percent=claude_percent(calls))
             p.wait()
         except OSError:
             p.wait()  # Claude ปิดตัวก่อนรับ prompt ครบ สาเหตุอยู่ใน claude.err
         finally:
             timer.cancel()
-    if result.get('is_error') or p.returncode or not (WORK / 'build.json').is_file():
+    task['calls'] = calls
+    failed = result.get('is_error') or p.returncode
+    if failed and (limited or limit.get('status') == 'rejected'):
+        resets = limit.get('resetsAt') or 0
+        known = limit.get('status') == 'rejected' and resets > time.time()
+        raise LimitReached(resets + LIMIT_MARGIN if known else time.time() + LIMIT_RETRY)
+    if failed or not (WORK / 'build.json').is_file():
         reason = result.get('result') or (WORK / 'claude.err').read_text(encoding='utf-8').strip() or result.get('subtype') or 'หยุดกลางคัน'
         raise BuildError(f'Claude ไม่ได้สร้างข้อมูล: {str(reason)[:600]}')
+
+
+def claude_percent(calls):
+    return int(CLAUDE_FROM + (CLAUDE_TO - CLAUDE_FROM) * (1 - math.exp(-calls / CLAUDE_CALLS)))
 
 
 def describe(tool, data):
@@ -255,23 +305,72 @@ def publish(video):
     return bid
 
 
-def job(video, notes):
+def pull(required):
+    try:
+        git('pull', '--ff-only', '-q', 'origin', 'main', fail='อัปเดต repo ไม่ได้')
+    except BuildError as e:
+        if required:
+            raise
+        print(e, flush=True)  # งานที่ทำค้างไว้ไม่ควรทิ้งเพราะเน็ตหลุดชั่วคราว
+
+
+def job(task):
+    video = task['video']
+    message = ''
     try:
         if git('branch', '--show-current').strip() != 'main':
             raise BuildError('repo ในเครื่องไม่ได้อยู่ที่ branch main')
         step('กำลังอัปเดต repo', percent=2)
-        git('pull', '--ff-only', '-q', 'origin', 'main', fail='อัปเดต repo ไม่ได้')
+        pull(required=not task.get('session'))
         if any(json.loads(p.read_text(encoding='utf-8')).get('youtube') == video
                for p in BUILDS.glob('*.json') if p.name != 'index.json'):
             raise BuildError('มี Build จากคลิปนี้อยู่แล้ว')
-        fetch_clip(video)
-        ask_claude(video, notes)
+        if not task.get('session') or not (WORK / 'info.json').is_file():
+            save_job(task)
+            fetch_clip(video)
+            task.update(session=str(uuid.uuid4()), calls=0)
+            save_job(task)
+        for _ in range(LIMIT_ROUNDS):
+            wait_for_limit(task)
+            try:
+                ask_claude(task)
+                break
+            except LimitReached as e:
+                task['resume_at'] = e.args[0]
+                save_job(task)
+        else:
+            raise BuildError('limit ของ Claude ยังเต็มอยู่ ลองใหม่ภายหลัง')
+        if task.get('resume_at'):
+            pull(required=False)  # รอนาน repo อาจเปลี่ยนไปแล้ว
         bid = publish(video)
-        step(f'เสร็จแล้ว {SITE}/build.html?id={bid}', state='done', id=bid, percent=100)
     except BuildError as e:
-        step(str(e), state='error')
+        message = str(e)
     except Exception as e:
-        step(f'ผิดพลาด: {type(e).__name__}: {e}', state='error')
+        message = f'ผิดพลาด: {type(e).__name__}: {e}'
+    if message:
+        # ถ้าโปรแกรมลูกตายเพราะผู้ใช้ปิดหน้าต่าง เซิร์ฟเวอร์จะปิดก่อนครบเวลานี้ ไฟล์งานค้างจึงยังอยู่ให้ทำต่อ
+        time.sleep(3)
+    JOB.unlink(missing_ok=True)
+    if message:
+        step(message, state='error')
+    else:
+        step(f'เสร็จแล้ว {SITE}/build.html?id={bid}', state='done', id=bid, percent=100)
+
+
+def start(task):
+    state.update(state='running', message='เริ่มงาน', video=task['video'], id='', percent=claude_percent(task['calls']) if task.get('calls') else 0)
+    threading.Thread(target=job, args=(task,), daemon=True).start()
+
+
+def resume_saved():
+    try:
+        task = json.loads(JOB.read_text(encoding='utf-8'))
+        print(f"ทำงานที่ค้างไว้ต่อ: {task['video']}", flush=True)
+        start(task)
+    except FileNotFoundError:
+        pass
+    except (ValueError, KeyError, TypeError):
+        JOB.unlink(missing_ok=True)
 
 
 class Handler(SimpleHTTPRequestHandler):
@@ -309,6 +408,11 @@ class Handler(SimpleHTTPRequestHandler):
         # รับเฉพาะหน้าเว็บของเซิร์ฟเวอร์นี้ และต้องเป็น JSON
         if not self.allowed() or not self.headers.get('Origin') or self.headers.get('Content-Type') != 'application/json':
             return self.reply(403, {'error': 'ไม่อนุญาต'})
+        if self.path == '/api/cancel':
+            if state['state'] != 'waiting':
+                return self.reply(409, {'error': 'ยกเลิกได้เฉพาะตอนรอ limit'})
+            cancel.set()
+            return self.reply(202, state)
         if self.path != '/api/builds':
             return self.reply(404)
         try:
@@ -319,10 +423,9 @@ class Handler(SimpleHTTPRequestHandler):
         if not re.fullmatch(r'[A-Za-z0-9_-]{11}', video):
             return self.reply(400, {'error': 'ลิงก์ YouTube ไม่ถูกต้อง'})
         with lock:
-            if state['state'] == 'running':
+            if state['state'] in ('running', 'waiting'):
                 return self.reply(409, {'error': 'กำลังสร้าง Build อื่นอยู่ รอให้เสร็จก่อน'})
-            state.update(state='running', message='เริ่มงาน', video=video, id='', percent=0)
-        threading.Thread(target=job, args=(video, notes), daemon=True).start()
+            start({'video': video, 'notes': notes})
         return self.reply(202, state)
 
     def log_message(self, *a):
@@ -340,6 +443,7 @@ if __name__ == '__main__':
     except OSError:
         raise SystemExit(f'พอร์ต {PORT} ถูกใช้อยู่ น่าจะเปิดไว้แล้วในอีกหน้าต่าง ลองเข้า {url}')
     print(f'พร้อมใช้งานที่ {url} (ปิดหน้าต่างนี้ = หยุด)', flush=True)
+    resume_saved()
     if '--open' in sys.argv:
         webbrowser.open(url)
     server.serve_forever()
