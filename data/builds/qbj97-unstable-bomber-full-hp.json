@@ -1,0 +1,232 @@
+{
+  "id": "qbj97-unstable-bomber-full-hp",
+  "title": "QBJ97 Unstable Bomber — Full HP (ล่าบอส Echo, DPS 5M+)",
+  "youtube": "30kraaCFQ94",
+  "source_title": "ONCE HUMAN NEW BEST BUILD FOR ECHO BOSS - DPS 5M+ HUGE",
+  "author": "GAMER",
+  "author_url": "https://www.youtube.com/@gamer12472",
+  "tags": [
+    "Unstable Bomber",
+    "Full HP",
+    "PvE",
+    "Boss"
+  ],
+  "added": "2026-12-03",
+  "summary_th": "บิลด์สาย Unstable Bomber ด้วยอาวุธใหม่ QBJ97 - Fiery Trees and Silver Flowers เน้นเลือดเต็ม (Full HP) ใช้ชุด Bastille 4 ชิ้น + Dark Resonance 1 ชิ้น และหมวกคีย์ Wind Interpreter Cap ดาเมจขีปนาวุธสเกลกับ Psi Intensity, ดาเมจธาตุ และ Status DMG เป็นหลัก ล้มบอส Nightmare ได้ในไม่กี่วินาที",
+  "sources": [
+    "https://www.youtube.com/watch?v=30kraaCFQ94",
+    "https://wikily.gg/once-human"
+  ],
+  "primary": {
+    "name": "QBJ97 - Fiery Trees and Silver Flowers",
+    "image": "assets/img/items/qbj97-fiery-trees-and-silver-flowers.webp",
+    "wiki": "https://wikily.gg/once-human/weapon-blueprints/13641201",
+    "desc_th": "การยิงโดนมีโอกาส 8% ติดสถานะ Unstable Bomber และมีโอกาส 8% ยิงขีปนาวุธที่สร้างดาเมจ Unstable Bomber เท่ากับ 500% ของ Psi Intensity โอกาสยิงขีปนาวุธเพิ่มขึ้นเรื่อยๆ เมื่อยิงต่อเนื่อง (รีเซ็ตเมื่อหยุดยิง) ขีปนาวุธมีโอกาส 5% ติด Unstable Bomber และการระเบิดให้สแตค [Spark] สูงสุด 5 สแตค (ลดแรงถีบ/การสั่นกล้อง) เมื่อสแตคเต็มโอกาสทริกเกอร์เพิ่มอีก 3%",
+    "calibration_th": "Calibration: แนะนำ Rapid Shot Style (Assault / Overflow ก็ใช้ได้) — ค่า Elemental DMG ควรมากกว่า 19%",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "Extended Barrel",
+        "image": "",
+        "wiki": "",
+        "desc_th": "เพิ่มระยะและความแม่นยำของปืน"
+      },
+      {
+        "slot": "Optic",
+        "name": "Tactical Holographic Sight",
+        "image": "assets/img/items/tactical-holographic-sight.webp",
+        "wiki": "https://wikily.gg/once-human/items/16101140/",
+        "desc_th": "ศูนย์เล็งซูม 2 เท่า ใช้กับ DB12, S870, SMG, ไรเฟิลจู่โจม, LMG และสไนเปอร์"
+      },
+      {
+        "slot": "Tactical",
+        "name": "Compact Infrared Indicator",
+        "image": "assets/img/items/compact-infrared-indicator.webp",
+        "wiki": "https://wikily.gg/once-human/items/16301140/",
+        "desc_th": "อุปกรณ์เสริม Tactical เพิ่ม Stability และ Accuracy"
+      },
+      {
+        "slot": "Magazine",
+        "name": "Large LMG Drum Mag",
+        "image": "assets/img/items/large-lmg-drum-mag.webp",
+        "wiki": "https://wikily.gg/once-human/items/16406240/",
+        "desc_th": "แม็กกาซีนขยาย เพิ่มความจุกระสุน ใช้กับ LMG"
+      },
+      {
+        "slot": "Ammo",
+        "name": "Medium-Caliber AP Ammo",
+        "image": "assets/img/items/medium-caliber-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150333/",
+        "desc_th": "กระสุนเจาะเกราะ สำหรับไรเฟิล, LMG และ SMG"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Super Charged",
+        "image": "assets/img/items/super-charged.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19408014",
+        "desc_th": "เมื่อทริกเกอร์ Unstable Bomber ได้รับ Unstable Bomber DMG +5% นาน 3 วินาที ซ้อนได้สูงสุด 6 ครั้ง (ตัวเลือกหลัก)"
+      },
+      {
+        "name": "Bombardier Souvenir",
+        "image": "assets/img/items/bombardier-souvenir.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19408035",
+        "desc_th": "เมื่อทริกเกอร์ Unstable Bomber เติมกระสุนอัตโนมัติ 10% ของแม็กกาซีน (ตัวเลือกสำรอง ถ้าแม็กกาซีนน้อย)"
+      }
+    ],
+    "timestamp": 161
+  },
+  "secondary": {
+    "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+    "image": "",
+    "wiki": "",
+    "desc_th": "อาวุธรองใช้ Calibration แบบ Rapid Shot Style คู่กับค่า Weakspot DMG ส่วนอาวุธระยะประชิดแนะนำ Kukri เพื่อดาเมจสูงสุด",
+    "calibration_th": "Calibration: Rapid Shot Style + Weakspot DMG",
+    "accessories": [],
+    "mods": [],
+    "timestamp": 161
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Wind Interpreter Cap",
+      "image": "assets/img/items/wind-interpreter-cap.webp",
+      "wiki": "https://wikily.gg/once-human/armor-blueprints/21312201",
+      "key": true,
+      "mod": {
+        "name": "Deviation Expert",
+        "image": "assets/img/items/deviation-expert.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201124",
+        "variant": "Rhythm",
+        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% (เวอร์ชัน Rhythm ในคลิป: เพิ่ม Status DMG และ Elemental DMG เมื่อ HP มากกว่า 70%)"
+      },
+      "core_effect_th": "Key Gear: เมื่อทริกเกอร์ Unstable Bomber จะบรรจุกระสุนอัตโนมัติ 1 นัด และ Unstable Bomber DMG Rate +25%",
+      "skin": "—"
+    },
+    {
+      "slot": "Mask",
+      "name": "Dark Resonance Mask",
+      "image": "",
+      "wiki": "https://wikily.gg/once-human/armor-blueprints/21303801",
+      "mod": {
+        "name": "Pinpoint Strike",
+        "image": "assets/img/items/pinpoint-strike.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19206165",
+        "variant": "Unstable Bomber (Shiny)",
+        "desc_th": "เมื่อ Unstable Bomber โดนศัตรูเพียงตัวเดียว Unstable Bomber Final DMG +35%"
+      },
+      "core_effect_th": "โบนัส 1 ชิ้นของ Dark Resonance: ได้รับบัฟ Shield สูงสุดทุก 10 วินาที (ตามคลิป)",
+      "skin": "Rabbit Fur"
+    },
+    {
+      "slot": "Top",
+      "name": "Bastille Top",
+      "image": "assets/img/items/bastille-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22001202/",
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Rhythm (Deviant Energy)",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที)"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Rabbit Fur"
+    },
+    {
+      "slot": "Pants",
+      "name": "Bastille Pants",
+      "image": "assets/img/items/bastille-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23001205/",
+      "mod": {
+        "name": "Elemental Resonance",
+        "image": "assets/img/items/elemental-resonance.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500822",
+        "variant": "Aero Deviant Energy",
+        "desc_th": "ทุกครั้งที่สร้างดาเมจธาตุจากแม็กกาซีนก่อนหน้า แม็กกาซีนถัดไปได้ Elemental DMG +1% เป็นเวลา 15 วินาทีหลังรีโหลด สูงสุด +24%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Rabbit Fur"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Bastille Gloves",
+      "image": "assets/img/items/bastille-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25001204/",
+      "mod": {
+        "name": "Elemental Overload",
+        "image": "assets/img/items/elemental-overload.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500648",
+        "variant": "Crescent Deviant Energy",
+        "desc_th": "Element DMG (Blaze, Frost, Shock, Blast) +18% — ในคลิปบอกว่าใช้ Crescent / Elemental Overload / Deviant Energy ได้หมด"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Rabbit Fur"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Bastille Boots",
+      "image": "assets/img/items/bastille-boots.webp",
+      "wiki": "https://wikily.gg/once-human/items/24001201/",
+      "mod": {
+        "name": "Rush Hour",
+        "image": "assets/img/items/rush-hour.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19204135",
+        "variant": "Downstar Deviant Energy",
+        "desc_th": "ทุกๆ HP ที่เสียไป 10% ได้รับ Melee, Weapon และ Status DMG +4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "—"
+    }
+  ],
+  "armor_note_th": "ในคลิปใช้ Bastille 4 ชิ้น + Dark Resonance 1 ชิ้น + Key Gear หมวก Wind Interpreter Cap — ตำแหน่งช่องของ Dark Resonance และชิ้น Bastille ที่ถอดออกให้ตรวจสอบในคลิปอีกครั้ง",
+  "armor_timestamp": 71,
+  "set_effects_th": {
+    "key_effect": "Wind Interpreter Cap ทำให้ทุกครั้งที่ Unstable Bomber ทริกเกอร์ จะเติมกระสุน 1 นัด (ยิงได้นานขึ้น ไม่ต้องรีโหลดบ่อย) และเพิ่ม Unstable Bomber DMG Rate +25% ถาวร — เข้ากับ QBJ97 ที่ทริกเกอร์ Unstable Bomber ถี่ขึ้นเรื่อยๆ ขณะยิงต่อเนื่อง",
+    "set_bonus": [
+      "Bastille 1: เมื่อ HP มากกว่า 70% Weapon DMG +10% (เหมาะกับสาย Full HP)",
+      "Bastille 2: Reload Efficiency +15%",
+      "Bastille 3: ย่อตัวอยู่นิ่ง 0.5 วินาทีเพื่อเข้าสถานะ Bastille ได้ Weapon DMG +40% (ออกจากสถานะแล้ววิ่งไม่ได้และใช้ Stamina +100% นาน 3 วินาที)",
+      "Bastille 4: 3 วินาทีหลังออกจากสถานะ Bastille ได้ Armor 1 สแตค/วินาที สูงสุด 60 สแตค ขณะอยู่ในสถานะ แต่ละสแตคให้ Shield 1% ของ Max HP",
+      "Dark Resonance 1 ชิ้น: ได้ Shield สูงสุดทุก 10 วินาที ช่วยรักษา HP ให้เกิน 70% ตลอด"
+    ],
+    "playstyle": "หลักการ: รักษา HP ให้เต็มเพื่อเปิดโบนัส Bastille และ Deviation Expert (Rhythm) ยืนนิ่งย่อตัวยิงบอสเพื่อรับ Weapon DMG +40% ใช้ Pinpoint Strike ตอนยิงบอสเดี่ยวเพื่อ Final DMG +35%"
+  },
+  "deviation": {
+    "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+    "image": "",
+    "wiki": "",
+    "desc_th": "คลิปแสดง Deviation ช่วง 1:19 – 2:41 แต่ไม่ได้พูดชื่อ กดลิงก์เวลาเพื่อดูในคลิป",
+    "timestamp": 79
+  },
+  "cradle": {
+    "items": [],
+    "desc_th": "ผู้ทำคลิปแนะนำให้ใส่ Cradle Override ตามที่แสดงในคลิปทุกช่อง เพราะเพิ่มดาเมจโดยรวมมาก (ไม่ได้พูดชื่อในเสียงพากย์) กดลิงก์เวลาเพื่อดูในคลิป",
+    "timestamp": 290
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Rabbit Meat (อาหารจากกระต่าย)",
+        "image": "assets/img/items/rabbit-meat.webp",
+        "wiki": "https://wikily.gg/once-human/items/30101009/",
+        "desc_th": "อาหารที่ทำจากกระต่ายให้บัฟ Weakspot DMG +20% (ตามคลิป) — เนื้อดิบไม่มีบัฟ ต้องปรุงก่อน"
+      }
+    ],
+    "desc_th": "ถ้าเลือกสาย Chef จะได้ช่องอาหารเพิ่มเป็นสองเท่า ซ้อนบัฟอาหารได้ 4 อย่างพร้อมกันเพื่อดาเมจสูงสุด เมนูที่ใช้ทั้งหมดดูในคลิป",
+    "timestamp": 301
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Rabbit Fur",
+        "image": "",
+        "wiki": "https://wikily.gg/once-human/items/30310010/",
+        "desc_th": "ใช้ทำหน้ากากและเซ็ต 4 ชิ้น เป็นหนังที่ดีที่สุดสำหรับเพิ่ม Elemental DMG ในบิลด์นี้"
+      }
+    ],
+    "timestamp": 309
+  },
+  "low_hp_th": "เวอร์ชัน Low HP: ใช้บิลด์เดียวกันแต่เปลี่ยน Mod หน้ากาก และใช้หนัง Lunar (Lunar Rabbit Fur) — ดูช่วง 5:41 เป็นต้นไปในคลิป",
+  "low_hp_timestamp": 341
+}

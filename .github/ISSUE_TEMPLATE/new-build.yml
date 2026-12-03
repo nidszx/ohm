@@ -1,0 +1,17 @@
+name: เพิ่ม Build ใหม่
+description: แปะลิงก์ YouTube แล้วระบบจะสร้างหน้า Build ให้อัตโนมัติ
+title: "[Build] "
+labels: ["new-build"]
+body:
+  - type: input
+    id: youtube
+    attributes:
+      label: ลิงก์ YouTube
+      placeholder: https://www.youtube.com/watch?v=...
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: หมายเหตุเพิ่มเติม (ไม่บังคับ)
+      description: เช่น ชื่อ Deviation / Cradle ที่เห็นในคลิป เพื่อให้ข้อมูลครบขึ้น
