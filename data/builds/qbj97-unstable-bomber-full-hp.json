@@ -26,10 +26,10 @@
     "accessories": [
       {
         "slot": "Muzzle",
-        "name": "Extended Barrel",
+        "name": "Extended Brake",
         "image": "",
-        "wiki": "",
-        "desc_th": "เพิ่มระยะและความแม่นยำของปืน"
+        "wiki": "https://wikily.gg/once-human/items/16200540/",
+        "desc_th": "Bullet Velocity +10%, Accuracy +22% ใช้กับ ACS12, S870, ไรเฟิลจู่โจม และ LMG"
       },
       {
         "slot": "Optic",
@@ -184,13 +184,13 @@
   "set_effects_th": {
     "key_effect": "Wind Interpreter Cap ทำให้ทุกครั้งที่ Unstable Bomber ทริกเกอร์ จะเติมกระสุน 1 นัด (ยิงได้นานขึ้น ไม่ต้องรีโหลดบ่อย) และเพิ่ม Unstable Bomber DMG Rate +25% ถาวร — เข้ากับ QBJ97 ที่ทริกเกอร์ Unstable Bomber ถี่ขึ้นเรื่อยๆ ขณะยิงต่อเนื่อง",
     "set_bonus": [
-      "Bastille 1: เมื่อ HP มากกว่า 70% Weapon DMG +10% (เหมาะกับสาย Full HP)",
-      "Bastille 2: Reload Efficiency +15%",
-      "Bastille 3: ย่อตัวอยู่นิ่ง 0.5 วินาทีเพื่อเข้าสถานะ Bastille ได้ Weapon DMG +40% (ออกจากสถานะแล้ววิ่งไม่ได้และใช้ Stamina +100% นาน 3 วินาที)",
-      "Bastille 4: 3 วินาทีหลังออกจากสถานะ Bastille ได้ Armor 1 สแตค/วินาที สูงสุด 60 สแตค ขณะอยู่ในสถานะ แต่ละสแตคให้ Shield 1% ของ Max HP",
+      "Bastille 1: เมื่อ HP ตั้งแต่ 70% ขึ้นไป Weapon DMG และ Status DMG +10% (เหมาะกับสาย Full HP)",
+      "Bastille 2: Reload Speed +15%",
+      "Bastille 3: หลังรีโหลดเสร็จหรือใช้เข็มฮีล ได้สถานะ Bastille นาน 10 วินาที ระหว่างนั้น Weapon DMG และ Status DMG +10% และถ้า HP ตั้งแต่ 70% ขึ้นไปได้เพิ่มอีก +10% (ยิงโดนจะรีเฟรชระยะเวลา)",
+      "Bastille 4: ระหว่างสถานะ Bastille ถ้า Sanity ต่ำจะลด Max HP สูงสุด 20% และได้ Armor 1 สแตค/วินาที เมื่อครบ 5 สแตคจะใช้ Armor ทั้งหมดเพื่อฟื้น HP 15% ของ Max HP และได้ Shield ในปริมาณเท่ากัน",
       "Dark Resonance 1: ใช้ Ultimate แล้วได้ Shield ชั่วคราว 10% นาน 10 วินาที"
     ],
-    "playstyle": "หลักการ: รักษา HP ให้เต็มเพื่อเปิดโบนัส Bastille และ Deviation Expert (Rhythm) ยืนนิ่งย่อตัวยิงบอสเพื่อรับ Weapon DMG +40% ใช้ Pinpoint Strike ตอนยิงบอสเดี่ยวเพื่อ Final DMG +35%"
+    "playstyle": "หลักการ: รักษา HP ให้เต็มเพื่อเปิดโบนัส Bastille และ Deviation Expert (Rhythm) รีโหลดหรือใช้เข็มฮีลเพื่อเข้าสถานะ Bastille แล้วยิงให้โดนต่อเนื่องเพื่อรีเฟรชระยะเวลา ใช้ Pinpoint Strike ตอนยิงบอสเดี่ยวเพื่อ Final DMG +35%"
   },
   "deviation": {
     "name": "Shattered Maiden",
