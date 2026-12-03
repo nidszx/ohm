@@ -77,14 +77,14 @@
     "timestamp": 161
   },
   "secondary": {
-    "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+    "name": "AWS.338 - Bullseye",
     "image": "",
-    "wiki": "",
-    "desc_th": "อาวุธรองใช้ Calibration แบบ Rapid Shot Style คู่กับค่า Weakspot DMG ส่วนอาวุธระยะประชิดแนะนำ Kukri เพื่อดาเมจสูงสุด (อาวุธรองในหน้าจอไม่มีชื่อแสดง)",
-    "calibration_th": "Calibration: Rapid Shot Style + Weakspot DMG",
+    "wiki": "https://wikily.gg/once-human/items/10521499",
+    "desc_th": "สไนเปอร์ไรเฟิล ฟีเจอร์ The Bull's Eye: มาร์กเป้าหมายและทำให้ติดสถานะ Vulnerability (ใช้คู่กับ Cradle Marked Strike) ส่วนอาวุธระยะประชิดแนะนำ Kukri เพื่อดาเมจสูงสุด",
+    "calibration_th": "Calibration: Rapid Shot Style + Weakspot DMG (Bolt-pulling Speed +50%, Post-Fire Delay -50%, Reload Efficiency +15%, Attack -10%)",
     "accessories": [],
     "mods": [],
-    "timestamp": 161
+    "timestamp": 183
   },
   "armor": [
     {
@@ -105,9 +105,9 @@
     },
     {
       "slot": "Mask",
-      "name": "Dark Resonance Mask",
+      "name": "Bastille Mask",
       "image": "",
-      "wiki": "https://wikily.gg/once-human/armor-blueprints/21303801",
+      "wiki": "https://wikily.gg/once-human/items/26001205/",
       "mod": {
         "name": "Pinpoint Strike",
         "image": "assets/img/items/pinpoint-strike.webp",
@@ -115,7 +115,7 @@
         "variant": "Unstable Bomber (Shiny)",
         "desc_th": "เมื่อ Unstable Bomber โดนศัตรูเพียงตัวเดียว Unstable Bomber Final DMG +35%"
       },
-      "core_effect_th": "โบนัส 1 ชิ้นของ Dark Resonance: ได้รับบัฟ Shield สูงสุดทุก 10 วินาที (ตามคลิป)",
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
       "skin": "Rabbit Fur"
     },
     {
@@ -165,9 +165,9 @@
     },
     {
       "slot": "Shoes",
-      "name": "Bastille Boots",
-      "image": "assets/img/items/bastille-boots.webp",
-      "wiki": "https://wikily.gg/once-human/items/24001201/",
+      "name": "Dark Resonance Shoes",
+      "image": "",
+      "wiki": "https://wikily.gg/once-human/items/24003805/",
       "mod": {
         "name": "Rush Hour",
         "image": "assets/img/items/rush-hour.webp",
@@ -175,11 +175,11 @@
         "variant": "Downstar Deviant Energy",
         "desc_th": "ทุกๆ HP ที่เสียไป 10% ได้รับ Melee, Weapon และ Status DMG +4%"
       },
-      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "core_effect_th": "โบนัส 1 ชิ้นของ Dark Resonance: ใช้ Ultimate แล้วได้ Shield ชั่วคราว 10% นาน 10 วินาที",
       "skin": "—"
     }
   ],
-  "armor_note_th": "ในคลิปพูดว่าใช้ Bastille 4 ชิ้น + Dark Resonance 1 ชิ้น + Key Gear หมวก Wind Interpreter Cap — Gemini อ่านหน้าจอเห็น Dark Resonance ที่ช่องหน้ากากหรือรองเท้า (ผลไม่ตรงกันระหว่างรอบ) ให้ตรวจสอบในคลิปอีกครั้ง",
+  "armor_note_th": "อ่านจากหน้าจอในคลิป: Bastille 4 ชิ้น (Mask, Top, Pants, Gloves) + Dark Resonance 1 ชิ้นที่ช่องรองเท้า + Key Gear หมวก Wind Interpreter Cap",
   "armor_timestamp": 71,
   "set_effects_th": {
     "key_effect": "Wind Interpreter Cap ทำให้ทุกครั้งที่ Unstable Bomber ทริกเกอร์ จะเติมกระสุน 1 นัด (ยิงได้นานขึ้น ไม่ต้องรีโหลดบ่อย) และเพิ่ม Unstable Bomber DMG Rate +25% ถาวร — เข้ากับ QBJ97 ที่ทริกเกอร์ Unstable Bomber ถี่ขึ้นเรื่อยๆ ขณะยิงต่อเนื่อง",
@@ -188,7 +188,7 @@
       "Bastille 2: Reload Efficiency +15%",
       "Bastille 3: ย่อตัวอยู่นิ่ง 0.5 วินาทีเพื่อเข้าสถานะ Bastille ได้ Weapon DMG +40% (ออกจากสถานะแล้ววิ่งไม่ได้และใช้ Stamina +100% นาน 3 วินาที)",
       "Bastille 4: 3 วินาทีหลังออกจากสถานะ Bastille ได้ Armor 1 สแตค/วินาที สูงสุด 60 สแตค ขณะอยู่ในสถานะ แต่ละสแตคให้ Shield 1% ของ Max HP",
-      "Dark Resonance 1 ชิ้น: ได้ Shield สูงสุดทุก 10 วินาที ช่วยรักษา HP ให้เกิน 70% ตลอด"
+      "Dark Resonance 1: ใช้ Ultimate แล้วได้ Shield ชั่วคราว 10% นาน 10 วินาที"
     ],
     "playstyle": "หลักการ: รักษา HP ให้เต็มเพื่อเปิดโบนัส Bastille และ Deviation Expert (Rhythm) ยืนนิ่งย่อตัวยิงบอสเพื่อรับ Weapon DMG +40% ใช้ Pinpoint Strike ตอนยิงบอสเดี่ยวเพื่อ Final DMG +35%"
   },
@@ -196,36 +196,97 @@
     "name": "Shattered Maiden",
     "image": "assets/img/items/shattered-maiden.webp",
     "wiki": "https://wikily.gg/once-human/deviations/99000049",
-    "desc_th": "Deviation สายต่อสู้ เคลื่อนที่และโจมตีเอง ทำให้ศัตรูที่ไม่ใช่บอสด้านหน้าติดสถานะ Slowdown และ Chained และได้รับ Explosion DMG เพิ่มขึ้น 70% (เลเวลสูงสุด) — สกิล Designated Target ใช้กำหนดเป้าหมายให้โจมตี (อ่านจากคลิปด้วย Gemini — ควรตรวจสอบในคลิปอีกครั้ง)",
+    "desc_th": "Deviation สายต่อสู้ เคลื่อนที่และโจมตีเอง ทำให้ศัตรูที่ไม่ใช่บอสด้านหน้าติดสถานะ Slowdown และ Chained และได้รับ Explosion DMG เพิ่มขึ้น 70% (เลเวลสูงสุด) — สกิล Designated Target ใช้กำหนดเป้าหมายให้โจมตี (ในคลิปแสดงสกิล Petrifying Gaze และ Shattered Gaze, Skill Rating 5, Activity Rating 5)",
     "timestamp": 79
   },
   "cradle": {
-    "items": [],
-    "desc_th": "ผู้ทำคลิปแนะนำให้ใส่ Cradle Override ตามที่แสดงในคลิปทุกช่อง เพราะเพิ่มดาเมจโดยรวมมาก — Gemini อ่านชื่อได้ประมาณ: Light Weapon Mastery, Tactical Combo, Deviant Energy Defense, Marked Strike แต่ยังยืนยันกับ wikily ไม่ได้ กรุณาดูในคลิปเพื่อความชัวร์",
+    "items": [
+      {
+        "name": "Light Weapon Mastery",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
+      },
+      {
+        "name": "Tactical Combo",
+        "image": "",
+        "wiki": "",
+        "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด"
+      },
+      {
+        "name": "Status Enhancement",
+        "image": "",
+        "wiki": "",
+        "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot"
+      },
+      {
+        "name": "Deviant Energy Defense",
+        "image": "",
+        "wiki": "",
+        "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)"
+      },
+      {
+        "name": "Shield Protection",
+        "image": "",
+        "wiki": "",
+        "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%"
+      },
+      {
+        "name": "Elemental Sense",
+        "image": "",
+        "wiki": "",
+        "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที"
+      },
+      {
+        "name": "Marked Strike",
+        "image": "",
+        "wiki": "",
+        "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye"
+      },
+      {
+        "name": "Explosives Bonus",
+        "image": "",
+        "wiki": "",
+        "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
+      }
+    ],
+    "desc_th": "ผู้ทำคลิปแนะนำให้ใส่ Cradle Override ตามนี้ครบทั้ง 8 ช่อง เพราะเพิ่มดาเมจโดยรวมมาก (ชื่อและเอฟเฟกต์อ่านจากหน้าจอในคลิป)",
     "timestamp": 290
   },
   "food": {
     "items": [
       {
+        "name": "Layered Galaxy",
+        "image": "",
+        "wiki": "https://wikily.gg/once-human/items/30110389",
+        "desc_th": "บัฟ Sweet Layers: Elemental DMG +41% ขณะลอยอยู่กลางอากาศ นาน 30 นาที"
+      },
+      {
+        "name": "Bone-in Deviated Sausage",
+        "image": "",
+        "wiki": "https://wikily.gg/once-human/items/30110324",
+        "desc_th": "บัฟ Boss Scourge: ดาเมจต่อบอส +20% นาน 30 นาที"
+      },
+      {
         "name": "Whimsical Drink",
         "image": "assets/img/items/whimsical-drink.webp",
         "wiki": "https://wikily.gg/once-human/items/30110344",
-        "desc_th": "บัฟ Status Enhancement: เพิ่ม Status DMG นาน 30 นาที (อ่านจากคลิปด้วย Gemini — ควรตรวจสอบในคลิปอีกครั้ง)"
+        "desc_th": "บัฟ Status Enhancement: Status DMG +42% นาน 30 นาที"
       },
       {
         "name": "Stardust Mushroom Soup",
         "image": "",
         "wiki": "https://wikily.gg/once-human/items/30110313",
-        "desc_th": "บัฟ Inexhaustible Stamina: เพิ่ม Max Stamina และความเร็วฟื้น Stamina นาน 30 นาที (ช่วยชดเชย Stamina ที่เสียจากสถานะ Bastille) (อ่านจากคลิปด้วย Gemini — ควรตรวจสอบในคลิปอีกครั้ง)"
+        "desc_th": "บัฟ Inexhaustible Stamina: Max Stamina +27% และความเร็วฟื้น Stamina +41% นาน 30 นาที"
       },
       {
-        "name": "Rabbit Meat (อาหารจากกระต่าย)",
-        "image": "assets/img/items/rabbit-meat.webp",
-        "wiki": "https://wikily.gg/once-human/items/30101009/",
-        "desc_th": "อาหารที่ทำจากกระต่ายให้บัฟ Weakspot DMG +20% (ตามคลิป) — เนื้อดิบไม่มีบัฟ ต้องปรุงก่อน"
+        "name": "Crumbly Bread",
+        "image": "",
+        "wiki": "https://wikily.gg/once-human/items/30110345",
+        "desc_th": "บัฟ Weapon Pro: Weapon DMG +34% นาน 30 นาที (แสดงในคลิปแวบเดียว)"
       }
     ],
-    "desc_th": "ถ้าเลือกสาย Chef จะได้ช่องอาหารเพิ่มเป็นสองเท่า ซ้อนบัฟอาหารได้ 4 อย่างพร้อมกันเพื่อดาเมจสูงสุด เมนูที่ใช้ทั้งหมดดูในคลิป",
+    "desc_th": "ถ้าเลือกสาย Chef จะได้ช่องอาหารเพิ่มเป็นสองเท่า ซ้อนบัฟอาหารได้ 4 อย่างพร้อมกัน — ในคลิปเปิดให้ดู 5 เมนู แต่ไม่ได้ระบุว่าใช้ 4 อย่างไหนพร้อมกัน ตัวเลขเป็นค่าของผู้ทำคลิป (มีโบนัสจากเตาและ Chefosaurus Rex) นอกจากนี้ผู้พากย์พูดถึงบัฟอาหารจากกระต่ายที่ให้ Weakspot DMG +20% แต่ไม่แสดงชื่อเมนูบนหน้าจอ",
     "timestamp": 301
   },
   "hides": {
