@@ -1,0 +1,459 @@
+{
+  "id": "g17-unstable-bomber-full-hp",
+  "title": "G17 Hazardous Object Unstable Bomber — Full HP (ปาปืนระเบิด)",
+  "youtube": "oyI2gH2KyYA",
+  "source_title": "G17 Hazardous Object Build — FULL HP BUILD | Once HumanG17",
+  "author": "Notlsane",
+  "author_url": "https://www.youtube.com/@Notlsane",
+  "tags": [
+    "Unstable Bomber",
+    "Full HP",
+    "PvE",
+    "Pistol"
+  ],
+  "added": "2026-12-03",
+  "summary_th": "บิลด์สาย Unstable Bomber เลือดเต็ม (Full HP) ใช้ปืนพก G17 - Hazardous Object ที่สร้างดาเมจด้วยการปาปืนผ่านปุ่มรีโหลดแทนการยิง ต้องทำ Magazine Capacity ให้ถึง 24 นัดเพื่อดึงศักยภาพเต็มที่ ใช้ SN700 - Gulped Lore เป็นอาวุธรองเพื่อเก็บสแตคเพิ่มดาเมจระเบิด ใส่ชุด Bastille 4 ชิ้น + Renegade 1 ชิ้น และ Key Armor Viper Mask ที่แปลงระยะระเบิดเป็นดาเมจ ค่าสถานะในคลิป: Psi Intensity 1070, Max HP 17119, Status DMG Bonus 207%, Unstable Bomber DMG Bonus 55.8%, Unstable Bomber Range Bonus 130%",
+  "sources": [
+    "https://www.youtube.com/watch?v=oyI2gH2KyYA",
+    "https://wikily.gg/once-human"
+  ],
+  "primary": {
+    "name": "G17 - Hazardous Object",
+    "image": "assets/img/items/g17-hazardous-object.webp",
+    "wiki": "https://wikily.gg/once-human/items/10133405/",
+    "desc_th": "การยิงโดนมีโอกาส 20% ทริกเกอร์ Unstable Bomber การรีโหลดถูกแทนที่ด้วยการปาปืน ใช้กระสุนทั้งหมดสร้าง Unstable Bomber DMG ในรัศมี 3 เมตร (50% + จำนวนกระสุนที่ใช้ × 18% ของ Psi Intensity สูงสุด 480% และทำดาเมจ 28% ต่อ Meta-Human) การปาปืนมีโอกาส 75% ได้กระสุนคืน 75% ของที่ใช้ และโอกาส 25% ได้คืน 25% ทุกครั้งที่ Unstable Bomber สร้างดาเมจ ได้ Unstable Bomber DMG และ Range +10% นาน 10 วินาที ซ้อนได้สูงสุด 5 สแตค — ต้องมีกระสุน 24 นัดเพื่อให้ดาเมจถึงเพดาน",
+    "calibration_th": "Calibration: Rapid Shot Style + Elemental DMG (Fire Rate +25%, Magazine Capacity +40%, Attack -15%) ช่วยเพิ่มความจุแม็กกาซีนให้ถึง 24 นัด",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเห็นเฉพาะไอคอนที่ติดตั้ง ไม่แสดงชื่อ (นาที 1:42)",
+        "timestamp": 102
+      },
+      {
+        "slot": "Optic",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเห็นศูนย์เล็งบนตัวปืน แต่ไม่แสดงชื่อ (นาที 1:42)",
+        "timestamp": 102
+      },
+      {
+        "slot": "Tactical",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเห็นเฉพาะไอคอนที่ติดตั้ง ไม่แสดงชื่อ (นาที 1:44)",
+        "timestamp": 104
+      },
+      {
+        "slot": "Magazine",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่แสดงชื่อ เป้าหมายคือ Magazine Capacity รวม 24 นัด (นาที 1:44)",
+        "timestamp": 104
+      },
+      {
+        "slot": "Ammo",
+        "name": "Pistol AP Ammo",
+        "image": "assets/img/items/pistol-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150331/",
+        "desc_th": "กระสุนเจาะเกราะสำหรับปืนพก"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Super Charged",
+        "image": "assets/img/items/super-charged.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19408014",
+        "variant": "Unstable Bomber (Flash)",
+        "desc_th": "เมื่อทริกเกอร์ Unstable Bomber ได้รับ Unstable Bomber DMG +5% นาน 3 วินาที ซ้อนได้สูงสุด 6 ครั้ง (Flash Effect: Unstable Bomber DMG +5%) — ต้องใช้เวอร์ชัน <Unstable Bomber> เพราะให้ Unstable Bomber trigger range +20% ซึ่งมีผลกับดาเมจโดยตรง"
+      }
+    ],
+    "timestamp": 74
+  },
+  "secondary": {
+    "name": "SN700 - Gulped Lore",
+    "image": "assets/img/items/sn700-gulped-lore.webp",
+    "wiki": "https://wikily.gg/once-human/items/10511305/",
+    "desc_th": "ยิงโดนมีโอกาส 30% ทริกเกอร์ Unstable Bomber (โดน Weakspot เพิ่มเป็น 90%) หลังกำจัดเป้าหมาย Unstable Bomber range -10% และ DMG coefficient +20% นาน 30 วินาที ซ้อนได้ 5 สแตค (รวม +100%) Unstable Bomber ติด Crit แน่นอน และทุก Weakspot DMG bonus 1% ได้ Unstable Bomber Crit DMG +1% — วิธีเก็บสแตคในคลิป: เปิดใช้ Voodoo Doll แล้วกำจัดศัตรู",
+    "calibration_th": "Calibration: Rapid Shot Style + Elemental DMG (Bolt-pulling Speed +50%, Post-Fire Delay -50%, Reload Efficiency +15%, Attack -10%)",
+    "accessories": [
+      {
+        "slot": "Ammo",
+        "name": "Sniper Rifle AP Ammo",
+        "image": "assets/img/items/sniper-rifle-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150334/",
+        "desc_th": "กระสุนเจาะเกราะสำหรับสไนเปอร์ไรเฟิล"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Super Charged",
+        "image": "assets/img/items/super-charged.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19408014",
+        "variant": "Unstable Bomber (Flash)",
+        "desc_th": "เมื่อทริกเกอร์ Unstable Bomber ได้รับ Unstable Bomber DMG +5% นาน 3 วินาที ซ้อนได้สูงสุด 6 ครั้ง (Flash Effect: Unstable Bomber DMG +5%)"
+      }
+    ],
+    "timestamp": 106
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Renegade Hood",
+      "image": "assets/img/items/renegade-hood.webp",
+      "wiki": "https://wikily.gg/once-human/items/21000805",
+      "mod": {
+        "name": "Deviation Expert",
+        "image": "assets/img/items/deviation-expert.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201124",
+        "variant": "Rhythm Deviant Energy (Flash)",
+        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% (Flash Effect: Status DMG +2%) ค่าเสริม Rhythm: Elemental DMG +8% และ Status DMG +6% เมื่อ HP ตั้งแต่ 70% ขึ้นไปได้เพิ่มอีก +8% และ +6%"
+      },
+      "core_effect_th": "โบนัส 1 ชิ้นของ Renegade: Reload Speed +10%",
+      "skin": "Starfall Down"
+    },
+    {
+      "slot": "Mask",
+      "name": "Viper Mask",
+      "image": "assets/img/items/viper-mask.webp",
+      "wiki": "https://wikily.gg/once-human/items/26013105",
+      "key": true,
+      "mod": {
+        "name": "Pinpoint Strike",
+        "image": "assets/img/items/pinpoint-strike.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19206165",
+        "variant": "Unstable Bomber",
+        "desc_th": "เมื่อ Unstable Bomber โดนศัตรูเพียงตัวเดียว Unstable Bomber Final DMG +35% ค่าเสริม: Unstable Bomber DMG +6%, Unstable Bomber trigger range +20%, Blast DMG +6%"
+      },
+      "core_effect_th": "Key Armor: Unstable Bomber range +50% และทุก Unstable Bomber range bonus 2% ได้ Unstable Bomber DMG coefficient +1%",
+      "skin": "Starfall Down"
+    },
+    {
+      "slot": "Top",
+      "name": "Bastille Top",
+      "image": "assets/img/items/bastille-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22001202/",
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Rhythm Deviant Energy",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที)"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Wasteland Wolf Skin"
+    },
+    {
+      "slot": "Pants",
+      "name": "Bastille Pants",
+      "image": "assets/img/items/bastille-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23001205/",
+      "mod": {
+        "name": "Precision Charge",
+        "image": "assets/img/items/precision-charge.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19203185/",
+        "variant": "Downstar Deviant Energy (Flash)",
+        "desc_th": "ทุกอัตราการยิงโดน Weakspot 10% ของแม็กกาซีนก่อนหน้า ได้ Elemental DMG +4% สูงสุด 24% นาน 10 วินาที รีโหลดแล้วเริ่มนับใหม่ (Flash Effect: Elemental DMG +2%) — ผู้ทำคลิปบอกว่าเลือกใช้เพราะได้โบนัส 4% สม่ำเสมอทุกสถานการณ์"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Wasteland Wolf Skin"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Bastille Gloves",
+      "image": "assets/img/items/bastille-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25001204/",
+      "mod": {
+        "name": "Elemental Overload",
+        "image": "assets/img/items/elemental-overload.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500648",
+        "variant": "Aero Deviant Energy (Flash)",
+        "desc_th": "Element DMG (Blaze, Frost, Shock, Blast) +18% (Flash Effect: Elemental DMG +2%) ค่าเสริม Aero: Status DMG +6% และ Elemental DMG +8% เมื่อโจมตีกลางอากาศได้เพิ่มอีก +3% และ +4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "หนังคุณภาพสีทอง (Legendary) ชนิดใดก็ได้"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Bastille Boots",
+      "image": "assets/img/items/bastille-boots.webp",
+      "wiki": "https://wikily.gg/once-human/items/24001205/",
+      "mod": {
+        "name": "Covered Advance",
+        "image": "assets/img/items/covered-advance.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500588/",
+        "variant": "Downstar Deviant Energy",
+        "desc_th": "ไม่รับดาเมจเป็นเวลา 4 วินาที ได้ Melee, Weapon และ Status DMG +20% นาน 30 วินาที เมื่อครบเวลาเอฟเฟกต์จะรีเซ็ต"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Starfall Cowhide"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอในคลิป: Bastille 4 ชิ้น (Top, Pants, Gloves, Boots) + Renegade 1 ชิ้นที่หมวก + Key Armor หน้ากาก Viper Mask",
+  "armor_timestamp": 132,
+  "set_effects_th": {
+    "key_effect": "Viper Mask เพิ่ม Unstable Bomber range +50% และแปลงทุก range bonus 2% เป็น Unstable Bomber DMG coefficient +1% จึงเน้น Mod เวอร์ชัน <Unstable Bomber> ที่ให้ trigger range +20% ทั้งที่อาวุธและหน้ากาก และเข้ากับ G17 ที่สะสม Range +10% ต่อสแตค (สูงสุด 5 สแตค)",
+    "set_bonus": [
+      "Bastille 1: เมื่อ HP ตั้งแต่ 70% ขึ้นไป Weapon DMG และ Status DMG +10% (เหมาะกับสาย Full HP)",
+      "Bastille 2: Reload Speed +15%",
+      "Bastille 3: หลังรีโหลดเสร็จหรือใช้เข็มฮีล ได้สถานะ Bastille นาน 10 วินาที ระหว่างนั้น Weapon DMG และ Status DMG +10% และถ้า HP ตั้งแต่ 70% ขึ้นไปได้เพิ่มอีก +10% (ยิงโดนจะรีเฟรชระยะเวลา)",
+      "Bastille 4: ระหว่างสถานะ Bastille ถ้า Sanity ต่ำจะลด Max HP สูงสุด 20% และได้ Armor 1 สแตค/วินาที เมื่อครบ 5 สแตคจะใช้ Armor ทั้งหมดเพื่อฟื้น HP 15% ของ Max HP และได้ Shield ในปริมาณเท่ากัน",
+      "Renegade 1: Reload Speed +10%"
+    ],
+    "playstyle": "หลักการ: เปิด Voodoo Doll แล้วกำจัดศัตรูเพื่อเก็บสแตค SN700 ให้ครบ 5 (ดาเมจระเบิด +100% นาน 30 วินาที) จากนั้นใช้ G17 กดปุ่มรีโหลดเพื่อปาปืนระเบิดแทนการยิง รักษา HP ตั้งแต่ 70% ขึ้นไปเพื่อเปิดโบนัส Bastille และ Mod แบบ Rhythm โจมตีขณะลอยกลางอากาศเพื่อรับโบนัสจาก Aero, Starfall Down และ Layered Galaxy"
+  },
+  "deviation": {
+    "name": "Voodoo Doll - Starfall Inversion",
+    "image": "assets/img/items/voodoo-doll-starfall-inversion.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/96104701/",
+    "desc_th": "Deviation สายต่อสู้ ช่วยรับดาเมจครึ่งหนึ่งแทนผู้เล่น สกิล Designated Target กำหนดเป้าหมาย: ถ้าเป็นเพื่อนจะช่วยแบ่งรับดาเมจ ถ้าเป็นศัตรูศัตรูจะรับดาเมจส่วนหนึ่งแทนผู้เล่น (ข้อมูล wikily เลเวล 1) ผู้ทำคลิปบอกว่าลดความต้านทานของบอสได้มาก ช่วยเก็บสแตค SN700 และเพิ่มความอึด — ในคลิปใช้ Skill Rating 5, Activity Rating 5 พร้อม Trait: Elemental DMG Bonus -3 (Elemental DMG +27% เมื่อเรียกใช้), Voodoo Doll - Fluffy Curse (Energy Recovery Speed +10%), Voodoo Doll - Starfall Inversion (ซิงค์สกิลแล้วฟื้น Deviant Power 1 หน่วยทุก 8 วินาที ผลเพิ่มขึ้น 50% ขณะลอยกลางอากาศ) และ Moonlight Assault (ฟื้น Deviant Energy และ Mood เร็วขึ้นตอนกลางคืน)",
+    "timestamp": 200
+  },
+  "cradle": {
+    "rows": [
+      {
+        "unlock_th": "",
+        "items": [
+          {
+            "name": "Light Weapon Mastery",
+            "image": "assets/img/items/cradle-light-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด",
+            "used": true
+          },
+          {
+            "name": "Heavy Weapon Mastery",
+            "image": "assets/img/items/cradle-heavy-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ไรเฟิลจู่โจม, ลูกซอง หรืออาวุธหนัก"
+          },
+          {
+            "name": "Precision Weapon Mastery",
+            "image": "assets/img/items/cradle-precision-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้สไนเปอร์, SMG หรือหน้าไม้"
+          },
+          {
+            "name": "Resilience",
+            "image": "assets/img/items/cradle-resilience.webp",
+            "wiki": "",
+            "desc_th": "Shield รับดาเมจจากมอนสเตอร์ลดลง 30%",
+            "used": true
+          },
+          {
+            "name": "Rapid Aid",
+            "image": "assets/img/items/cradle-rapid-aid.webp",
+            "wiki": "",
+            "desc_th": "คูลดาวน์การใช้ยา -30% เมื่อ HP ต่ำกว่า 40% ใช้ยาเร็วขึ้น 30% และผลการฮีลของยา +15%"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 15 หรือ Scenario Phase 2",
+        "items": [
+          {
+            "name": "Tactical Combo",
+            "image": "assets/img/items/cradle-tactical-combo.webp",
+            "wiki": "",
+            "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด"
+          },
+          {
+            "name": "Status Enhancement",
+            "image": "assets/img/items/cradle-status-enhancement.webp",
+            "wiki": "",
+            "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot",
+            "used": true
+          },
+          {
+            "name": "Deviant Energy Defense",
+            "image": "assets/img/items/cradle-deviant-energy-defense.webp",
+            "wiki": "",
+            "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)",
+            "used": true
+          },
+          {
+            "name": "Energy Surge",
+            "image": "assets/img/items/cradle-energy-surge.webp",
+            "wiki": "",
+            "desc_th": "ช่วงกลางคืน (21:00–03:00) Deviation ฟื้น Deviant Power 1 หน่วยทุก 8 วินาที",
+            "used": true
+          },
+          {
+            "name": "Shield Protection",
+            "image": "assets/img/items/cradle-shield-protection.webp",
+            "wiki": "",
+            "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 25 หรือ Scenario Phase 3",
+        "items": [
+          {
+            "name": "Deadly Combo",
+            "image": "assets/img/items/cradle-deadly-combo.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์เอฟเฟกต์กระสุน (Bounce และ Shrapnel) ดาเมจเอฟเฟกต์กระสุน +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Elemental Sense",
+            "image": "assets/img/items/cradle-elemental-sense.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที",
+            "used": true
+          },
+          {
+            "name": "Steady Hand",
+            "image": "assets/img/items/cradle-steady-hand.webp",
+            "wiki": "",
+            "desc_th": "เมื่อมีบัฟ (เช่น Fortress Warfare, Fast Gunner) Weapon DMG +10% และ Weakspot DMG +25%"
+          },
+          {
+            "name": "Marked Strike",
+            "image": "assets/img/items/cradle-marked-strike.webp",
+            "wiki": "",
+            "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye"
+          },
+          {
+            "name": "Robust",
+            "image": "assets/img/items/cradle-robust.webp",
+            "wiki": "",
+            "desc_th": "โจมตีเบา Melee DMG +5% โจมตีหนัก Melee DMG +10% แต่ละผลซ้อนได้สูงสุด 25% นาน 8 วินาที"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Extreme Freezing",
+            "image": "assets/img/items/cradle-extreme-freezing.webp",
+            "wiki": "",
+            "desc_th": "เมื่อสร้าง Frost Elemental DMG ได้ Frost Vortex DMG +2.5% และทำให้ Deviant ติด Slowdown 3% นาน 8 วินาที ซ้อนได้ 10 สแตค ครบแล้วแช่แข็งเป้าหมาย (1 ครั้งต่อเป้าหมาย)"
+          },
+          {
+            "name": "Blazing Detonation",
+            "image": "assets/img/items/cradle-blazing-detonation.webp",
+            "wiki": "",
+            "desc_th": "ทำให้ติด Burn ซ้ำบนเป้าที่ติด Burn อยู่แล้ว จะสร้าง Burn DMG ทันที 1 ครั้ง (คูลดาวน์ 3 วินาที) และได้ Burn DMG +25% นาน 10 วินาที"
+          },
+          {
+            "name": "Invincible Strike",
+            "image": "assets/img/items/cradle-invincible-strike.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Weakspot DMG ได้ Shrapnel DMG +2.5% และ Shrapnel Crit DMG +3.5% นาน 6 วินาที ซ้อนได้ 10 สแตค ครบแล้วดาเมจ Shrapnel ที่ลดตามระยะ -50%"
+          },
+          {
+            "name": "Bounce Rampage",
+            "image": "assets/img/items/cradle-bounce-rampage.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Bounce ได้ Bounce DMG +5% นาน 15 วินาที ซ้อนได้ 5 สแตค"
+          },
+          {
+            "name": "Explosives Bonus",
+            "image": "assets/img/items/cradle-explosives-bonus.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Heavy Strike",
+            "image": "assets/img/items/cradle-heavy-strike.webp",
+            "wiki": "",
+            "desc_th": "ระยะ Fortress Warfare +50% หลังเปิดใช้ได้ Weapon DMG +25% นาน 8 วินาที (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Transient Impact",
+            "image": "assets/img/items/cradle-transient-impact.webp",
+            "wiki": "",
+            "desc_th": "สร้าง Power Surge DMG แล้วได้ Power Surge DMG +2.5% นาน 6 วินาที ซ้อนได้ 10 สแตค"
+          },
+          {
+            "name": "Bounty Hunter",
+            "image": "assets/img/items/cradle-bounty-hunter.webp",
+            "wiki": "",
+            "desc_th": "มาร์กเป้าหมายครั้งแรกได้ Attack +2% นาน 15 วินาที ซ้อนได้ 5 สแตค มาร์กซ้ำได้ Weapon DMG +3% นาน 10 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Fast Pursuit",
+            "image": "assets/img/items/cradle-fast-pursuit.webp",
+            "wiki": "",
+            "desc_th": "ทริกเกอร์ Fast Gunner แล้วสุ่มได้ Attack +3%, Crit Rate +3% หรือ Crit DMG +8% นาน 12 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Brawl Boost",
+            "image": "assets/img/items/cradle-brawl-boost.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Melee DMG ได้ DMG Reduction +5% และ Movement Speed +5% นาน 6 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          }
+        ]
+      }
+    ],
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ (8 ช่อง อ่านจากเครื่องหมาย E บนหน้าจอในคลิป) คลิปแสดงเฉพาะไอคอน ชื่อและเอฟเฟกต์จึงเทียบจากตำแหน่งในผัง Cradle Override ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
+    "timestamp": 187
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Stardust Energy Drink",
+        "image": "assets/img/items/stardust-energy-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110301",
+        "desc_th": "บัฟ Skybound: กระโดดสองชั้นได้ นาน 30 นาที"
+      },
+      {
+        "name": "Whimsical Drink",
+        "image": "assets/img/items/whimsical-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110344",
+        "desc_th": "บัฟ Status Enhancement: Status DMG +42% นาน 30 นาที"
+      },
+      {
+        "name": "Popcorn",
+        "image": "assets/img/items/popcorn.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110375/",
+        "desc_th": "บัฟ Intense Blast: Unstable Bomber DMG +13% นาน 30 นาที"
+      },
+      {
+        "name": "Layered Galaxy",
+        "image": "assets/img/items/layered-galaxy.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110389",
+        "desc_th": "บัฟ Sweet Layers: Elemental DMG +41% ขณะลอยอยู่กลางอากาศ นาน 30 นาที"
+      }
+    ],
+    "desc_th": "เครื่องดื่ม 2 อย่าง (Stardust Energy Drink, Whimsical Drink) และอาหาร 2 อย่าง (Popcorn, Layered Galaxy) ตัวเลขของ Whimsical Drink และ Popcorn เป็นค่าบนหน้าจอของผู้ทำคลิป (มีโบนัสจากเตาและ Chefosaurus Rex) ส่วน Layered Galaxy ใช้ตัวเลขจากข้อมูลไอเทมที่มีอยู่แล้วในเว็บ อาจต่างจากในคลิป",
+    "timestamp": 191
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Starfall Down",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ใช้กับหมวกและหน้ากาก — หมวก: Pollution Resist +15, หน้ากาก: Status DMG +15% ขณะลอยกลางอากาศ (ตามที่ผู้ทำคลิปบอก)"
+      },
+      {
+        "name": "Wasteland Wolf Skin",
+        "image": "assets/img/items/wasteland-wolf-skin.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310104/",
+        "desc_th": "ใช้กับเสื้อและกางเกง: Max Stamina +20, Sprint Speed +5% ต่อชิ้น"
+      },
+      {
+        "name": "Starfall Cowhide",
+        "image": "assets/img/items/starfall-cowhide.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310133",
+        "desc_th": "ใช้กับรองเท้า: Max Stamina +10 และใช้ Stamina ลดลง 5% ขณะลอยกลางอากาศ"
+      }
+    ],
+    "timestamp": 148
+  }
+}
