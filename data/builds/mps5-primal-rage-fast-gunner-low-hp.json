@@ -1,0 +1,467 @@
+{
+  "id": "mps5-primal-rage-fast-gunner-low-hp",
+  "title": "MPS5 Primal Rage Fast Gunner — Low HP + Shield (โซโล่บอส Echo ไม่ต้องรีโหลด)",
+  "youtube": "24zYRbNXhQw",
+  "source_title": "NEW BEST PRIMAL RAGE BUILD | EASY SOLO DUNGEON | Once Human",
+  "author": "xub chillin",
+  "author_url": "https://www.youtube.com/@xubchillin1616",
+  "tags": [
+    "Fast Gunner",
+    "Low HP",
+    "Shield",
+    "PvE",
+    "Boss",
+    "Solo"
+  ],
+  "added": "2026-12-03",
+  "summary_th": "บิลด์สาย Fast Gunner ด้วย MPS5 - Primal Rage ที่ดึงกระสุนสำรองมายิงต่อได้โดยไม่ต้องรีโหลด เน้น Sanity ต่ำ/HP ต่ำเพื่อเปิดโบนัส Mod แบบ Lunar และใช้ Shield จากชุด Savior 3 ชิ้นให้อึด จับคู่ Dark Resonance 2 ชิ้นและ Key Armor Charmed Mag Top อาวุธรองคือ FP9 - Additional Rules ใช้ Deviation ZapCam - Lunar Oracle ผู้ทำคลิปใช้โซโล่บอส The Echo Lv. 60 ค่าสถานะในคลิป (ขณะถือ MPS5): Attack 585, Fire Rate 825, Magazine Capacity 22, Psi Intensity 1070, Max HP 17516",
+  "sources": [
+    "https://www.youtube.com/watch?v=24zYRbNXhQw",
+    "https://wikily.gg/once-human"
+  ],
+  "primary": {
+    "name": "MPS5 - Primal Rage",
+    "image": "assets/img/items/mps5-primal-rage.webp",
+    "wiki": "https://wikily.gg/once-human/items/10323405",
+    "desc_th": "ยิงโดนมีโอกาส 35% ทริกเกอร์ Fast Gunner โดยใช้ HP 1% ของ Max HP เมื่อกระสุนในแม็กกาซีนเหลือ 1 นัดจะยิงกระสุนสำรองต่อ (HP ไม่ลดจนตาย) ยิงโดนฟื้น HP ที่เสียไป 0.1% × จำนวนสแตค Fast Gunner และทุกครั้งที่ HP เปลี่ยนแปลง 1% ได้ Weapon DMG +1% นาน 5 วินาที แต่ละสแตคนับเวลาแยกกัน ซ้อนได้สูงสุด 80 สแตค",
+    "calibration_th": "Calibration: Assault Style (Attack +20%, Magazine Capacity -25%, Accuracy -50%) — ค่าบนหน้าอาวุธในคลิป: Crit Rate 22.4%, Crit DMG 30%, Weakspot DMG 55%",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "เห็นบนตัวปืน แต่ไม่พบชื่อในเฟรมที่ตรวจ (นาที 1:21)",
+        "timestamp": 81
+      },
+      {
+        "slot": "Optic",
+        "name": "Compact Reflex Sight",
+        "image": "assets/img/items/compact-reflex-sight.webp",
+        "wiki": "https://wikily.gg/once-human/items/16101240",
+        "desc_th": "ศูนย์เล็งซูม 2 เท่า Mobility +20%, Aiming Speed +20%, Accuracy +6%"
+      },
+      {
+        "slot": "Tactical",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ไม่พบชื่อในเฟรมที่ตรวจ (นาที 1:21)",
+        "timestamp": 81
+      },
+      {
+        "slot": "Magazine",
+        "name": "Tactical SMG Mag",
+        "image": "assets/img/items/tactical-smg-mag.webp",
+        "wiki": "https://wikily.gg/once-human/items/16403230",
+        "desc_th": "Reload Speed +15%, Mobility +10%, Accuracy +8% ใช้กับ SMG (ไม่เพิ่มความจุแม็กกาซีน)"
+      },
+      {
+        "slot": "Ammo",
+        "name": "Medium-Caliber AP Ammo",
+        "image": "assets/img/items/medium-caliber-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150333/",
+        "desc_th": "กระสุนเจาะเกราะ สำหรับไรเฟิล, LMG และ SMG"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Precision Rush",
+        "image": "assets/img/items/precision-rush.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500018",
+        "variant": "Fast Gunner (Flash)",
+        "desc_th": "ขณะ Fast Gunner ทำงาน Weakspot DMG เพิ่มขึ้นในช่วง 3 วินาที สูงสุด +45% (Flash Effect: ขณะอยู่ในสถานะ Fast Gunner ดาเมจ +5%) ค่าเสริมขณะอยู่ในสถานะ Fast Gunner: Weapon DMG +8%, Crit DMG +20%, Weakspot DMG +12% และ DMG Boost ทั้งหมด +3%"
+      }
+    ],
+    "timestamp": 69
+  },
+  "secondary": {
+    "name": "FP9 - Additional Rules",
+    "image": "assets/img/items/fp9-additional-rules.webp",
+    "wiki": "https://wikily.gg/once-human/items/10361405/",
+    "desc_th": "ยิงโดนเป้าหมายทริกเกอร์ Fortress Warfare (คูลดาวน์ 10 วินาที) ขณะอยู่ในสถานะ Fortress ได้ Crit Rate +15% หลังใช้สกิล Deviation กระสุนสร้าง Elemental Status DMG 120% ของ Attack (ธาตุขึ้นกับ Deviation) และการรีโหลดตอนแม็กกาซีนว่างฟื้น Deviant Power เท่ากับ 25% ของความจุแม็กกาซีน สูงสุด 20 หน่วยต่อครั้ง (ข้อมูลเอฟเฟกต์จาก wikily) — อาวุธระยะประชิดในคลิปคือ Kukri [Light-striker Style]: กำจัดเป้าหมายแล้วอาวุธทุกชิ้นได้ Attack +30% และ Crit Rate +15% นาน 10 วินาที",
+    "calibration_th": "Calibration: ไม่พบในเฟรมที่ตรวจ (ดูในคลิป)",
+    "accessories": [
+      {
+        "slot": "Magazine",
+        "name": "Weighted SMG Mag",
+        "image": "assets/img/items/weighted-smg-mag.webp",
+        "wiki": "https://wikily.gg/once-human/items/16403340",
+        "desc_th": "ความจุแม็กกาซีน +10, Stability -14% ใช้กับ SMG (ในคลิปแม็กกาซีน FP9 มี 64 นัด)"
+      },
+      {
+        "slot": "Muzzle / Optic / Tactical / Ammo",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ไม่พบชื่ออุปกรณ์ช่องอื่นในเฟรมที่ตรวจ (นาที 1:00)",
+        "timestamp": 60
+      }
+    ],
+    "mods": [
+      {
+        "name": "Vulnerability Amplifier",
+        "image": "assets/img/items/vulnerability-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19405045",
+        "variant": "The Bull's Eye (Flash)",
+        "desc_th": "The Bull's Eye เพิ่ม Vulnerability +8% (Flash Effect: ดาเมจต่อเป้าหมายที่ติด The Bull's Eye +5%) ค่าเสริม: ระยะเวลา The Bull's Eye +15%, Crit DMG +18% และ Weakspot DMG +12% ต่อเป้าหมายที่ติด The Bull's Eye และ DMG Boost ทั้งหมด +3%"
+      }
+    ],
+    "timestamp": 51
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Savior Helmet",
+      "image": "assets/img/items/savior-helmet.webp",
+      "wiki": "https://wikily.gg/once-human/items/21000905/",
+      "mod": {
+        "name": "Momentum Up",
+        "image": "assets/img/items/momentum-up.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201185",
+        "variant": "Lunar",
+        "desc_th": "Fire Rate +10% ในครึ่งแรกของแม็กกาซีน และ Weapon DMG +30% ในครึ่งหลัง ค่าเสริม: ยิ่ง HP ต่ำยิ่งได้ Crit DMG (สูงสุด +30%), Weapon DMG (สูงสุด +12%) และ DMG Reduction ต่อ Deviant (สูงสุด +9.6%) กับดาเมจต่อ Great Ones +3.6% — ในคลิปเปิดเวอร์ชัน Crescent (โบนัสตาม Shield) ให้ดูด้วย"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Mask",
+      "name": "Dark Resonance Mask",
+      "image": "assets/img/items/dark-resonance-mask.webp",
+      "wiki": "https://wikily.gg/once-human/items/26003805/",
+      "mod": {
+        "name": "Blitzkrieg",
+        "image": "assets/img/items/blitzkrieg.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19206275",
+        "variant": "Fast Gunner",
+        "desc_th": "สแตคสูงสุดของ Fast Gunner +5 และแต่ละสแตคให้ Fire Rate เพิ่มอีก +1% ค่าเสริมขณะอยู่ในสถานะ Fast Gunner: Weapon DMG +8%, Crit DMG +20%, Weakspot DMG +12% และ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Dark Resonance",
+      "skin": "Starfall Cowhide"
+    },
+    {
+      "slot": "Top",
+      "name": "Charmed Mag Top",
+      "image": "assets/img/items/charmed-mag-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22013105/",
+      "key": true,
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Lunar (Flash)",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) (Flash Effect: Max HP +5%) ค่าเสริม: ยิ่ง HP ต่ำยิ่งได้ Crit DMG (สูงสุด +30%), Weapon DMG (สูงสุด +12%) และ DMG Reduction ต่อ Deviant (สูงสุด +12%) กับ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "Key Armor: ขณะอยู่ในสถานะ Fast Gunner ยิ่งกระสุนเหลือน้อย ยิ่งมีโอกาสยิงกระสุนเพิ่มอีก 1 นัด สูงสุด 40%",
+      "skin": "Lunar Wolf Skin"
+    },
+    {
+      "slot": "Pants",
+      "name": "Dark Resonance Pants",
+      "image": "assets/img/items/dark-resonance-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23003805/",
+      "mod": {
+        "name": "Deadshot",
+        "image": "assets/img/items/deadshot.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19203145/",
+        "variant": "Aero (Flash)",
+        "desc_th": "ทุกครั้งที่ติด Crit ด้วยอาวุธที่ไม่ใช่ระยะประชิด ได้ Crit DMG +5% สูงสุด 45% ผลจะหายเมื่อรีโหลดครั้งถัดไป (Flash Effect: Crit DMG +2%) ค่าเสริม: Weapon DMG +6% และ Crit DMG +15% (โจมตีกลางอากาศได้เพิ่มอีก +3% และ +7.5%), DMG Boost ทั้งหมด +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Dark Resonance",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Savior Gloves",
+      "image": "assets/img/items/savior-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25000905/",
+      "mod": {
+        "name": "Crit Amplifier",
+        "image": "assets/img/items/crit-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19205125",
+        "variant": "Aero (Flash)",
+        "desc_th": "Crit Rate +10%, Crit DMG +15% (Flash Effect: Crit DMG +2%) ค่าเสริม: Weapon DMG +6% และ Crit DMG +15% (โจมตีกลางอากาศได้เพิ่มอีก +3% และ +7.5%), DMG Boost ทั้งหมด +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Savior Shoes",
+      "image": "assets/img/items/savior-shoes.webp",
+      "wiki": "https://wikily.gg/once-human/items/24000905",
+      "mod": {
+        "name": "Rush Hour",
+        "image": "assets/img/items/rush-hour.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19204135",
+        "variant": "Downstar (Flash)",
+        "desc_th": "ทุกๆ HP ที่เสียไป 10% ได้รับ Melee, Weapon และ Status DMG +4% (Flash Effect: Melee/Weapon/Status DMG +1.5%) ค่าเสริม: Weapon DMG +6% และ Crit DMG +15% (เพิ่มอีกสูงสุด +3% และ +7.5% เมื่อศัตรูอยู่ต่ำกว่าเรา สูงสุดที่ 5 เมตร), DMG Boost ทั้งหมด +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอในคลิป: Savior 3 ชิ้น (Helmet, Gloves, Shoes) + Dark Resonance 2 ชิ้น (Mask, Pants) + Key Armor เสื้อ Charmed Mag Top",
+  "armor_timestamp": 96,
+  "set_effects_th": {
+    "key_effect": "Charmed Mag Top ทำให้ขณะอยู่ในสถานะ Fast Gunner ยิ่งกระสุนเหลือน้อยยิ่งมีโอกาสยิงกระสุนเพิ่ม สูงสุด 40% — เข้ากับ MPS5 - Primal Rage ที่ยิงกระสุนสำรองต่อเมื่อแม็กกาซีนเหลือ 1 นัด จึงอยู่ในช่วงกระสุนน้อยได้ต่อเนื่อง",
+    "set_bonus": [
+      "Savior 1: Medicine Cooldown Haste 0.2 (ค่าตามหน้าจอในคลิป)",
+      "Savior 2: ขณะมี Shield ได้ Weapon DMG และ Status DMG +10%",
+      "Savior 3: ยิงโดนจะใช้ HP 8% ของ HP ปัจจุบัน สร้าง Shield ชั่วคราว 5% ของ Max HP นาน 30 วินาที (คูลดาวน์ 0.5 วินาที) เมื่อ Shield เกิน 40% การยิงโดนจะรีเฟรชเวลา Shield และบัฟดาเมจโดยไม่เสีย HP ทุกครั้งที่ใช้ HP ได้ Weapon DMG และ Status DMG +5% ซ้อนได้ 4 สแตค นาน 12 วินาที",
+      "Dark Resonance 1: ใช้ Ultimate แล้วได้ Shield ชั่วคราว 10% นาน 10 วินาที",
+      "Dark Resonance 2: เมื่อ Deviant Power ไม่เต็ม ได้ Weapon DMG และ Status DMG +12%"
+    ],
+    "playstyle": "หลักการ (สรุปจากเอฟเฟกต์ไอเทมและภาพในคลิป): ใช้ Sanity Corrosion Capsule ลด Sanity เพื่อให้ HP ต่ำและเปิดโบนัส Lunar เรียก ZapCam แล้วยิง FP9 เพื่อเปิด Fortress Warfare และรีโหลดตอนแม็กกาซีนว่างเพื่อฟื้น Deviant Power จากนั้นสลับมายิง MPS5 ค้างยาวโดยไม่รีโหลด เพื่อรักษาสแตค Fast Gunner, Deadshot และ Shield จากชุด Savior ยิงจุดอ่อนและยิงกลางอากาศเมื่อทำได้"
+  },
+  "deviation": {
+    "name": "ZapCam - Lunar Oracle",
+    "image": "assets/img/items/zapcam-lunar-oracle.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/96100304/",
+    "desc_th": "Deviation สายต่อสู้ ค้นหาเป้าหมายแล้ววาร์ปไปถ่ายภาพ สร้าง Status DMG และทำให้เป้าหมายรับ Weapon DMG เพิ่มขึ้น 37.8% (เลเวล 5) อีกสกิลเกาะหลังผู้เล่น ขณะเล็งจะล็อกส่วนของศัตรูแล้วสร้างดาเมจ ยิ่งยิงโดนมากยิ่งล็อกเร็ว (ข้อมูล wikily) — ในคลิปแสดงสกิล Rapid Fire และ World ZapCam, Skill Rating 5, Activity Rating 5 พร้อม Trait: ZapCam - Lunar Oracle (ซิงค์สกิลแล้วได้ Weapon DMG +5% และคูณ 1.5 เมื่อ Sanity ต่ำกว่า 30%), Crack Shot, Crit Rate -3 และ Moonlight Assault",
+    "timestamp": 21
+  },
+  "cradle": {
+    "rows": [
+      {
+        "unlock_th": "",
+        "items": [
+          {
+            "name": "Light Weapon Mastery",
+            "image": "assets/img/items/cradle-light-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
+          },
+          {
+            "name": "Heavy Weapon Mastery",
+            "image": "assets/img/items/cradle-heavy-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ไรเฟิลจู่โจม, ลูกซอง หรืออาวุธหนัก"
+          },
+          {
+            "name": "Precision Weapon Mastery",
+            "image": "assets/img/items/cradle-precision-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้สไนเปอร์, SMG หรือหน้าไม้",
+            "used": true
+          },
+          {
+            "name": "Resilience",
+            "image": "assets/img/items/cradle-resilience.webp",
+            "wiki": "",
+            "desc_th": "Shield รับดาเมจจากมอนสเตอร์ลดลง 30%",
+            "used": true
+          },
+          {
+            "name": "Rapid Aid",
+            "image": "assets/img/items/cradle-rapid-aid.webp",
+            "wiki": "",
+            "desc_th": "คูลดาวน์การใช้ยา -30% เมื่อ HP ต่ำกว่า 40% ใช้ยาเร็วขึ้น 30% และผลการฮีลของยา +15%"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 15 หรือ Scenario Phase 2",
+        "items": [
+          {
+            "name": "Tactical Combo",
+            "image": "assets/img/items/cradle-tactical-combo.webp",
+            "wiki": "",
+            "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด",
+            "used": true
+          },
+          {
+            "name": "Status Enhancement",
+            "image": "assets/img/items/cradle-status-enhancement.webp",
+            "wiki": "",
+            "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot"
+          },
+          {
+            "name": "Deviant Energy Defense",
+            "image": "assets/img/items/cradle-deviant-energy-defense.webp",
+            "wiki": "",
+            "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)",
+            "used": true
+          },
+          {
+            "name": "Energy Surge",
+            "image": "assets/img/items/cradle-energy-surge.webp",
+            "wiki": "",
+            "desc_th": "ช่วงกลางคืน (21:00–03:00) Deviation ฟื้น Deviant Power 1 หน่วยทุก 8 วินาที"
+          },
+          {
+            "name": "Shield Protection",
+            "image": "assets/img/items/cradle-shield-protection.webp",
+            "wiki": "",
+            "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 25 หรือ Scenario Phase 3",
+        "items": [
+          {
+            "name": "Deadly Combo",
+            "image": "assets/img/items/cradle-deadly-combo.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์เอฟเฟกต์กระสุน (Bounce และ Shrapnel) ดาเมจเอฟเฟกต์กระสุน +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Elemental Sense",
+            "image": "assets/img/items/cradle-elemental-sense.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Steady Hand",
+            "image": "assets/img/items/cradle-steady-hand.webp",
+            "wiki": "",
+            "desc_th": "เมื่อมีบัฟ (เช่น Fortress Warfare, Fast Gunner) Weapon DMG +10% และ Weakspot DMG +25%",
+            "used": true
+          },
+          {
+            "name": "Marked Strike",
+            "image": "assets/img/items/cradle-marked-strike.webp",
+            "wiki": "",
+            "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye",
+            "used": true
+          },
+          {
+            "name": "Robust",
+            "image": "assets/img/items/cradle-robust.webp",
+            "wiki": "",
+            "desc_th": "โจมตีเบา Melee DMG +5% โจมตีหนัก Melee DMG +10% แต่ละผลซ้อนได้สูงสุด 25% นาน 8 วินาที"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Extreme Freezing",
+            "image": "assets/img/items/cradle-extreme-freezing.webp",
+            "wiki": "",
+            "desc_th": "เมื่อสร้าง Frost Elemental DMG ได้ Frost Vortex DMG +2.5% และทำให้ Deviant ติด Slowdown 3% นาน 8 วินาที ซ้อนได้ 10 สแตค ครบแล้วแช่แข็งเป้าหมาย (1 ครั้งต่อเป้าหมาย)"
+          },
+          {
+            "name": "Blazing Detonation",
+            "image": "assets/img/items/cradle-blazing-detonation.webp",
+            "wiki": "",
+            "desc_th": "ทำให้ติด Burn ซ้ำบนเป้าที่ติด Burn อยู่แล้ว จะสร้าง Burn DMG ทันที 1 ครั้ง (คูลดาวน์ 3 วินาที) และได้ Burn DMG +25% นาน 10 วินาที"
+          },
+          {
+            "name": "Invincible Strike",
+            "image": "assets/img/items/cradle-invincible-strike.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Weakspot DMG ได้ Shrapnel DMG +2.5% และ Shrapnel Crit DMG +3.5% นาน 6 วินาที ซ้อนได้ 10 สแตค ครบแล้วดาเมจ Shrapnel ที่ลดตามระยะ -50%"
+          },
+          {
+            "name": "Bounce Rampage",
+            "image": "assets/img/items/cradle-bounce-rampage.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Bounce ได้ Bounce DMG +5% นาน 15 วินาที ซ้อนได้ 5 สแตค"
+          },
+          {
+            "name": "Explosives Bonus",
+            "image": "assets/img/items/cradle-explosives-bonus.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Heavy Strike",
+            "image": "assets/img/items/cradle-heavy-strike.webp",
+            "wiki": "",
+            "desc_th": "ระยะ Fortress Warfare +50% หลังเปิดใช้ได้ Weapon DMG +25% นาน 8 วินาที (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Transient Impact",
+            "image": "assets/img/items/cradle-transient-impact.webp",
+            "wiki": "",
+            "desc_th": "สร้าง Power Surge DMG แล้วได้ Power Surge DMG +2.5% นาน 6 วินาที ซ้อนได้ 10 สแตค"
+          },
+          {
+            "name": "Bounty Hunter",
+            "image": "assets/img/items/cradle-bounty-hunter.webp",
+            "wiki": "",
+            "desc_th": "มาร์กเป้าหมายครั้งแรกได้ Attack +2% นาน 15 วินาที ซ้อนได้ 5 สแตค มาร์กซ้ำได้ Weapon DMG +3% นาน 10 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Fast Pursuit",
+            "image": "assets/img/items/cradle-fast-pursuit.webp",
+            "wiki": "",
+            "desc_th": "ทริกเกอร์ Fast Gunner แล้วสุ่มได้ Attack +3%, Crit Rate +3% หรือ Crit DMG +8% นาน 12 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)",
+            "used": true
+          },
+          {
+            "name": "Brawl Boost",
+            "image": "assets/img/items/cradle-brawl-boost.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Melee DMG ได้ DMG Reduction +5% และ Movement Speed +5% นาน 6 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          }
+        ]
+      }
+    ],
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ (8 ช่อง อ่านจากเครื่องหมาย E บนหน้าจอในคลิป) เฟรมที่ตรวจเห็นชื่อ Precision Weapon Mastery และ Fast Pursuit ส่วนช่องอื่นเทียบจากไอคอนและตำแหน่งในผัง Cradle Override ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
+    "timestamp": 159
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Stardust Mushroom Soup",
+        "image": "assets/img/items/stardust-mushroom-soup.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110313",
+        "desc_th": "บัฟ Inexhaustible Stamina: Max Stamina +27% และความเร็วฟื้น Stamina +41% นาน 30 นาที"
+      },
+      {
+        "name": "Bone-in Deviated Sausage",
+        "image": "assets/img/items/bone-in-deviated-sausage.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110324",
+        "desc_th": "บัฟ Boss Scourge: ดาเมจต่อบอส +20% นาน 30 นาที"
+      },
+      {
+        "name": "Mixed Fried Hot Dog",
+        "image": "assets/img/items/mixed-fried-hot-dog.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110328",
+        "desc_th": "บัฟ Enhanced Marking: ดาเมจต่อศัตรูที่ติด The Bull's Eye +27% นาน 30 นาที"
+      },
+      {
+        "name": "Sanity Corrosion Capsule",
+        "image": "assets/img/items/sanity-corrosion-capsule.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110392",
+        "desc_th": "Sanity -100 ใช้ลด Sanity เพื่อเล่นสาย Low HP และเปิดโบนัสของ ZapCam - Lunar Oracle (Sanity ต่ำกว่า 30%)"
+      }
+    ],
+    "desc_th": "อ่านจากหน้าจอในคลิป ตัวเลขเป็นค่าของผู้ทำคลิป (มีโบนัสจาก Stardust Fusion Stove และ Chefosaurus Rex 38%) อาหารทั้งสามอย่างใส่ Pristine Rabbit Meat: ขณะอยู่ในสถานะ Fast Gunner ได้ Attack +3% (หมดผลก่อนเวลาเมื่อ Energy ต่ำกว่า 30%) และ Sausage กับ Hot Dog ใส่ Pristine Cow Milk เพิ่ม Max HP — อาจมีเครื่องดื่มหรืออาหารอื่นที่ไม่เห็นชื่อในเฟรมที่ตรวจ",
+    "timestamp": 165
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Lunar Rabbit Fur",
+        "image": "assets/img/items/lunar-rabbit-fur.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310123/",
+        "desc_th": "ใช้กับหมวก, ถุงมือ, กางเกง และรองเท้า — หมวก: DMG Reduction +7% ขณะลอยกลางอากาศ, กางเกง: Cold/Frost/Heat/Burn Resist +5, ถุงมือ: ผลผลิต Lunar Whisper +20%, รองเท้า: กระโดดสูง +8% ทุกผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30% — ช่วงนี้คลิปแสดงบัฟ Soaring Leap (Weakspot DMG +20% ขณะลอยกลางอากาศ) ด้วย แต่บนหน้าจอไม่ได้บอกที่มาของบัฟ"
+      },
+      {
+        "name": "Starfall Cowhide",
+        "image": "assets/img/items/starfall-cowhide.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310133",
+        "desc_th": "ใช้กับหน้ากาก: Weapon DMG +8% เมื่อ Stamina ตั้งแต่ 120 ขึ้นไป ผลเพิ่มเป็นสองเท่าขณะลอยกลางอากาศ"
+      },
+      {
+        "name": "Lunar Wolf Skin",
+        "image": "assets/img/items/lunar-wolf-skin.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310122/",
+        "desc_th": "ใช้กับเสื้อ: Max Stamina +15 และความเร็วเคลื่อนที่ขณะยิงจากสะโพก/ขณะเล็ง +5% ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%"
+      }
+    ],
+    "timestamp": 138
+  }
+}
