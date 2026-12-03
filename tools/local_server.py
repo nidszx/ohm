@@ -10,8 +10,10 @@ import os
 import re
 import shutil
 import subprocess
+import sys
 import threading
 import urllib.request
+import webbrowser
 from datetime import date
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
@@ -335,7 +337,17 @@ class Handler(SimpleHTTPRequestHandler):
         pass
 
 
+class Server(ThreadingHTTPServer):
+    allow_reuse_address = False  # บน Windows ค่า True ยอมให้เปิดซ้อนพอร์ตเดียวกันได้
+
+
 if __name__ == '__main__':
-    server = ThreadingHTTPServer(('127.0.0.1', PORT), Handler)
-    print(f'พร้อมใช้งานที่ http://127.0.0.1:{PORT}/ (ปิดหน้าต่างนี้ = หยุด)', flush=True)
+    url = f'http://127.0.0.1:{PORT}/'
+    try:
+        server = Server(('127.0.0.1', PORT), Handler)
+    except OSError:
+        raise SystemExit(f'พอร์ต {PORT} ถูกใช้อยู่ น่าจะเปิดไว้แล้วในอีกหน้าต่าง ลองเข้า {url}')
+    print(f'พร้อมใช้งานที่ {url} (ปิดหน้าต่างนี้ = หยุด)', flush=True)
+    if '--open' in sys.argv:
+        webbrowser.open(url)
     server.serve_forever()
