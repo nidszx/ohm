@@ -6,7 +6,7 @@
 ข้อมูลไอเทมและรูปภาพจาก [wikily.gg](https://wikily.gg/once-human)
 
 ## เพิ่ม Build ใหม่
-1. ดับเบิลคลิก `start-local.cmd` (ต้องมี Python, Git, Node.js, ffmpeg, yt-dlp และ Claude Code ที่ล็อกอินแล้ว) เปิดหน้าต่างค้างไว้
+1. ดับเบิลคลิก `Add_Build_OHM.cmd` (ต้องมี Python, Git, Node.js, ffmpeg, yt-dlp และ Claude Code ที่ล็อกอินแล้ว) เปิดหน้าต่างค้างไว้
 2. กด **+ เพิ่ม Build** บนเว็บที่เปิดขึ้นมา (หรือบนเว็บ GitHub Pages ในเครื่องเดียวกัน) แล้วแปะลิงก์ YouTube
 3. `tools/local_server.py` ดึงคลิป ตัดเฟรม ให้ Claude เขียนข้อมูล ตรวจ แล้ว commit + push `main` ให้เอง ไฟล์ชั่วคราวและผลของ Claude อยู่ใน `.work/`
 

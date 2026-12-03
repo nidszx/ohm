@@ -76,7 +76,7 @@ const OH = (() => {
   const itemList = (items) => (items || []).map((i) => `
     <div class="item">${icon(i, 'icon')}<div><h3>${nameLink(i)}</h3><p>${esc(i.desc_th)}</p></div></div>`).join('');
 
-  // Popup เพิ่ม Build: ส่งงานให้ tools/local_server.py ในเครื่อง (เปิดด้วย start-local.cmd) แล้วเซิร์ฟเวอร์ push ขึ้น GitHub เอง
+  // Popup เพิ่ม Build: ส่งงานให้ tools/local_server.py ในเครื่อง (เปิดด้วย Add_Build_OHM.cmd) แล้วเซิร์ฟเวอร์ push ขึ้น GitHub เอง
   const API = 'http://127.0.0.1:8765/api';
   ['oh-gh-token', 'oh-last-issue'].forEach((k) => localStorage.removeItem(k)); // ล้าง token ของ popup รุ่นเก่า
 
@@ -93,7 +93,7 @@ const OH = (() => {
   async function api(path, options) {
     let r;
     try { r = await fetch(API + path, { cache: 'no-store', ...options }); }
-    catch { throw new Error('ติดต่อเครื่องไม่ได้ เปิด start-local.cmd ก่อน และกดอนุญาตถ้าเบราว์เซอร์ถามเรื่องเข้าถึงเครือข่ายในเครื่อง'); }
+    catch { throw new Error('ติดต่อเครื่องไม่ได้ เปิด Add_Build_OHM.cmd ก่อน และกดอนุญาตถ้าเบราว์เซอร์ถามเรื่องเข้าถึงเครือข่ายในเครื่อง'); }
     const data = await r.json();
     if (!r.ok) throw new Error(data.error || `เซิร์ฟเวอร์ตอบกลับ ${r.status}`);
     return data;
@@ -110,7 +110,7 @@ const OH = (() => {
           <input name="url" type="url" required placeholder="https://www.youtube.com/watch?v=..."></label>
         <label>หมายเหตุ (ไม่บังคับ)
           <textarea name="notes" rows="3" placeholder="เช่น ชื่อ Deviation / Cradle ที่เห็นในคลิป"></textarea></label>
-        <p class="muted small">สร้างบนเครื่องนี้ ต้องเปิด start-local.cmd ค้างไว้จนเสร็จ ปิด popup ได้</p>
+        <p class="muted small">สร้างบนเครื่องนี้ ต้องเปิด Add_Build_OHM.cmd ค้างไว้จนเสร็จ ปิด popup ได้</p>
         <div class="add-progress" hidden><progress max="100" value="0" aria-label="ความคืบหน้า"></progress><b></b></div>
         <p class="add-status" role="status"></p>
         <div class="add-actions"><button class="btn" data-send>สร้าง Build</button></div>
