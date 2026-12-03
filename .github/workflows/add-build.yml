@@ -42,7 +42,26 @@ jobs:
           sudo apt-get update -y && sudo apt-get install -y ffmpeg
           pip install -U "yt-dlp[default]"
 
+      # ดึงข้อมูลคลิปก่อนเรียก Claude ถ้า YouTube บล็อกจะรู้ทันทีและไม่เปลืองโควตา
+      - name: Fetch video info
+        if: steps.secret.outputs.ok == 'true'
+        env:
+          BODY: ${{ github.event.issue.body }}
+        run: |
+          echo "clip/" >> .git/info/exclude
+          mkdir -p clip
+          ID=$(grep -oP '(?:[?&]v=|youtu\.be/|/shorts/|/live/)\K[\w-]{11}' <<< "$BODY" | head -1 || true)
+          if [ -z "$ID" ]; then echo "ไม่พบลิงก์ YouTube ใน issue" | tee clip/error.txt; exit 1; fi
+          yt-dlp --js-runtimes node --skip-download --ignore-no-formats-error --write-info-json \
+            --write-auto-subs --write-subs --sub-langs en -o clip/v -- "$ID" 2>&1 | tee clip/yt-dlp.log || true
+          if [ ! -s clip/v.info.json ]; then
+            { echo "yt-dlp ดึงข้อมูลคลิปไม่ได้:"; grep ERROR clip/yt-dlp.log || tail -3 clip/yt-dlp.log; } > clip/error.txt
+            exit 1
+          fi
+          ls -l clip
+
       - name: Generate build with Claude
+        id: claude
         if: steps.secret.outputs.ok == 'true'
         uses: anthropics/claude-code-action@v1
         with:
@@ -59,13 +78,40 @@ jobs:
             ---
             ${{ github.event.issue.body }}
             ---
-            เมื่อเสร็จ commit ไฟล์ data/builds/ ขึ้น branch main แล้ว push
-            จากนั้นคอมเมนต์ลิงก์ https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/build.html?id=<id> ใน issue และปิด issue
+            ข้อมูลคลิปดึงไว้แล้วที่ clip/v.info.json (title, description, chapters) และซับ clip/v.*.vtt ถ้ามี ห้าม commit โฟลเดอร์ clip/
+            งานนี้รันอัตโนมัติ ไม่มีคนตอบคำถาม ให้ทำจนจบ ข้อมูลที่หาไม่ได้ให้ทำตามข้อ 3 ใน CLAUDE.md
+            เมื่อเสร็จ commit ไฟล์ data/builds/ และ assets/img/items/ ขึ้น branch main แล้ว push
+            ไม่ต้องคอมเมนต์หรือปิด issue ระบบทำให้เอง ถ้าทำไม่สำเร็จ ให้ข้อความสุดท้ายบอกสาเหตุสั้นๆ
+
+      # Claude จบแบบ success ได้ทั้งที่ไม่ได้สร้างอะไร จึงเช็คจาก index.json บน main
+      - name: Verify and report build
+        if: steps.secret.outputs.ok == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git fetch -q origin main
+          NEW=$(jq -rn --argjson old "$(git show "$GITHUB_SHA:data/builds/index.json")" \
+            --argjson new "$(git show origin/main:data/builds/index.json)" '($new - $old)[0] // empty')
+          if [ -z "$NEW" ]; then echo "No new build on main"; exit 1; fi
+          git show "origin/main:data/builds/$NEW.json" | jq -e .title
+          gh issue close ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY" \
+            --comment "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/build.html?id=$NEW"
 
       - name: Report failure
         if: failure()
         env:
           GH_TOKEN: ${{ github.token }}
+          LOG: ${{ steps.claude.outputs.execution_file }}
         run: |
-          gh issue comment ${{ github.event.issue.number }} --repo ${{ github.repository }} \
-            --body "สร้าง Build ไม่สำเร็จ ดู log ที่ ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
+          REASON=$(cat clip/error.txt 2>/dev/null || true)
+          if [ -z "$REASON" ] && [ -s "$LOG" ]; then
+            REASON=$(jq -r '[.[] | select(.type == "result")] | last
+              | (.result // .subtype // ""), (.permission_denials // [] | map("ถูกปฏิเสธสิทธิ์: " + .tool_name) | .[])' "$LOG" || true)
+          fi
+          # เปลี่ยน build.html ไม่ให้ popup เข้าใจว่าสำเร็จ
+          REASON=$(jq -Rrs '.[0:1500] | gsub("build\.html"; "build html")' <<< "$REASON")
+          {
+            echo "สร้าง Build ไม่สำเร็จ ดู log ที่ $GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID"
+            echo; echo "$REASON"
+          } > "$RUNNER_TEMP/comment.md"
+          gh issue comment ${{ github.event.issue.number }} --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/comment.md"
