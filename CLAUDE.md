@@ -21,6 +21,7 @@
    - คำอธิบาย Mod ใช้เอฟเฟกต์เลเวลสูงสุด แล้วแปลไทย
 3. อะไรที่ไม่แน่ใจ/ไม่มีในคลิป ห้ามเดา: ใส่ `"name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)"` และ `timestamp` (วินาที) ของ chapter นั้น
 4. เขียน `data/builds/<id>.json` (id เป็น kebab-case อังกฤษ เช่น `<อาวุธ>-<สาย>-<hp>`) ตามสคีมาแม่แบบ แล้วเพิ่ม id ไว้ต้น `data/builds/index.json`
+   - `cradle.rows` คือผัง Cradle Override 5 แถว × 5 ช่องตามในเกม: ลอกทั้งผังจากแม่แบบ แล้วใส่ `"used": true` เฉพาะช่องที่คลิปใช้ (ถ้าอ่านจากคลิปไม่ได้ ให้ใช้ `cradle.items` แทน)
 5. ตรวจ JSON: `python3 -c "import json,sys;[json.load(open(f)) for f in sys.argv[1:]]" data/builds/*.json`
 6. commit ข้อความ `feat(build): add <id>` แล้ว push ขึ้น `main`
 

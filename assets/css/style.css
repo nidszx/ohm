@@ -13,6 +13,7 @@
 html, body { margin: 0; }
 html { scroll-padding-top: 76px; } /* clear the sticky .site-header on anchor jumps */
 body {
+  overflow-wrap: break-word;
   background: var(--bg);
   color: var(--text);
   font: 15px/1.6 "IBM Plex Sans Thai", system-ui, sans-serif;
@@ -108,6 +109,19 @@ ul.bullets { margin: .3rem 0; padding-left: 1.2rem; }
 
 .item { display: flex; gap: 12px; align-items: flex-start; margin: 8px 0 12px; }
 .item h3 { margin-top: 0; }
+
+.cradle-wrap { overflow-x: auto; padding-bottom: 6px; }
+.cradle-unlock { color: var(--accent-2); font-size: .85rem; margin: 14px 0 8px; }
+.cradle-row { display: grid; grid-template-columns: repeat(5, minmax(128px, 1fr)); gap: 8px; min-width: 672px; }
+.cradle-cell { position: relative; text-align: center; padding: 12px 8px; background: var(--panel-2); border: 2px solid var(--line); border-radius: 8px; }
+.cradle-cell .icon { border-radius: 50%; margin: 0 auto; display: block; background: var(--bg); }
+.cradle-cell .icon.ph { display: grid; }
+.cradle-cell h3 { font-size: .88rem; line-height: 1.35; margin: 8px 0 4px; }
+.cradle-cell p { font-size: .78rem; line-height: 1.5; color: var(--muted); margin: 0; }
+.cradle-cell:not(.used) .icon { opacity: .55; }
+.cradle-cell.used { border-color: var(--accent); background: rgba(232,176,74,.08); }
+.cradle-cell.used p { color: var(--text); }
+.cradle-cell .badge { position: absolute; top: 6px; right: 6px; margin: 0; }
 
 @media (max-width: 900px) {
   .layout { grid-template-columns: minmax(0, 1fr); }

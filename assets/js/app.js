@@ -105,6 +105,19 @@ const OH = (() => {
     }
   }
 
+  // Cradle Override: เรียงแถวละ 5 ช่องเหมือนในเกม ช่องที่ใช้ (used) มีกรอบเหลือง / ถ้าไม่มี rows แสดงเป็นรายการธรรมดา
+  const cradle = (c) => (!c?.rows ? itemList(c?.items) : `
+    <div class="cradle-wrap" tabindex="0" role="region" aria-label="ตาราง Cradle Override">${c.rows.map((r) => `
+      ${r.unlock_th ? `<div class="cradle-unlock">${esc(r.unlock_th)}</div>` : ''}
+      <div class="cradle-row">${r.items.map((i) => `
+        <div class="cradle-cell${i.used ? ' used' : ''}">
+          ${i.used ? '<span class="badge">ใช้</span>' : ''}
+          ${icon(i, 'icon sm')}
+          <h3>${nameLink(i)}</h3>
+          <p>${esc(i.desc_th)}</p>
+        </div>`).join('')}</div>`).join('')}
+    </div>`);
+
   async function renderIndex() {
     const list = document.getElementById('list');
     try {
@@ -160,7 +173,7 @@ const OH = (() => {
         <h3>ชุดที่ใส่ทำอะไรได้</h3><ul class="bullets">${(s.set_bonus || []).map((x) => `<li>${esc(x)}</li>`).join('')}</ul>
         ${s.playstyle ? `<p class="pill">${esc(s.playstyle)}</p>` : ''}`)}</div>
       <div id="deviation">${section('5. Deviation', itemList([b.deviation]), b.deviation?.timestamp)}</div>
-      <div id="cradle">${section('6. Cradle Override', `${itemList(b.cradle?.items)}<p>${esc(b.cradle?.desc_th)}</p>`, b.cradle?.timestamp)}</div>
+      <div id="cradle">${section('6. Cradle Override', `${cradle(b.cradle)}<p>${esc(b.cradle?.desc_th)}</p>`, b.cradle?.timestamp)}</div>
       <div id="food">${section('7. อาหาร / บัฟ', `${itemList(b.food?.items)}<p>${esc(b.food?.desc_th)}</p>
         ${b.hides ? `<h3>หนังที่ใช้ทำชุด (Skin)</h3>${itemList(b.hides.items)} ${tsLink(b.hides.timestamp)}` : ''}`, b.food?.timestamp)}</div>
       ${b.low_hp_th ? section('เวอร์ชัน Low HP', `<p>${esc(b.low_hp_th)}</p>`, b.low_hp_timestamp) : ''}
