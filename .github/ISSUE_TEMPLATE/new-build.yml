@@ -1,7 +1,6 @@
 name: เพิ่ม Build ใหม่
 description: แปะลิงก์ YouTube แล้วระบบจะสร้างหน้า Build ให้อัตโนมัติ
 title: "[Build] "
-labels: ["new-build"]
 body:
   - type: input
     id: youtube
