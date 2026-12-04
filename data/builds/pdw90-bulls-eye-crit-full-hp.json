@@ -1,0 +1,476 @@
+{
+  "id": "pdw90-bulls-eye-crit-full-hp",
+  "title": "PDW90 Holographic Resonance — Full HP สาย Crit / The Bull's Eye (ล่าบอส, Rhythm Mods)",
+  "youtube": "t02GqeRWK9g",
+  "source_title": "Once Human PDW90 Holographic Resonance – Full HP Bossing Build | Rhythm Mods",
+  "author": "ItzDustin",
+  "author_url": "https://www.youtube.com/@ItzDustin_76",
+  "tags": [
+    "The Bull's Eye",
+    "Crit",
+    "Full HP",
+    "PvE",
+    "Boss"
+  ],
+  "added": "2026-12-04",
+  "summary_th": "บิลด์ SMG PDW90 - Holographic Resonance สายเลือดเต็ม (Full HP) เน้นล่าบอส ผู้ทำคลิปบอกว่าเหมาะกับมือใหม่ที่ไม่อยากเล่นสาย Low HP ใช้ชุด Bastille 4 ชิ้น (หมวก เสื้อ กางเกง ถุงมือ) + Ghost Link Mask 1 ชิ้น และ Key Armor รองเท้า Earthly Boots ที่เพิ่มดาเมจต่อเป้าที่ติด The Bull's Eye +30% ใช้ Mod สาย Crit (Fortune's Favor, Targeted Strike, Deadshot, Crit Amplifier) และ Rhythm Mods ที่ให้โบนัสเพิ่มเมื่อ HP ตั้งแต่ 70% ขึ้นไป ใช้ FP9 เป็นอาวุธรองเพื่อเปิด Fortress Warfare ในคลิปทดสอบกับบอส Pro Monolith (Forsaken Giant, Shadow Hound, Treant)",
+  "sources": [
+    "https://www.youtube.com/watch?v=t02GqeRWK9g",
+    "https://wikily.gg/once-human/items/10341405/",
+    "https://wikily.gg/once-human/items/24011105/",
+    "https://wikily.gg/once-human/items/26003905/",
+    "https://wikily.gg/once-human/mods/19500564/",
+    "https://wikily.gg/once-human/mods/19206175/",
+    "https://wikily.gg/once-human/mods/19202215",
+    "https://wikily.gg/once-human/mods/19505141/",
+    "https://wikily.gg/once-human/deviations/96104702/"
+  ],
+  "primary": {
+    "name": "PDW90 - Holographic Resonance",
+    "image": "assets/img/items/pdw90-holographic-resonance.webp",
+    "wiki": "https://wikily.gg/once-human/items/10341405/",
+    "desc_th": "SMG ฟีเจอร์ The Bull's Eye (มาร์กเป้าหมายและทำให้ติด Vulnerability): การยิงโดนมีโอกาส 20% ติด The Bull's Eye ทุกๆ 11 นัดที่โดนจะสร้าง AoE DMG เท่ากับ Weapon DMG 800% ของ Attack ในรัศมี 10 เมตร (ดาเมจต่อ Metas 30%) เมื่อ AoE โดนเป้าที่ติด The Bull's Eye จะเติมกระสุน 3% สูงสุด 15% ต่อครั้ง และ Crit Rate +20% ต่อเป้าที่ติด The Bull's Eye — ค่าในคลิป: DMG 295, Fire Rate 900, MAG 60, Crit Rate 22.6%, Crit DMG 45%, Weakspot DMG 30%",
+    "calibration_th": "Calibration: Assault Style (Attack +20%, Magazine Capacity -25%, Accuracy -50%) เน้นค่า Crit Rate — ผู้ทำคลิปบอกว่าถ้า Mod ยังเลเวลต่ำ ใช้ Heavy Style แทนได้",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "Multi Brake",
+        "image": "assets/img/items/multi-brake.webp",
+        "wiki": "https://wikily.gg/once-human/items/16201830/",
+        "desc_th": "Bullet Velocity +10%, Accuracy +22% ใช้กับปืนพก, SMG, ไรเฟิลจู่โจม และ LMG"
+      },
+      {
+        "slot": "Optic",
+        "name": "Compact Reflex Sight",
+        "image": "assets/img/items/compact-reflex-sight.webp",
+        "wiki": "https://wikily.gg/once-human/items/16101240",
+        "desc_th": "ศูนย์เล็งซูม 2 เท่า Mobility +20%, Aiming Speed +20%, Accuracy +6%"
+      },
+      {
+        "slot": "Tactical",
+        "name": "Compact Infrared Indicator",
+        "image": "assets/img/items/compact-infrared-indicator.webp",
+        "wiki": "https://wikily.gg/once-human/items/16301140/",
+        "desc_th": "Stability +18%, Accuracy +15% ใช้กับลูกซอง, SMG, ไรเฟิลจู่โจม, สไนเปอร์ และ LMG"
+      },
+      {
+        "slot": "Magazine",
+        "name": "Weighted SMG Mag",
+        "image": "assets/img/items/weighted-smg-mag.webp",
+        "wiki": "https://wikily.gg/once-human/items/16403340",
+        "desc_th": "ความจุแม็กกาซีน +10, Stability -14% ใช้กับ SMG"
+      },
+      {
+        "slot": "Ammo",
+        "name": "Medium-Caliber AP Ammo",
+        "image": "assets/img/items/medium-caliber-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150333/",
+        "desc_th": "DMG per shot +15%, Psi Intensity +15%, ดาเมจต่อหน่วยที่มีโล่ +20% สำหรับไรเฟิล, LMG และ SMG"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Vulnerability Amplifier",
+        "image": "assets/img/items/vulnerability-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19405045",
+        "variant": "Violent (Flash) Lv.17",
+        "desc_th": "The Bull's Eye เพิ่ม Vulnerability +8% (Flash Effect: The Bull's Eye Target DMG +5%) ค่าเสริม <Violent> ในคลิป: Crit DMG +15%, Weapon DMG +6%, Magazine Capacity +12% และ DMG Boost ทั้งหมด +3%"
+      }
+    ],
+    "timestamp": 106
+  },
+  "secondary": {
+    "name": "FP9 - Additional Rules",
+    "image": "assets/img/items/fp9-additional-rules.webp",
+    "wiki": "https://wikily.gg/once-human/items/10361405/",
+    "desc_th": "SMG ฟีเจอร์ Fortress Warfare (ให้เพื่อนรอบตัวได้ DMG Boost): ยิงโดนเป้าหมายทริกเกอร์ Fortress Warfare (คูลดาวน์ 10 วินาที) หลังใช้สกิล Deviation กระสุนสร้าง Elemental Status DMG 120% ของ Attack การรีโหลดตอนแม็กกาซีนว่างฟื้น Deviant Power 25% ของความจุแม็กกาซีน (สูงสุด 20 หน่วยต่อครั้ง) และขณะอยู่ในสถานะ Fortress Warfare ได้ Crit Rate +15% — ผู้ทำคลิปใช้ FP9 เพื่อเปิด Fortress Warfare (ใช้คู่กับ Cradle Steady Hand) ค่าในคลิป: DMG 773, Fire Rate 450, MAG 30, Crit Rate 10%, Crit DMG 30%, Weakspot DMG 45%, Elemental DMG 16.2% ส่วนอาวุธระยะประชิดในคลิปไม่ได้เปิดชื่อให้ดู",
+    "calibration_th": "Calibration: Assault Style (Attack +20%, Magazine Capacity -25%, Accuracy -50%) — อุปกรณ์เสริมช่อง Tactical และ Magazine ไม่ได้เปิดชื่อให้ดูในคลิป",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "Tactical Suppressor",
+        "image": "assets/img/items/tactical-suppressor.webp",
+        "wiki": "https://wikily.gg/once-human/items/16202140/",
+        "desc_th": "Bullet Velocity +10%, Stability -12%, Range +20% ใช้กับปืนพก, SMG, ไรเฟิลจู่โจม และ LMG ลดเสียงปืนลงเล็กน้อย"
+      },
+      {
+        "slot": "Ammo",
+        "name": "Medium-Caliber AP Ammo",
+        "image": "assets/img/items/medium-caliber-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150333/",
+        "desc_th": "DMG per shot +15%, Psi Intensity +15%, ดาเมจต่อหน่วยที่มีโล่ +20% สำหรับไรเฟิล, LMG และ SMG"
+      }
+    ],
+    "mods": [
+      {
+        "name": "United We Stand",
+        "image": "assets/img/items/united-we-stand.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19505141/",
+        "variant": "Fortress Warfare Lv.17",
+        "desc_th": "ยิ่งมีผู้เล่นอยู่ในพื้นที่ Fortress Warfare มาก Weapon DMG ยิ่งเพิ่ม สูงสุด 40% ค่าเสริม <Fortress Warfare> ในคลิป: ขณะอยู่ในสถานะ Fortress Warfare ได้ Weapon DMG +8%, Crit DMG +20%, Weakspot DMG +12% และ DMG Boost ทั้งหมด +3%"
+      }
+    ],
+    "timestamp": 110
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Bastille Helmet",
+      "image": "assets/img/items/bastille-helmet.webp",
+      "wiki": "https://wikily.gg/once-human/items/21001205/",
+      "mod": {
+        "name": "Fortune's Favor",
+        "image": "assets/img/items/fortune-s-favor.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500564/",
+        "variant": "Rhythm Lv.15",
+        "desc_th": "สร้าง Weakspot DMG ไม่ได้ แต่ได้ Crit Rate +10% และ Crit DMG +30% ค่าเสริม <Rhythm> ในคลิป: Weapon DMG +6% (HP ตั้งแต่ 70% ได้เพิ่มอีก +6%), Crit DMG +12% (HP ตั้งแต่ 70% ได้เพิ่มอีก +12%), Max HP +4.8% และ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Lucky Rabbit Fur"
+    },
+    {
+      "slot": "Mask",
+      "name": "Ghost Link Mask",
+      "image": "assets/img/items/ghost-link-mask.webp",
+      "wiki": "https://wikily.gg/once-human/items/26003905/",
+      "mod": {
+        "name": "Targeted Strike",
+        "image": "assets/img/items/targeted-strike.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19206175/",
+        "variant": "Violent (Flash) Lv.17",
+        "desc_th": "เมื่อยิงโดนศัตรูที่ถูกมาร์ก Crit Rate +10% และ Crit DMG +25% (Flash Effect: The Bull's Eye Target DMG +2%) ค่าเสริม <Violent> ในคลิป: Crit DMG +15%, Weapon DMG +6%, Magazine Capacity +12% และ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Ghost Link (ใส่ 1 ชิ้น)",
+      "skin": "Starfall Cowhide"
+    },
+    {
+      "slot": "Top",
+      "name": "Bastille Top",
+      "image": "assets/img/items/bastille-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22001202/",
+      "mod": {
+        "name": "Ardent Shield",
+        "image": "assets/img/items/ardent-shield.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202215",
+        "variant": "Rhythm Lv.17",
+        "desc_th": "ขณะมี Shield ได้ DMG Reduction +15% และเมื่อ Shield เกิน 1,000 ดาเมจแต่ละครั้งจะไม่ทะลุ Shield ค่าเสริม <Rhythm> ในคลิป: Weapon DMG +6% (HP ตั้งแต่ 70% ได้เพิ่มอีก +6%), Crit DMG +15% (HP ตั้งแต่ 70% ได้เพิ่มอีก +15%), Max HP +6% และ DMG Boost ทั้งหมด +3%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Wasteland Wolf Skin"
+    },
+    {
+      "slot": "Pants",
+      "name": "Bastille Pants",
+      "image": "assets/img/items/bastille-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23001205/",
+      "mod": {
+        "name": "Deadshot",
+        "image": "assets/img/items/deadshot.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19203145/",
+        "variant": "Aero (Flash) Lv.17",
+        "desc_th": "ทุกครั้งที่ติด Crit ด้วยอาวุธที่ไม่ใช่ระยะประชิด ได้ Crit DMG +5% สูงสุด 45% ผลจะหายเมื่อรีโหลดครั้งถัดไป (Flash Effect: Crit DMG +2%) ค่าเสริม <Aero> ในคลิป: Weapon DMG +6% (โจมตีกลางอากาศเพิ่มอีก +3%), Crit DMG +15% (โจมตีกลางอากาศเพิ่มอีก +7.5%), DMG Boost ทั้งหมด +7.5% และ Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Lucky Rabbit Fur"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Bastille Gloves",
+      "image": "assets/img/items/bastille-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25001204/",
+      "mod": {
+        "name": "Crit Amplifier",
+        "image": "assets/img/items/crit-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19205125",
+        "variant": "Aero (Flash) Lv.17",
+        "desc_th": "Crit Rate +10%, Crit DMG +15% (Flash Effect: Crit DMG +2%) ค่าเสริม <Aero> ในคลิป: Weapon DMG +6% (โจมตีกลางอากาศเพิ่มอีก +3%), Crit DMG +15% (โจมตีกลางอากาศเพิ่มอีก +7.5%), DMG Boost ทั้งหมด +7.5% และ Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
+      "skin": "Dreamfused Rabbit Fur"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Earthly Boots",
+      "image": "assets/img/items/earthly-boots.webp",
+      "wiki": "https://wikily.gg/once-human/items/24011105/",
+      "key": true,
+      "mod": {
+        "name": "Covered Advance",
+        "image": "assets/img/items/covered-advance.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500588/",
+        "variant": "Downstar (Flash) Lv.17",
+        "desc_th": "ไม่รับดาเมจเป็นเวลา 4 วินาที ได้ Melee, Weapon และ Status DMG +20% นาน 30 วินาที เมื่อครบเวลาเอฟเฟกต์จะรีเซ็ต (Flash Effect: Melee/Weapon/Status DMG +1.5%) ค่าเสริม <Downstar> ในคลิป: Weapon DMG +6% (เพิ่มได้อีกสูงสุด 3%) และ Crit DMG +15% (เพิ่มได้อีกสูงสุด 7.5%) เมื่อศัตรูอยู่ต่ำกว่าเรา (สูงสุดที่ 5 เมตร), DMG Boost ทั้งหมด +7.5% และ Max HP +2.4%"
+      },
+      "core_effect_th": "Key Armor: ดาเมจเพิ่มเติม +30% ต่อศัตรูที่ติด The Bull's Eye",
+      "skin": "Lunar Rabbit Fur"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอในคลิป: Bastille 4 ชิ้น (Helmet, Top, Pants, Gloves) + Ghost Link Mask 1 ชิ้น + Key Armor รองเท้า Earthly Boots ค่าในคลิป: Psi Intensity 1057, Max HP 16945",
+  "armor_timestamp": 116,
+  "set_effects_th": {
+    "key_effect": "Earthly Boots เพิ่มดาเมจ +30% ต่อศัตรูที่ติด The Bull's Eye — เข้ากับ PDW90 ที่ยิงโดนมีโอกาส 20% ติด The Bull's Eye และได้ Crit Rate +20% ต่อเป้าที่ติด The Bull's Eye",
+    "set_bonus": [
+      "Bastille 1: เมื่อ HP ตั้งแต่ 70% ขึ้นไป Weapon DMG และ Status DMG +10%",
+      "Bastille 2: Reload Speed +15%",
+      "Bastille 3: หลังรีโหลดเสร็จหรือใช้เข็มฮีล ได้สถานะ Bastille นาน 10 วินาที ระหว่างนั้น Weapon DMG และ Status DMG +10% และถ้า HP ตั้งแต่ 70% ขึ้นไปได้เพิ่มอีก +10% (ยิงโดนจะรีเฟรชระยะเวลา)",
+      "Bastille 4: ระหว่างสถานะ Bastille ถ้า Sanity ต่ำจะลด Max HP สูงสุด 20% และได้ Armor 1 สแตค/วินาที เมื่อครบ 5 สแตคจะใช้ Armor ทั้งหมดเพื่อฟื้น HP 15% ของ Max HP และได้ Shield ในปริมาณเท่ากัน",
+      "Ghost Link 1 ชิ้น: ไม่ได้เปิดโบนัสเซ็ตให้ดูในคลิป"
+    ],
+    "playstyle": "หลักการ: รักษา HP ให้ตั้งแต่ 70% ขึ้นไปเพื่อเปิดโบนัส Bastille และค่าเสริมของ Rhythm Mods (หมวกและเสื้อ) ยิง PDW90 ใส่บอสให้ติด The Bull's Eye เพื่อรับ Crit Rate +20% จากปืน, Targeted Strike, Earthly Boots และ Cradle Marked Strike / Bounty Hunter ใช้ FP9 เปิด Fortress Warfare เพื่อให้ Steady Hand ทำงาน — เพราะใช้ Fortune's Favor (สร้าง Weakspot DMG ไม่ได้) ผู้ทำคลิปจึงบอกว่าหนังช่องอื่นใช้หนังคุณภาพทองแบบไหนก็ได้ แต่หน้ากากควรใช้ Starfall Cowhide เพื่อ Weapon DMG"
+  },
+  "deviation": {
+    "name": "Voodoo Doll - Fluffy Curse",
+    "image": "assets/img/items/voodoo-doll-fluffy-curse.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/96104702/",
+    "desc_th": "Deviation สายต่อสู้ (ร่างแปลงของ Voodoo Doll เปลี่ยนรูปลักษณ์และได้ Energy Recovery Speed +10%) สกิล Doppelganger รับดาเมจครึ่งหนึ่งแทนผู้เล่น และ Designated Target กำหนดเป้าหมาย: ถ้าเป็นเพื่อนจะช่วยแบ่งรับดาเมจ ถ้าเป็นศัตรู ศัตรูจะรับดาเมจส่วนหนึ่งแทนผู้เล่น (ข้อมูล wikily เลเวล 1) — ในคลิปแสดงสกิล Cursed Haven และ Life-Stealing Light, Skill Rating 5, Activity Rating 5, Trait Crack Shot และ Attack -3",
+    "timestamp": 214
+  },
+  "cradle": {
+    "rows": [
+      {
+        "unlock_th": "",
+        "items": [
+          {
+            "name": "Light Weapon Mastery",
+            "image": "assets/img/items/cradle-light-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
+          },
+          {
+            "name": "Heavy Weapon Mastery",
+            "image": "assets/img/items/cradle-heavy-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ไรเฟิลจู่โจม, ลูกซอง หรืออาวุธหนัก"
+          },
+          {
+            "name": "Precision Weapon Mastery",
+            "image": "assets/img/items/cradle-precision-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้สไนเปอร์, SMG หรือหน้าไม้",
+            "used": true
+          },
+          {
+            "name": "Resilience",
+            "image": "assets/img/items/cradle-resilience.webp",
+            "wiki": "",
+            "desc_th": "Shield รับดาเมจจากมอนสเตอร์ลดลง 30%",
+            "used": true
+          },
+          {
+            "name": "Rapid Aid",
+            "image": "assets/img/items/cradle-rapid-aid.webp",
+            "wiki": "",
+            "desc_th": "คูลดาวน์การใช้ยา -30% เมื่อ HP ต่ำกว่า 40% ใช้ยาเร็วขึ้น 30% และผลการฮีลของยา +15%"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 15 หรือ Scenario Phase 2",
+        "items": [
+          {
+            "name": "Tactical Combo",
+            "image": "assets/img/items/cradle-tactical-combo.webp",
+            "wiki": "",
+            "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด",
+            "used": true
+          },
+          {
+            "name": "Status Enhancement",
+            "image": "assets/img/items/cradle-status-enhancement.webp",
+            "wiki": "",
+            "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot"
+          },
+          {
+            "name": "Deviant Energy Defense",
+            "image": "assets/img/items/cradle-deviant-energy-defense.webp",
+            "wiki": "",
+            "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)",
+            "used": true
+          },
+          {
+            "name": "Energy Surge",
+            "image": "assets/img/items/cradle-energy-surge.webp",
+            "wiki": "",
+            "desc_th": "ช่วงกลางคืน (21:00–03:00) Deviation ฟื้น Deviant Power 1 หน่วยทุก 8 วินาที"
+          },
+          {
+            "name": "Shield Protection",
+            "image": "assets/img/items/cradle-shield-protection.webp",
+            "wiki": "",
+            "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 25 หรือ Scenario Phase 3",
+        "items": [
+          {
+            "name": "Deadly Combo",
+            "image": "assets/img/items/cradle-deadly-combo.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์เอฟเฟกต์กระสุน (Bounce และ Shrapnel) ดาเมจเอฟเฟกต์กระสุน +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Elemental Sense",
+            "image": "assets/img/items/cradle-elemental-sense.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Steady Hand",
+            "image": "assets/img/items/cradle-steady-hand.webp",
+            "wiki": "",
+            "desc_th": "เมื่อมีบัฟ (เช่น Fortress Warfare, Fast Gunner) Weapon DMG +10% และ Weakspot DMG +25%",
+            "used": true
+          },
+          {
+            "name": "Marked Strike",
+            "image": "assets/img/items/cradle-marked-strike.webp",
+            "wiki": "",
+            "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye",
+            "used": true
+          },
+          {
+            "name": "Robust",
+            "image": "assets/img/items/cradle-robust.webp",
+            "wiki": "",
+            "desc_th": "โจมตีเบา Melee DMG +5% โจมตีหนัก Melee DMG +10% แต่ละผลซ้อนได้สูงสุด 25% นาน 8 วินาที"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Extreme Freezing",
+            "image": "assets/img/items/cradle-extreme-freezing.webp",
+            "wiki": "",
+            "desc_th": "เมื่อสร้าง Frost Elemental DMG ได้ Frost Vortex DMG +2.5% และทำให้ Deviant ติด Slowdown 3% นาน 8 วินาที ซ้อนได้ 10 สแตค ครบแล้วแช่แข็งเป้าหมาย (1 ครั้งต่อเป้าหมาย)"
+          },
+          {
+            "name": "Blazing Detonation",
+            "image": "assets/img/items/cradle-blazing-detonation.webp",
+            "wiki": "",
+            "desc_th": "ทำให้ติด Burn ซ้ำบนเป้าที่ติด Burn อยู่แล้ว จะสร้าง Burn DMG ทันที 1 ครั้ง (คูลดาวน์ 3 วินาที) และได้ Burn DMG +25% นาน 10 วินาที"
+          },
+          {
+            "name": "Invincible Strike",
+            "image": "assets/img/items/cradle-invincible-strike.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Weakspot DMG ได้ Shrapnel DMG +2.5% และ Shrapnel Crit DMG +3.5% นาน 6 วินาที ซ้อนได้ 10 สแตค ครบแล้วดาเมจ Shrapnel ที่ลดตามระยะ -50%"
+          },
+          {
+            "name": "Bounce Rampage",
+            "image": "assets/img/items/cradle-bounce-rampage.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Bounce ได้ Bounce DMG +5% นาน 15 วินาที ซ้อนได้ 5 สแตค"
+          },
+          {
+            "name": "Explosives Bonus",
+            "image": "assets/img/items/cradle-explosives-bonus.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Heavy Strike",
+            "image": "assets/img/items/cradle-heavy-strike.webp",
+            "wiki": "",
+            "desc_th": "ระยะ Fortress Warfare +50% หลังเปิดใช้ได้ Weapon DMG +25% นาน 8 วินาที (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Transient Impact",
+            "image": "assets/img/items/cradle-transient-impact.webp",
+            "wiki": "",
+            "desc_th": "สร้าง Power Surge DMG แล้วได้ Power Surge DMG +2.5% นาน 6 วินาที ซ้อนได้ 10 สแตค"
+          },
+          {
+            "name": "Bounty Hunter",
+            "image": "assets/img/items/cradle-bounty-hunter.webp",
+            "wiki": "",
+            "desc_th": "มาร์กเป้าหมายครั้งแรกได้ Attack +2% นาน 15 วินาที ซ้อนได้ 5 สแตค มาร์กซ้ำได้ Weapon DMG +3% นาน 10 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)",
+            "used": true
+          },
+          {
+            "name": "Fast Pursuit",
+            "image": "assets/img/items/cradle-fast-pursuit.webp",
+            "wiki": "",
+            "desc_th": "ทริกเกอร์ Fast Gunner แล้วสุ่มได้ Attack +3%, Crit Rate +3% หรือ Crit DMG +8% นาน 12 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Brawl Boost",
+            "image": "assets/img/items/cradle-brawl-boost.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Melee DMG ได้ DMG Reduction +5% และ Movement Speed +5% นาน 6 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          }
+        ]
+      }
+    ],
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ (Equipped 8/8 อ่านจากเครื่องหมาย E และวงล้อ Cradle ในคลิป ชื่อ Resilience, Shield Protection, Steady Hand และ Bounty Hunter เปิด tooltip ให้ดูบนหน้าจอ) ส่วนช่องที่ไม่ได้ใช้เทียบไอคอนและตำแหน่งกับผัง Cradle Override ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
+    "timestamp": 198
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Mixed Fried Hot Dog",
+        "image": "assets/img/items/mixed-fried-hot-dog.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110328",
+        "desc_th": "บัฟ Enhanced Marking: ดาเมจต่อศัตรูที่ติด The Bull's Eye +26% นาน 1800 วินาที (ค่าในคลิป มีโบนัส Deer Meat: ดาเมจ +2% ต่อเป้าที่ติด The Bull's Eye)"
+      },
+      {
+        "name": "Whimsical Drink",
+        "image": "assets/img/items/whimsical-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110344",
+        "desc_th": "ในคลิปแสดงบัฟ Weapon Amplifier: Weapon DMG +16% นาน 1800 วินาที (มีโบนัส Iced Treat: Brain Freeze)"
+      },
+      {
+        "name": "Stardust Mushroom Soup",
+        "image": "assets/img/items/stardust-mushroom-soup.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110313",
+        "desc_th": "บัฟ Inexhaustible Stamina: Max Stamina +27% และความเร็วฟื้น Stamina +41% นาน 1800 วินาที (มีโบนัส Deer Meat: ดาเมจ +2% ต่อเป้าที่ติด The Bull's Eye)"
+      }
+    ],
+    "desc_th": "เมนูที่เปิด tooltip ให้ดูในคลิปมี 3 อย่าง ตัวเลขเป็นค่าของผู้ทำคลิป (มีโบนัสจากเตา Stardust Fusion Stove และ Chefosaurus Rex) ในกระเป๋ายังมีเครื่องดื่มกระป๋องและอาหารอีกชิ้นที่ไม่ได้เปิดชื่อให้ดู (ดูในคลิป)",
+    "timestamp": 220
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Starfall Cowhide",
+        "image": "assets/img/items/starfall-cowhide.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310133",
+        "desc_th": "ใช้กับหน้ากาก: Weapon DMG +8% เมื่อ Stamina ตั้งแต่ 120 ขึ้นไป ผลเพิ่มเป็นสองเท่าขณะลอยกลางอากาศ — ผู้ทำคลิปย้ำว่าหนังนี้ที่หน้ากากสำคัญสำหรับ Weapon DMG"
+      },
+      {
+        "name": "Lucky Rabbit Fur",
+        "image": "",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310108/",
+        "desc_th": "ใช้กับหมวก: Status DMG Reduction +10% ขณะกลิ้งหลบ และกางเกง: Cold/Frost Resist +10 และ DMG Reduction +5% เมื่อไม่ได้อยู่ในการต่อสู้"
+      },
+      {
+        "name": "Wasteland Wolf Skin",
+        "image": "assets/img/items/wasteland-wolf-skin.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310104/",
+        "desc_th": "ใช้กับเสื้อ: Max Stamina +20, Sprint Speed +5% (ชื่อบนหน้าจอถูกบังบางส่วน แต่เอฟเฟกต์ตรงกับ Wasteland Wolf Skin)"
+      },
+      {
+        "name": "Dreamfused Rabbit Fur",
+        "image": "",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310127/",
+        "desc_th": "ใช้กับถุงมือ: เก็บ Wakeful Clocks ได้ Wakeful Sand เพิ่ม 20%"
+      },
+      {
+        "name": "Lunar Rabbit Fur",
+        "image": "assets/img/items/lunar-rabbit-fur.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310123/",
+        "desc_th": "ใช้กับรองเท้า: Jump Height +8% ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%"
+      }
+    ],
+    "timestamp": 128
+  }
+}
