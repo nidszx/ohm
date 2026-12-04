@@ -1,0 +1,271 @@
+{
+  "id": "sks-pathfinder-frost-vortex-crit-shield",
+  "title": "SKS Pathfinder Frost Vortex + Crit — Savior Shield (ล่าบอส 600K+ DPS)",
+  "youtube": "dkKvMFZHnt8",
+  "source_title": "NEW SKS Pathfinder Build Melts Bosses in Seconds! (600K+ DPS Guide) ONCE HUMAN",
+  "author": "GAMER",
+  "author_url": "https://www.youtube.com/@gamer12472",
+  "tags": [
+    "Frost Vortex",
+    "Crit",
+    "Weakspot",
+    "Shield",
+    "PvE",
+    "Boss",
+    "Sniper"
+  ],
+  "added": "2026-12-04",
+  "summary_th": "บิลด์ SKS - Pathfinder สาย Frost Vortex ผสม Crit ผู้พากย์บอกว่าเน้นดาเมจจากสถานะ (critical status) และใช้ได้ทุกโหมด ทั้ง Endless Dream, Isles of Abyss และ The Way of Winter ใส่ Savior 3 ชิ้น (Top, Pants, Gloves) + Lonewolf 2 ชิ้น (Mask, Shoes) และ Key Armor หมวก Cage Helmet ใช้ AWS.338 - Bullseye เป็นอาวุธรองและ Kukri เป็นอาวุธระยะประชิด Deviation คือ Voodoo Doll - Starfall Inversion หน้าจอในคลิปเน้นให้เลือกชิ้นที่มีค่า Status/Elemental DMG หรือค่าผสม Crit Status / Crit Elemental ค่าสถานะในคลิป (ขณะถือ SKS): Attack 1099, Fire Rate 257, Magazine Capacity 25, Psi Intensity 708, Max HP 13391 — ชื่อคลิปอ้าง DPS 600K+ ส่วน description ของคลิประบุว่าล้ม Forsaken Giant ได้ใน 14 วินาที",
+  "sources": [
+    "https://www.youtube.com/watch?v=dkKvMFZHnt8",
+    "https://wikily.gg/once-human",
+    "https://wikily.gg/once-human/items/21011805",
+    "https://wikily.gg/once-human/items/24000705",
+    "https://wikily.gg/once-human/items/22000905",
+    "https://wikily.gg/once-human/mods/19204125/"
+  ],
+  "primary": {
+    "name": "SKS - Pathfinder",
+    "image": "assets/img/items/sks-pathfinder.webp",
+    "wiki": "https://wikily.gg/once-human/items/10551405/",
+    "desc_th": "ยิงโดนทริกเกอร์ Frost Vortex (คูลดาวน์ 5 วินาที ทุกครั้งที่ยิงโดนลดลง 1 วินาที) และมีโอกาส 60% สร้าง Deviant Particles เก็บแล้วเข้าสถานะชาร์จ (สแตคชาร์จสูงสุด +10) ใช้ชาร์จเพื่อยิง Ice Spike ทะลุเป้าหมาย สร้าง Frost Elemental Status DMG 110% ของ Attack โดยได้รับโบนัส Frost Vortex DMG ด้วย (ทำดาเมจ 20% ต่อ Meta-Human) ได้ Frost Elemental DMG +30% และหลังยิงชาร์จได้ Frost Elemental DMG +8% นาน 15 วินาที ซ้อนได้สูงสุด 3 ครั้ง (ข้อมูลเอฟเฟกต์จาก wikily)",
+    "calibration_th": "Calibration: ผู้พากย์บอกว่าตัวเลือกหลักคือ Frugal Style หรือ Portable Style ถ้าไม่มีให้ใช้ Stabilized Style แทน ในคลิปใช้ Stabilized Style + Crit Rate เพื่อเพิ่ม Stability และดาเมจได้ทั้งเวลายิงโดน Weakspot และส่วนอื่นของร่างกาย",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "Integrated Suppressor",
+        "image": "",
+        "wiki": "",
+        "desc_th": "Bullet Velocity +10%, Stability -12%, Range +20% ใส่ได้กับไรเฟิลจู่โจมและสไนเปอร์ (ค่าจากหน้าจอในคลิป) — ผู้พากย์บอกว่าอุปกรณ์เสริมควรเน้น Range, Accuracy และ Stability"
+      },
+      {
+        "slot": "Optic",
+        "name": "Unlock Baseline Sniper Scope",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ศูนย์เล็งแบบกลไกโครงเปิด ใส่ได้กับสไนเปอร์ทุกรุ่น: Iron Sights 1.8x, Mobility +25%, Aiming Speed +20%, Accuracy +6% (ชื่อและค่าตามหน้าจอในคลิป)"
+      },
+      {
+        "slot": "Tactical",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่แสดงชื่อ (นาที 4:04)",
+        "timestamp": 244
+      },
+      {
+        "slot": "Magazine",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเห็นเฉพาะไอคอนที่ติดตั้ง ไม่แสดงชื่อ (นาที 4:08)",
+        "timestamp": 248
+      },
+      {
+        "slot": "Ammo",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่แสดงชื่อกระสุน (นาที 4:00)",
+        "timestamp": 240
+      }
+    ],
+    "mods": [
+      {
+        "name": "Cryo Catalyst",
+        "image": "assets/img/items/cryo-catalyst.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19404035",
+        "variant": "Frost Vortex (Flash)",
+        "desc_th": "Frost Vortex DMG +10% และหลังทริกเกอร์ ice construct (Ice Spike, Ice Missile, Ice Crystal, Ice Shard, Ice Spear) ได้ Frost Vortex DMG +5% นาน 6 วินาที (Flash Effect: Frost Vortex DMG +5%) ค่าเสริมในคลิป (Lv.17): Frost Vortex DMG +6%, Frost Vortex Duration +15%, Frost DMG +6% และ DMG Boost ทั้งหมด +3% — ผู้พากย์บอกว่าเป็น Mod ที่ดีที่สุดสำหรับ SKS"
+      }
+    ],
+    "timestamp": 220
+  },
+  "secondary": {
+    "name": "AWS.338 - Bullseye",
+    "image": "assets/img/items/aws-338-bullseye.webp",
+    "wiki": "https://wikily.gg/once-human/items/10521499",
+    "desc_th": "ยิงโดน Weakspot มีโอกาส 70% ติด The Bull's Eye และนัดแรกที่ยิงโดนหลังสลับอาวุธจะติด The Bull's Eye (มาร์กเป้าหมายและทำให้ติด Vulnerability) ยิงโดนได้ Weakspot DMG +25% นาน 10 วินาที ซ้อนได้ 4 สแตค สลับอาวุธแล้วสแตคหายไปครึ่งหนึ่ง (ข้อมูลเอฟเฟกต์จาก wikily) — อาวุธระยะประชิดในคลิปคือ Kukri ใส่ Mod Crit Boost ตามที่ผู้พากย์บอก (ไม่ได้เปิดรายละเอียดบนหน้าจอ)",
+    "calibration_th": "ในคลิปไม่ได้บอก Calibration ของอาวุธรอง",
+    "accessories": [],
+    "mods": [
+      {
+        "name": "Vulnerability Amplifier",
+        "image": "assets/img/items/vulnerability-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19405045",
+        "variant": "General (Flash)",
+        "desc_th": "The Bull's Eye เพิ่ม Vulnerability +8% (Flash Effect: ดาเมจต่อเป้าหมายที่ติด The Bull's Eye +5%) ค่าเสริมในคลิป (Lv.17 <General>): DMG +6%, Magazine Capacity +12%, Reload Efficiency +9% และ DMG Boost ทั้งหมด +3%"
+      }
+    ],
+    "timestamp": 252
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Cage Helmet",
+      "image": "assets/img/items/cage-helmet.webp",
+      "wiki": "https://wikily.gg/once-human/items/21011805",
+      "key": true,
+      "mod": {
+        "name": "Deviation Expert",
+        "image": "assets/img/items/deviation-expert.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201124",
+        "variant": "Crescent",
+        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% ค่าเสริมในคลิป (Lv.14 <Crescent>): Weapon DMG +3.2% และ Crit DMG +8% เพิ่มอีกตาม Shield สูงสุด +4.8% และ +12% (เมื่อ Shield ถึง 40%), DMG Boost ทั้งหมด +6%, Max HP +2.4% — ผู้พากย์บอกว่าเป็นตัวเลือกที่ดีที่สุดสำหรับหมวก ให้เลือกแบบที่มีค่า Crit + Weapon ถ้าไม่มีให้ใช้แบบที่มีค่า Elemental + Status แทน"
+      },
+      "core_effect_th": "Key Armor: เมื่อทริกเกอร์ Shrapnel จะทริกเกอร์เพิ่มอีก 1 ครั้ง (ข้อมูลจาก wikily)",
+      "skin": "ไม่ระบุในคลิป"
+    },
+    {
+      "slot": "Mask",
+      "name": "Lonewolf Mask",
+      "image": "assets/img/items/lonewolf-mask.webp",
+      "wiki": "https://wikily.gg/once-human/items/26000705",
+      "mod": {
+        "name": "Frost Construct",
+        "image": "assets/img/items/frost-construct.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500489/",
+        "variant": "Frost Vortex (Flash)",
+        "desc_th": "Ice Construct (Ice Spike, Ice Missile, Ice Crystal, Ice Shard, Ice Spear) ดาเมจ +10% และถ้าเป้าหมายอยู่ในสถานะ Frost Vortex ดาเมจเพิ่มอีก +10% (Flash Effect: Frost Vortex DMG +2%) ค่าเสริมในคลิป (Lv.17): Frost Vortex DMG +6%, Frost Vortex Duration +15%, Frost DMG +6% และ DMG Boost ทั้งหมด +3% — ผู้พากย์บอกว่าเป็นตัวเลือกที่ดีที่สุดสำหรับหน้ากาก"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Lonewolf",
+      "skin": "ไม่ระบุในคลิป"
+    },
+    {
+      "slot": "Top",
+      "name": "Savior Top",
+      "image": "assets/img/items/savior-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22000905",
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Precision",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) ค่าเสริมในคลิป (Lv.16 <Precision>): Weakspot DMG +9%, Weapon DMG +6%, Magazine Capacity +9.6% และ DMG Boost ทั้งหมด +3% — ผู้พากย์บอกว่าช่วยเพิ่ม Weakspot DMG และได้โบนัสป้องกันจาก Shield"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "ไม่ระบุในคลิป"
+    },
+    {
+      "slot": "Pants",
+      "name": "Savior Pants",
+      "image": "assets/img/items/savior-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23000905",
+      "mod": {
+        "name": "Elemental Resonance",
+        "image": "assets/img/items/elemental-resonance.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500822",
+        "variant": "Aero Deviant Energy (Flash)",
+        "desc_th": "ทุกครั้งที่สร้างดาเมจธาตุจากแม็กกาซีนก่อนหน้า แม็กกาซีนถัดไปได้ Elemental DMG +1% เป็นเวลา 15 วินาทีหลังรีโหลด สูงสุด +24% (Flash Effect: Elemental DMG +2%) ค่าเสริมในคลิป (Lv.17): Status DMG +6% (เพิ่มอีก +3% เมื่อยิงกลางอากาศ), Elemental DMG +8% (เพิ่มอีก +4% เมื่อยิงกลางอากาศ), DMG Boost ทั้งหมด +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "ไม่ระบุในคลิป"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Savior Gloves",
+      "image": "assets/img/items/savior-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25000905/",
+      "mod": {
+        "name": "Weakspot DMG Boost",
+        "image": "assets/img/items/weakspot-dmg-boost.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19205135/",
+        "variant": "Resonant Deviant Energy",
+        "desc_th": "Weakspot DMG +25% ค่าเสริมในคลิป (Lv.17): สร้าง Elemental DMG 1 ครั้งได้ Crit DMG +4% ซ้อนได้ 5 ครั้ง นาน 6 วินาที, สร้าง Crit DMG 1 ครั้งได้ Elemental DMG +1% ซ้อนได้ 8 ครั้ง นาน 6 วินาที, DMG Boost ทั้งหมด +7.5%, Magazine Capacity +4.8%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "ไม่ระบุในคลิป"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Lonewolf Shoes",
+      "image": "assets/img/items/lonewolf-shoes.webp",
+      "wiki": "https://wikily.gg/once-human/items/24000705",
+      "mod": {
+        "name": "Ruthless Reaper",
+        "image": "assets/img/items/ruthless-reaper.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19204125/",
+        "variant": "Downstar Deviant Energy",
+        "desc_th": "ฆ่าศัตรูได้ 2 ตัว จะเติมกระสุนเต็มแม็กกาซีน (100%) จากกระสุนสำรอง ค่าเสริมในคลิป (Lv.15): Elemental DMG +8% และ Status DMG +4.8% เพิ่มอีกสูงสุด +4% และ +2.4% เมื่อศัตรูอยู่ต่ำกว่าเรา (สูงสุดที่ 5 เมตร), DMG Boost ทั้งหมด +6%, Max HP +2.4%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Lonewolf",
+      "skin": "ไม่ระบุในคลิป"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอในคลิป: Key Armor หมวก Cage Helmet + Lonewolf 2 ชิ้น (Mask, Shoes) + Savior 3 ชิ้น (Top, Pants, Gloves) — ช่วงหลังของคลิป (ประมาณนาที 6:20–8:20) ผู้ทำคลิปเปิด Mod Backpack ลองสลับ Mod ตัวอื่น เช่น Shrapnel Carnage, Precision Bounce, Rush Hour, Deadshot และ Ruthless Reaper แบบ Violent/Wild แต่ไม่ได้พากย์ว่าเป็นตัวเลือกแนะนำ",
+  "armor_timestamp": 260,
+  "set_effects_th": {
+    "key_effect": "Cage Helmet: เมื่อทริกเกอร์ Shrapnel จะทริกเกอร์เพิ่มอีก 1 ครั้ง (ข้อมูลจาก wikily) ในคลิปไม่ได้อธิบายว่าเอฟเฟกต์นี้ช่วยบิลด์ SKS อย่างไร ผู้พากย์พูดถึงเฉพาะ Mod Deviation Expert ที่ใส่ในหมวก",
+    "set_bonus": [
+      "Savior 1: Medicine CD Reduction +20%",
+      "Savior 2: ขณะมี Shield ได้ Weapon DMG และ Status DMG +10%",
+      "Savior 3: ยิงโดนจะใช้ HP 6% ของ HP ปัจจุบัน สร้าง Shield ชั่วคราว 6% ของ Max HP นาน 30 วินาที (คูลดาวน์ 0.5 วินาที ไม่ทริกเกอร์ถ้า Shield เกิน 60%)",
+      "Lonewolf 1: Magazine Capacity +10%",
+      "Lonewolf 2: Crit Rate +5%"
+    ],
+    "playstyle": "หลักการ: ยิงโดนเพื่อสร้าง Shield จากเซ็ต Savior แล้วรักษา Shield ให้ถึง 40% เพื่อเปิดค่าเสริมของ Deviation Expert <Crescent> และเกิน 30% เพื่อให้ Rejuvenating ทำงาน ใช้ AWS.338 - Bullseye ติด The Bull's Eye ให้เป้าหมายติด Vulnerability แล้วสลับมายิง SKS ใส่จุดอ่อน ยิงกลางอากาศเพื่อรับโบนัสจาก Elemental Resonance <Aero> และ Layered Galaxy — ตัวเลขเซ็ตเป็นข้อมูลจาก wikily อาจต่างจากเวอร์ชันในคลิป"
+  },
+  "deviation": {
+    "name": "Voodoo Doll - Starfall Inversion",
+    "image": "assets/img/items/voodoo-doll-starfall-inversion.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/96104701/",
+    "desc_th": "Deviation สายต่อสู้ ช่วยรับดาเมจครึ่งหนึ่งแทนผู้เล่น สกิล Designated Target กำหนดเป้าหมาย: ถ้าเป็นเพื่อนจะช่วยแบ่งรับดาเมจ ถ้าเป็นศัตรูศัตรูจะรับดาเมจส่วนหนึ่งแทนผู้เล่น (ข้อมูล wikily เลเวล 1) — ในคลิปแสดงสกิล Cursed Haven และ Life-Stealing Light, Skill Rating 5, Activity Rating 5",
+    "timestamp": 212
+  },
+  "cradle": {
+    "items": [
+      {
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "description ของคลิประบุหัวข้อ CRADLES ที่นาที 6:33 แต่ในเฟรมช่วงนั้นไม่พบหน้าจอ Cradle และเสียงพากย์ไม่ได้พูดถึง",
+        "timestamp": 393
+      }
+    ],
+    "desc_th": "อ่านผัง Cradle จากคลิปไม่ได้ จึงไม่ระบุช่องที่ใช้",
+    "timestamp": 393
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Layered Galaxy",
+        "image": "assets/img/items/layered-galaxy.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110389",
+        "desc_th": "บัฟ Sweet Layers: Elemental DMG +41% ขณะลอยอยู่กลางอากาศ นาน 30 นาที"
+      },
+      {
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "อาหารจานเปาะเปี๊ยะทอด ป้ายชื่อถูกบังบนหน้าจอ บัฟ Delicious Mix: Elemental DMG +6%–20% นาน 30 นาที ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 40% (นาที 5:44)",
+        "timestamp": 344
+      },
+      {
+        "name": "Whimsical Drink",
+        "image": "assets/img/items/whimsical-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110344",
+        "desc_th": "บัฟ Status Enhancement: Status DMG +42% นาน 30 นาที (ในคลิปมีโบนัส Iced Treat: Brain Freeze เพิ่มระยะเวลาและความแรงของ Iced Treat)"
+      },
+      {
+        "name": "Stardust Mushroom Soup",
+        "image": "assets/img/items/stardust-mushroom-soup.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110313",
+        "desc_th": "บัฟ Inexhaustible Stamina: Max Stamina +27% และความเร็วฟื้น Stamina +41% นาน 30 นาที (ในคลิปปรุงด้วย Deer Meat ได้ดาเมจ +2% ต่อเป้าหมายที่ติด The Bull's Eye)"
+      }
+    ],
+    "desc_th": "ตัวเลขเป็นค่าบนหน้าจอของผู้ทำคลิป (มีโบนัสจาก Stardust Fusion Stove และ Chefosaurus Rex 38%) ผู้พากย์ไม่ได้อธิบายเรื่องอาหาร ช่วงท้ายคลิปมีการซื้อ Whimsical Drink จาก Online Trading",
+    "timestamp": 336
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "description ของคลิประบุหัวข้อ HIDES GUIDE ที่นาที 6:59 แต่ในเฟรมช่วงนั้นไม่พบหน้าจอหนัง และเสียงพากย์ไม่ได้พูดถึง",
+        "timestamp": 419
+      }
+    ],
+    "timestamp": 419
+  }
+}
