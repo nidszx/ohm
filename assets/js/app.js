@@ -286,7 +286,7 @@ const OH = (() => {
     try { b = await getJSON(`data/builds/${encodeURIComponent(id)}.json`); }
     catch { root.innerHTML = '<p class="muted">ไม่พบ Build นี้</p>'; return; }
     ytId = esc(b.youtube);
-    document.title = `${b.title} · Once Human Builds`;
+    document.title = `${b.title} · NidSs - OHM`;
     const s = b.set_effects_th || {};
     const sections = [['primary', 'อาวุธหลัก'], ['secondary', 'อาวุธรอง'], ['armor', 'ชุดเกราะ'], ['effects', 'สรุป Key Effect'],
       ['deviation', 'Deviation'], ['cradle', 'Cradle Override'], ['food', 'อาหาร / บัฟ']];

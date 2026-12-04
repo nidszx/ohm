@@ -1,4 +1,4 @@
-# Once Human Builds
+# NidSs - OHM
 
 คลังเก็บ Build เกม Once Human พร้อมคำอธิบายภาษาไทย — https://nidszx.github.io/ohm/
 

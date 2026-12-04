@@ -34,7 +34,8 @@ p { margin: .3rem 0; }
   border-bottom: 1px solid var(--line);
 }
 .brand { font-weight: 700; letter-spacing: .08em; color: var(--text); }
-.brand span { color: var(--accent); }
+.brand { display: inline-flex; align-items: center; }
+.brand img { display: block; height: 40px; width: auto; }
 .btn { background: var(--accent); color: #111; padding: 6px 12px; border-radius: 6px; font-weight: 600; white-space: nowrap; }
 button.btn { border: 0; font: inherit; font-weight: 600; cursor: pointer; }
 button.btn:disabled { opacity: .6; cursor: default; }
