@@ -1,10 +1,12 @@
 """เซิร์ฟเวอร์ในเครื่องสำหรับปุ่ม "+ เพิ่ม Build" (รันผ่าน Add_Build_OHM.cmd)
 
 ลำดับงาน: yt-dlp ดึงคลิป -> ffmpeg ตัดเฟรม -> Claude เขียน .work/build.json -> ตรวจ + โหลดรูป -> commit -> push
-ถ้า limit ของ Claude เต็มกลางทาง จะรอจน limit รีเซ็ตแล้วทำ session เดิมต่อ ปิดเซิร์ฟเวอร์ระหว่างรอได้ เปิดใหม่แล้วทำต่อจาก .build-job.json
+ถ้า limit ของ Claude เต็มกลางทาง จะสลับไปใช้ Codex (ถ้ามีในเครื่อง) ถ้าเต็มทั้งคู่จะรอจน limit รีเซ็ตแล้วทำ session เดิมต่อ ปิดเซิร์ฟเวอร์ระหว่างรอได้ เปิดใหม่แล้วทำต่อจาก .build-job.json
 Claude รันแบบ --restricted (ไม่มี shell) และเขียนได้เฉพาะ .work/ เพราะเนื้อหาคลิปและเว็บเป็นข้อมูลที่ไม่น่าเชื่อถือ
+Codex รันใน sandbox ของ Codex: เขียนได้เฉพาะ .work/, shell ไม่มีเน็ต, ไม่โหลด config/plugin ของผู้ใช้
 """
 import base64
+import functools
 import json
 import math
 import os
@@ -34,10 +36,13 @@ SITE = 'https://nidszx.github.io/ohm'
 REQUIRED = ['id', 'title', 'youtube', 'source_title', 'author', 'author_url', 'tags', 'summary_th',
             'sources', 'primary', 'armor', 'set_effects_th', 'deviation', 'cradle', 'food']
 
-# ช่วง % ของขั้น Claude และจำนวนครั้งที่ใช้เครื่องมือโดยประมาณ (ยิ่งมากแถบยิ่งขยับช้า)
+# ช่วง % ของขั้น AI และจำนวนครั้งที่ใช้เครื่องมือโดยประมาณ (ยิ่งมากแถบยิ่งขยับช้า)
 CLAUDE_FROM, CLAUDE_TO, CLAUDE_CALLS = 20, 90, 50
 # เผื่อเวลาหลัง limit รีเซ็ต, เวลารอเมื่อไม่รู้เวลารีเซ็ต (วินาที) และจำนวนรอบที่ยอมรอต่อการเปิดเซิร์ฟเวอร์หนึ่งครั้ง
-LIMIT_MARGIN, LIMIT_RETRY, LIMIT_ROUNDS = 60, 900, 20
+LIMIT_MARGIN, LIMIT_RETRY, LIMIT_ROUNDS = 60, 1800, 200
+AGENTS = ('claude', 'codex')
+NAMES = {'claude': 'Claude', 'codex': 'Codex'}
+CODEX_LIMIT = re.compile(r'usage limit|out of credits|rate limit|credit limit', re.I)
 
 lock = threading.Lock()
 cancel = threading.Event()
@@ -47,7 +52,7 @@ PROMPT = '''สร้างข้อมูล Build ใหม่ของเว�
 ทำตามกติกาภาษาและขั้นตอน "เพิ่ม Build ใหม่" ใน CLAUDE.md แต่ต่างดังนี้:
 - ดึงข้อมูลไว้ให้แล้ว: .work/info.json (title, channel, description, chapters), ซับ .work/v.*.vtt (ถ้ามี)
   และเฟรม .work/frames/NNNNN.jpg โดยชื่อไฟล์คือวินาทีในคลิป เปิดดูเฟรมช่วงที่โชว์อาวุธ, mod, เกราะ, deviation, cradle, อาหาร
-- ไม่มี shell ห้ามทำ git, ห้ามแก้ index.json ระบบทำให้เอง
+- ห้ามทำ git, ห้ามแก้ index.json ระบบทำให้เอง
 - เขียนผลลัพธ์ไฟล์เดียวที่ .work/build.json ตามสคีมาของ data/builds/qbj97-unstable-bomber-full-hp.json
 - image: ถ้าไอเทมมีอยู่แล้วใน data/builds/*.json ใช้ path เดิม ถ้าไม่มีใส่ URL รูปเต็มจาก wikily (media.wikily.gg หรือ img.wikily.gg) ระบบจะโหลดให้ ถ้าหาไม่ได้ใส่ ""
 - เปิดเว็บไม่ได้ก็ข้าม ห้ามเดา ข้อมูลที่ไม่แน่ใจให้ทำตามข้อ 3 ใน CLAUDE.md
@@ -57,7 +62,14 @@ PROMPT = '''สร้างข้อมูล Build ใหม่ของเว�
 หมายเหตุจากผู้ใช้: {notes}
 '''
 
-RESUME = 'งานถูกตัดกลางคัน ทำต่อจากที่ค้างไว้ตามคำสั่งเดิมจนเขียน .work/build.json เสร็จครบ ไม่ต้องอ่านสิ่งที่อ่านแล้วซ้ำ'
+RESUME = ('งานถูกตัดกลางคัน ทำต่อจากที่ค้างไว้ตามคำสั่งเดิมจนเขียน .work/build.json เสร็จครบ ไม่ต้องอ่านสิ่งที่อ่านแล้วซ้ำ '
+          'แต่ระหว่างนั้นอาจมี AI อีกตัวแก้ .work/build.json ไปแล้ว ให้อ่านไฟล์นั้นใหม่ก่อน (ถ้ามี)')
+# Codex ทำต่อจากงานที่ Claude ค้างไว้ (คนละ session จึงไม่รู้ว่าทำอะไรไปแล้ว)
+HANDOFF = 'หมายเหตุ: AI อีกตัวทำงานนี้ไปบางส่วนแล้ว ถ้ามี .work/build.json ให้อ่านแล้วทำต่อให้ครบและถูกต้อง แทนการเริ่มใหม่ทั้งหมด\n'
+# Codex รันในโฟลเดอร์ .work เพื่อให้ sandbox เขียนได้แค่ในนั้น
+CODEX_NOTE = ('คุณรันอยู่ในโฟลเดอร์ .work ของ repo: path ทุกตัวในคำสั่งนี้นับจากราก repo ซึ่งคือ .. '
+              '(เช่น .work/build.json คือ build.json ในโฟลเดอร์ปัจจุบัน, CLAUDE.md คือ ../CLAUDE.md) '
+              'shell ไม่มีอินเทอร์เน็ต ให้ใช้ web search หาข้อมูลจาก wikily.gg ดูเฟรมด้วยเครื่องมือดูรูป\n')
 
 
 class BuildError(Exception):
@@ -65,7 +77,7 @@ class BuildError(Exception):
 
 
 class LimitReached(Exception):
-    """limit ของ Claude เต็ม: args[0] คือเวลา (epoch) ที่ควรลองใหม่"""
+    """limit ของ AI เต็ม: args[0] คือเวลา (epoch) ที่ควรลองใหม่"""
 
 
 def step(message, **extra):
@@ -97,10 +109,10 @@ def fetch_clip(video):
     step('กำลังดึงข้อมูลคลิป', percent=5)
     ytdlp = ['yt-dlp', '--js-runtimes', 'node', '--no-playlist', '--no-progress']
     run([*ytdlp, '-f', 'bv*[height<=1080]/b[height<=1080]', '--write-info-json',
-         '-o', '.work/v.%(ext)s', '--', video], 'ดาวน์โหลดคลิปไม่ได้', timeout=1200)
+         '-o', str(WORK / 'v.%(ext)s'), '--', video], 'ดาวน์โหลดคลิปไม่ได้', timeout=1200)
     try:
         run([*ytdlp, '--skip-download', '--write-subs', '--write-auto-subs', '--sub-langs', 'en,th',
-             '-o', '.work/v', '--', video], 'โหลดซับไม่ได้')
+             '-o', str(WORK / 'v'), '--', video], 'โหลดซับไม่ได้')
     except BuildError as e:
         print(e, flush=True)  # ไม่มีซับก็ดูจากเฟรมได้
     info = json.loads((WORK / 'v.info.json').read_text(encoding='utf-8'))
@@ -124,13 +136,41 @@ def save_job(task):
     tmp.replace(JOB)
 
 
+@functools.lru_cache(maxsize=1)
+def codex_exe():
+    """Codex CLI บน PATH หรือตัวที่มากับแอป Codex (Microsoft Store) คืน None ถ้าไม่มี"""
+    found = shutil.which('codex')
+    if found:
+        return found
+    try:
+        r = subprocess.run(['powershell', '-NoProfile', '-Command', '(Get-AppxPackage -Name OpenAI.Codex).InstallLocation'],
+                           capture_output=True, text=True, timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    exe = Path(r.stdout.strip().splitlines()[0]) / 'app' / 'resources' / 'codex.exe' if r.stdout.strip() else None
+    return str(exe) if exe and exe.is_file() else None
+
+
+def pick_agent(task):
+    """ตัวที่ใช้อยู่ก่อน ถ้าติด limit ใช้อีกตัว คืน None ถ้าต้องรอ"""
+    blocked = task.setdefault('blocked', {})
+    if 'resume_at' in task:  # ไฟล์งานค้างจากเวอร์ชันก่อน
+        blocked['claude'] = task.pop('resume_at')
+    current = task.get('agent', 'claude')
+    for agent in sorted(AGENTS, key=lambda a: a != current):
+        if blocked.get(agent, 0) <= time.time() and (agent == 'claude' or codex_exe()):
+            return agent
+    return None
+
+
 def wait_for_limit(task):
-    """รอจนถึงเวลาทำต่อ เทียบนาฬิกาจริงเป็นระยะเพราะเครื่องอาจ sleep ระหว่างรอ"""
-    until = task.get('resume_at', 0)
-    if until <= time.time():
-        return
+    """รอจน AI ตัวใดตัวหนึ่งพร้อม เทียบนาฬิกาจริงเป็นระยะเพราะเครื่องอาจ sleep ระหว่างรอ"""
+    blocked = task['blocked']
+    usable = [a for a in AGENTS if a in blocked and (a == 'claude' or codex_exe())]
+    until = min(blocked[a] for a in usable)
+    names = ' และ '.join(NAMES[a] for a in usable)
     cancel.clear()
-    step(f"limit ของ Claude เต็ม จะทำต่อเองเวลา {time.strftime('%d/%m %H:%M', time.localtime(until))}", state='waiting',
+    step(f"limit ของ {names} เต็ม จะลองใหม่เวลา {time.strftime('%d/%m %H:%M', time.localtime(until))}", state='waiting',
          percent=claude_percent(task.get('calls', 0)))
     while (left := until - time.time()) > 0:
         if cancel.wait(min(left, 15)):
@@ -143,6 +183,7 @@ def ask_claude(task):
     calls = task.get('calls', 0)
     step('Claude กำลังทำต่อจากที่ค้างไว้' if resuming else
          'Claude กำลังอ่านคลิปและหาข้อมูลไอเทม (คลิปสั้นราว 5 นาที คลิปยาวนานกว่านั้น)', percent=claude_percent(calls))
+    handoff = HANDOFF if (WORK / 'build.json').is_file() else ''
     exe = shutil.which('claude') or str(Path.home() / '.local' / 'bin' / 'claude.exe')
     env = {k: v for k, v in os.environ.items() if not k.startswith('CLAUDE')}
     args = [exe, '-p', '--restricted', '--strict-mcp-config',
@@ -160,7 +201,7 @@ def ask_claude(task):
         timer = threading.Timer(3600, p.kill)
         timer.start()
         try:
-            p.stdin.write(RESUME if resuming else PROMPT.format(video=task['video'], notes=task['notes'] or '-'))
+            p.stdin.write(RESUME if resuming else handoff + PROMPT.format(video=task['video'], notes=task['notes'] or '-'))
             p.stdin.close()
             for line in p.stdout:
                 log.write(line)
@@ -199,6 +240,68 @@ def ask_claude(task):
 
 def claude_percent(calls):
     return int(CLAUDE_FROM + (CLAUDE_TO - CLAUDE_FROM) * (1 - math.exp(-calls / CLAUDE_CALLS)))
+
+
+def ask_codex(task):
+    exe = codex_exe()
+    thread = task.get('codex', '')
+    resuming = bool(re.fullmatch(r'[0-9a-f-]{36}', thread))
+    calls = task.get('calls', 0)
+    step('Codex กำลังทำต่อจากที่ค้างไว้' if resuming else 'Codex รับงานต่อ (limit ของ Claude เต็ม)', percent=claude_percent(calls))
+    prompt = RESUME if resuming else CODEX_NOTE + (HANDOFF if (WORK / 'build.json').is_file() else '') + PROMPT.format(
+        video=task['video'], notes=task['notes'] or '-')
+    config = ['sandbox_mode="workspace-write"', 'approval_policy="never"', 'windows.sandbox="unelevated"',
+              'web_search="live"', 'sandbox_workspace_write.network_access=false',
+              'sandbox_workspace_write.exclude_tmpdir_env_var=true', 'sandbox_workspace_write.exclude_slash_tmp=true']
+    args = [exe, 'exec', *(['resume'] if resuming else []), '--json', '--skip-git-repo-check', '--ignore-user-config',
+            '--ignore-rules', *[x for c in config for x in ('-c', c)], *([thread] if resuming else []), '-']
+    done, errors = False, []
+    with open(WORK / 'codex.err', 'w', encoding='utf-8') as err, open(WORK / 'codex.jsonl', 'a', encoding='utf-8') as log:
+        p = subprocess.Popen(args, cwd=WORK, stdin=subprocess.PIPE, stdout=subprocess.PIPE, stderr=err,
+                             text=True, encoding='utf-8', errors='replace')
+        timer = threading.Timer(3600, p.kill)
+        timer.start()
+        try:
+            p.stdin.write(prompt)
+            p.stdin.close()
+            for line in p.stdout:
+                log.write(line)
+                try:
+                    event = json.loads(line)
+                except ValueError:
+                    continue
+                kind, item = event.get('type'), event.get('item') or {}
+                if kind == 'thread.started' and event.get('thread_id'):
+                    task['codex'] = str(event['thread_id'])
+                    save_job(task)
+                elif kind == 'turn.completed':
+                    done = True
+                elif kind in ('error', 'turn.failed'):
+                    errors.append(str(event.get('message') or (event.get('error') or {}).get('message') or ''))
+                elif kind == 'item.completed' and item.get('type') not in ('agent_message', 'reasoning', 'todo_list'):
+                    calls += 1
+                    step(describe_codex(item), percent=claude_percent(calls))
+            p.wait()
+        except OSError:
+            p.wait()
+        finally:
+            timer.cancel()
+    task['calls'] = calls
+    if not done or p.returncode:
+        reason = ' '.join(errors) or (WORK / 'codex.err').read_text(encoding='utf-8').strip()[-600:] or 'หยุดกลางคัน'
+        if CODEX_LIMIT.search(reason):
+            raise LimitReached(time.time() + LIMIT_RETRY)  # Codex ไม่บอกเวลารีเซ็ตเป็นตัวเลข จึงลองใหม่เป็นระยะ
+        raise BuildError(f'Codex ไม่ได้สร้างข้อมูล: {reason[:600]}')
+    if not (WORK / 'build.json').is_file():
+        raise BuildError('Codex ไม่ได้สร้างข้อมูล: ไม่มีไฟล์ .work/build.json')
+
+
+def describe_codex(item):
+    if item.get('type') == 'web_search':
+        return f"Codex ค้นหา {str(item.get('query', ''))[:80]}"
+    if item.get('type') == 'command_execution':
+        return 'Codex อ่าน/เขียนไฟล์'
+    return 'Codex ดูเฟรมและข้อมูลคลิป'
 
 
 def describe(tool, data):
@@ -328,19 +431,23 @@ def job(task):
         if not task.get('session') or not (WORK / 'info.json').is_file():
             save_job(task)
             fetch_clip(video)
-            task.update(session=str(uuid.uuid4()), calls=0)
+            task.update(session=str(uuid.uuid4()), calls=0, agent='claude', codex='', blocked={})
             save_job(task)
         for _ in range(LIMIT_ROUNDS):
-            wait_for_limit(task)
+            agent = pick_agent(task)
+            if not agent:
+                wait_for_limit(task)
+                continue
+            task['agent'] = agent
             try:
-                ask_claude(task)
+                (ask_claude if agent == 'claude' else ask_codex)(task)
                 break
             except LimitReached as e:
-                task['resume_at'] = e.args[0]
+                task['blocked'][agent] = e.args[0]
                 save_job(task)
         else:
-            raise BuildError('limit ของ Claude ยังเต็มอยู่ ลองใหม่ภายหลัง')
-        if task.get('resume_at'):
+            raise BuildError('limit ของ AI ยังเต็มอยู่ ลองใหม่ภายหลัง')
+        if task.get('blocked'):
             pull(required=False)  # รอนาน repo อาจเปลี่ยนไปแล้ว
         bid = publish(video)
     except BuildError as e:
