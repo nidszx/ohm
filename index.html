@@ -23,7 +23,13 @@
   <main class="wrap">
     <h1>คลัง Build</h1>
     <p class="muted">รวม Build จาก YouTube พร้อมรายละเอียดอาวุธ, ชุดเกราะ, Mod, Deviation, Cradle และอาหาร (ข้อมูลไอเทมจาก wikily.gg)</p>
-    <input id="q" class="search" type="search" placeholder="ค้นหา Build / อาวุธ / แท็ก...">
+    <div class="toolbar">
+      <input id="q" class="search" type="search" placeholder="ค้นหา Build / อาวุธ / แท็ก...">
+      <div class="view-toggle" role="group" aria-label="รูปแบบการแสดงผล">
+        <button type="button" data-view="grid" title="Grid view" aria-label="Grid view"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></button>
+        <button type="button" data-view="list" title="List view" aria-label="List view"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5h.01"/><path d="M3 12h.01"/><path d="M3 19h.01"/><path d="M8 5h13"/><path d="M8 12h13"/><path d="M8 19h13"/></svg></button>
+      </div>
+    </div>
     <div id="list" class="grid"></div>
   </main>
   </div>

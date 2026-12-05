@@ -204,7 +204,7 @@ const OH = (() => {
       const ids = await getJSON('data/builds/index.json');
       const builds = await Promise.all(ids.map((id) => getJSON(`data/builds/${id}.json`)));
       ul.innerHTML = builds.map((b) => `
-        <li><a class="side-link" href="build.html?id=${encodeURIComponent(b.id)}"${b.id === current ? ' aria-current="page"' : ''}>${esc(b.title)}</a></li>`).join('');
+        <li><a class="side-link" title="${esc(b.title)}" href="build.html?id=${encodeURIComponent(b.id)}"${b.id === current ? ' aria-current="page"' : ''}>${esc(b.title)}</a></li>`).join('');
     } catch {
       ul.innerHTML = '<li class="muted small">โหลดรายการไม่สำเร็จ</li>';
     }
@@ -241,6 +241,17 @@ const OH = (() => {
           </a>`).join('') || '<p class="muted">ไม่พบ Build</p>';
       };
       draw();
+      // สลับ grid / list และจำค่าไว้ในเครื่อง
+      const btns = document.querySelectorAll('.view-toggle [data-view]');
+      const setView = (v) => {
+        list.className = v === 'list' ? 'list-view' : 'grid';
+        btns.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === v)));
+        try { localStorage.setItem('oh-view', v); } catch {}
+      };
+      let saved = 'grid';
+      try { saved = localStorage.getItem('oh-view') || 'grid'; } catch {}
+      setView(saved);
+      btns.forEach((b) => b.addEventListener('click', () => setView(b.dataset.view)));
       document.getElementById('q').addEventListener('input', (e) => draw(e.target.value));
     } catch (e) {
       list.innerHTML = `<p class="muted">โหลดข้อมูลไม่สำเร็จ: ${esc(e.message)}</p>`;
