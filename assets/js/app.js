@@ -276,7 +276,7 @@ const OH = (() => {
 
     const mark = () => {
       let now = 'top';
-      for (const [id] of sections) if (document.getElementById(id).getBoundingClientRect().top <= 140) now = id;
+      for (const [id] of sections) if ((document.getElementById(id)?.getBoundingClientRect().top ?? Infinity) <= 140) now = id;
       // section ท้ายๆ สั้นเกินกว่าจะเลื่อนขึ้นถึงขอบบน
       if (innerHeight + scrollY >= document.documentElement.scrollHeight - 2) now = sections.at(-1)[0];
       el.querySelectorAll('a').forEach((a) => {
@@ -298,10 +298,17 @@ const OH = (() => {
     catch { root.innerHTML = '<p class="muted">ไม่พบ Build นี้</p>'; return; }
     ytId = esc(b.youtube);
     document.title = `${b.title} · NidSs - OHM`;
-    const s = b.set_effects_th || {};
+    // คลิปที่มีหลายบิลด์: variants แต่ละอันเขียนทับฟิลด์ของ build หลัก แล้วแสดงเป็นแท็บ
+    const variants = b.variants || [];
+    const merged = (i) => ({ ...b, ...(variants[i] || {}) });
     const sections = [['primary', 'อาวุธหลัก'], ['secondary', 'อาวุธรอง'], ['armor', 'ชุดเกราะ'], ['effects', 'สรุป Key Effect'],
       ['deviation', 'Deviation'], ['cradle', 'Cradle Override'], ['food', 'อาหาร / บัฟ']];
-    if (b.low_hp_th) sections.push(['low-hp', 'เวอร์ชัน Low HP']);
+    if ([b, ...variants].some((v) => v.low_hp_th)) sections.push(['low-hp', 'เวอร์ชัน Low HP']);
+
+    const tabs = variants.length < 2 ? '' : `
+      <div class="variant-tabs" role="tablist" aria-label="บิลด์ในคลิปนี้">${variants.map((v, i) => `
+        <button type="button" role="tab" id="vtab-${i}" aria-controls="variant-body" data-v="${i}">${esc(v.label)}</button>`).join('')}
+      </div>`;
 
     root.innerHTML = `
       <h1>${esc(b.title)}</h1>
@@ -310,6 +317,57 @@ const OH = (() => {
       <div class="tags">${(b.tags || []).map((t) => `<span>${esc(t)}</span>`).join('')}</div>
       <div class="video"><iframe id="yt" src="https://www.youtube-nocookie.com/embed/${ytId}?enablejsapi=1" title="YouTube" allowfullscreen
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"></iframe></div>
+      ${tabs}
+      <div id="variant-body"${tabs ? ' role="tabpanel"' : ''}></div>`;
+
+    const body = document.getElementById('variant-body');
+    const show = (i) => {
+      const v = merged(i);
+      body.innerHTML = bodyHTML(v, sections.filter(([sid]) => sid !== 'low-hp' || v.low_hp_th));
+      root.querySelectorAll('.variant-tabs [role=tab]').forEach((t) => {
+        const on = Number(t.dataset.v) === i;
+        t.setAttribute('aria-selected', String(on));
+        t.tabIndex = on ? 0 : -1;
+      });
+      if (tabs) body.setAttribute('aria-labelledby', `vtab-${i}`);
+    };
+    const params = new URLSearchParams(location.search);
+    const start = Math.min(Math.max(parseInt(params.get('v'), 10) || 0, 0), Math.max(variants.length - 1, 0));
+    show(start);
+    root.querySelector('.variant-tabs')?.addEventListener('click', (e) => {
+      const t = e.target.closest('[role=tab]');
+      if (!t) return;
+      const i = Number(t.dataset.v);
+      show(i);
+      params.set('v', i);
+      history.replaceState(null, '', `?${params}`);
+    });
+    root.querySelector('.variant-tabs')?.addEventListener('keydown', (e) => {
+      if (!['ArrowLeft', 'ArrowRight'].includes(e.key)) return;
+      const list = [...root.querySelectorAll('.variant-tabs [role=tab]')];
+      const cur = list.findIndex((t) => t.getAttribute('aria-selected') === 'true');
+      const next = list[(cur + (e.key === 'ArrowRight' ? 1 : -1) + list.length) % list.length];
+      next.focus();
+      next.click();
+    });
+
+    floatNav(sections);
+
+    // กดเวลาแล้วกระโดดไปยังช่วงนั้นในวิดีโอที่ฝังไว้
+    root.addEventListener('click', (e) => {
+      const a = e.target.closest('a.ts');
+      if (!a) return;
+      e.preventDefault();
+      const f = document.getElementById('yt');
+      f.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&start=${a.dataset.t}`;
+      f.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    });
+  }
+
+  // เนื้อหาของ build (หรือของแท็บที่เลือก)
+  function bodyHTML(b, sections) {
+    const s = b.set_effects_th || {};
+    return `
       <p class="summary">${esc(b.summary_th)}</p>
       <nav class="toc">
         ${sections.map(([sid, t]) => `<a href="#${sid}">${t}</a>`).join('')}
@@ -327,18 +385,6 @@ const OH = (() => {
         ${b.hides ? `<h3>หนังที่ใช้ทำชุด (Skin)</h3>${itemList(b.hides.items)} ${tsLink(b.hides.timestamp)}` : ''}`, b.food?.timestamp)}</div>
       ${b.low_hp_th ? `<div id="low-hp">${section('เวอร์ชัน Low HP', `<p>${esc(b.low_hp_th)}</p>`, b.low_hp_timestamp)}</div>` : ''}
       <p class="muted small">แหล่งที่มา: ${(b.sources || []).map((u) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>`).join(' · ')}</p>`;
-
-    floatNav(sections);
-
-    // กดเวลาแล้วกระโดดไปยังช่วงนั้นในวิดีโอที่ฝังไว้
-    root.addEventListener('click', (e) => {
-      const a = e.target.closest('a.ts');
-      if (!a) return;
-      e.preventDefault();
-      const f = document.getElementById('yt');
-      f.src = `https://www.youtube-nocookie.com/embed/${ytId}?autoplay=1&start=${a.dataset.t}`;
-      f.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    });
   }
 
   return { renderSidebar, renderIndex, renderBuild };
