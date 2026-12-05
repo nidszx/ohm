@@ -1,6 +1,6 @@
 {
   "id": "ebr14-octopus-burn-full-hp-beginner-mods",
-  "title": "EBR-14 Octopus! Grilled Rings! Burn — Max HP (Beginner Mods)",
+  "title": "EBR-14 Octopus! Grilled Rings! Burn — Max HP (Beginner / New Player Mods)",
   "youtube": "vyTNKnOMk-8",
   "source_title": "INSANE DMG EBR14 OCTOPUS BURN BEST BUILD ( MAX HP & LOW HP BUILD ) ELEMENTAL - ONCE HUMAN",
   "author": "SHANI GAMER",
@@ -12,7 +12,7 @@
     "Beginner"
   ],
   "added": "2026-12-05",
-  "summary_th": "ช่วง BEGINNER MODS MAX HP BUILD ของคลิป (นาที 5:25–5:47): ใช้ของชุดเดียวกับบิลด์ Max HP (EBR-14 - Octopus! Grilled Rings!, Bastille 4 ชิ้น + BBQ Gloves + Dark Resonance Shoes) แต่เปลี่ยน Mod เป็นตัวที่หาง่ายกว่าสำหรับผู้เล่นใหม่ ส่วนใหญ่เป็นค่าย่อย <Deviant Energy> และรองเท้าใช้ Rush Hour แทน Covered Advance",
+  "summary_th": "รวม 2 ช่วงของคลิปที่เป็นชุด Mod สำหรับผู้เล่นใหม่: NEW PLAYER LVL BUILD MODS (นาที 3:23–3:39) และ BEGINNER MODS MAX HP BUILD (นาที 5:25–5:47) ใช้ของชุดเดียวกับบิลด์ Max HP (EBR-14 - Octopus! Grilled Rings!, Bastille 4 ชิ้น + BBQ Gloves + Dark Resonance Shoes) แต่เปลี่ยน Mod เป็นตัวที่หาง่าย ส่วนใหญ่เป็นค่าย่อย <Deviant Energy> และรองเท้าใช้ Rush Hour แทน Covered Advance — สองช่วงนี้ต่างกันแค่ค่าย่อยของ Mod หมวกและเสื้อ (ดูหมายเหตุใต้ชุดเกราะ)",
   "sources": [
     "https://www.youtube.com/watch?v=vyTNKnOMk-8",
     "https://wikily.gg/once-human/items/10561405/",
@@ -124,7 +124,7 @@
         "image": "assets/img/items/deviation-expert.webp",
         "wiki": "https://wikily.gg/once-human/mods/19201124",
         "variant": "Rhythm Deviant Energy Lv.17",
-        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% — ค่าย่อย Rhythm: Elemental DMG +8% (+8% เพิ่มเมื่อ HP ตั้งแต่ 70%), Status DMG +6% (+6% เพิ่มเมื่อ HP ตั้งแต่ 70%), Max HP +6%"
+        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% — ค่าย่อย Rhythm: Elemental DMG +8% (+8% เพิ่มเมื่อ HP ตั้งแต่ 70%), Status DMG +6% (+6% เพิ่มเมื่อ HP ตั้งแต่ 70%), Max HP +6% (ช่วง New Player ใช้ค่าย่อย <Deviant Energy> ธรรมดา Lv.17: Element DMG +8%, Status DMG +6%, Magazine Capacity +12%)"
       },
       "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
       "skin": "Rabbit Fur"
@@ -154,7 +154,7 @@
         "image": "assets/img/items/rejuvenating.webp",
         "wiki": "https://wikily.gg/once-human/mods/19202145",
         "variant": "Lunar Deviant Energy Lv.17",
-        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) — ค่าย่อย Lunar: ยิ่ง HP ต่ำ Elemental DMG ยิ่งสูง สูงสุด +16%"
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) — ค่าย่อย Lunar: ยิ่ง HP ต่ำ Elemental DMG ยิ่งสูง สูงสุด +16% (ช่วง New Player ใช้ค่าย่อย <Deviant Energy> ธรรมดา Lv.17)"
       },
       "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
       "skin": "Rabbit Fur"
@@ -206,7 +206,7 @@
       "skin": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)"
     }
   ],
-  "armor_note_th": "อ่านจากหน้าจอช่วง BEGINNER MODS MAX HP BUILD (นาที 5:25–5:47): หมวก Deviation Expert <Rhythm Deviant Energy>, หน้ากาก Blaze Amplifier <Deviant Energy>, เสื้อ Rejuvenating <Lunar Deviant Energy>, กางเกง Elemental Resonance <Deviant Energy>, ถุงมือ BBQ Gloves ใส่ Elemental Overload <Deviant Energy>, รองเท้า Dark Resonance Shoes ใส่ Rush Hour <Deviant Energy> — ช่วงนี้โชว์เฉพาะ Mod ส่วนอาวุธรอง, Deviation, Cradle, อาหาร และหนัง อ้างอิงจากช่วง Max HP ของคลิป",
+  "armor_note_th": "อ่านจากหน้าจอช่วง BEGINNER MODS MAX HP BUILD (นาที 5:25–5:47): หมวก Deviation Expert <Rhythm Deviant Energy>, หน้ากาก Blaze Amplifier <Deviant Energy>, เสื้อ Rejuvenating <Lunar Deviant Energy>, กางเกง Elemental Resonance <Deviant Energy>, ถุงมือ BBQ Gloves ใส่ Elemental Overload <Deviant Energy>, รองเท้า Dark Resonance Shoes ใส่ Rush Hour <Deviant Energy> — ช่วง NEW PLAYER LVL BUILD MODS (นาที 3:23–3:39) ใช้เกราะและ Mod ชุดเดียวกันทุกชิ้น ต่างกันแค่หมวก Deviation Expert และเสื้อ Rejuvenating ใช้ค่าย่อย <Deviant Energy> ธรรมดาแทน Rhythm/Lunar (ใช้ได้ทั้งสองแบบ ค่อยเปลี่ยนเป็น Rhythm/Lunar เมื่อหาได้) — ทั้งสองช่วงโชว์เฉพาะอาวุธหลักและ Mod เกราะ ส่วนอาวุธรอง, Deviation, Cradle, อาหาร และหนัง อ้างอิงจากช่วง Max HP ของคลิปเพราะใช้เกราะชุดเดียวกัน",
   "armor_timestamp": 325,
   "set_effects_th": {
     "key_effect": "BBQ Gloves ทำให้ความถี่ของ Burn เพิ่มขึ้นตามจำนวนสแตค Burn บนเป้าหมาย สูงสุด 100% — เข้ากับ EBR-14 ที่ติด Burn ได้ง่าย (โอกาส 50% ต่อนัด) และ Flame Resonance ที่เพิ่มสแตค Burn สูงสุด ทำให้ Burn ทำดาเมจถี่ขึ้นมาก",
