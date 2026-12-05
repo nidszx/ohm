@@ -1,0 +1,446 @@
+{
+  "id": "sn700-finale-shrapnel-low-hp",
+  "title": "SN700 - Finale Shrapnel — Low HP + Shield (ล้มบอส Echo ใน 20 วินาที)",
+  "youtube": "VGZjFFV_FkY",
+  "source_title": "Echo War in 20 SECONDS - (Best SN700 Guide) - Once Human",
+  "author": "Doomeris",
+  "author_url": "https://www.youtube.com/@Doomeris",
+  "tags": [
+    "Shrapnel",
+    "Crit",
+    "Low HP",
+    "Shield",
+    "PvE",
+    "Boss"
+  ],
+  "added": "2026-12-05",
+  "summary_th": "บิลด์สาย Shrapnel ด้วยสไนเปอร์ SN700 - Finale ใส่ Mod Shatter Them All ที่ผู้ทำคลิปใช้ล้มบอส The Echo ภายในราว 20 วินาที (preset ที่ 3 ในคลิป) ใช้ Key Armor หมวก Cage Helmet + Dark Resonance 3 ชิ้น + Treacherous Tides 2 ชิ้น เล่นแบบ HP ต่ำ (ดื่ม Boiled Water ลด Sanity จน HP เหลือ 1) และอาศัย Shield จาก Cradle Deviant Energy Defense กับ Rejuvenating อาวุธรองคือ Recurve Crossbow ไว้มาร์ก The Bull's Eye อาวุธระยะประชิด Kukri และ Deviation Butterfly's Emissary ที่ทำให้กระสุนนัดสุดท้ายของ SN700 ทริกเกอร์ Shrapnel ซ้ำ ผู้พากย์บอกว่าบิลด์นี้ต้องใช้ 3 preset สลับกันและต้องเซ็ต Cradle ให้ถูกช่อง ค่าบนหน้าอาวุธในคลิป: Attack 2074, Magazine Capacity 11 (หลังถอด-ใส่อาวุธใหม่) — ในคลิปมีเวอร์ชัน Full HP (Bastille 4 ชิ้น) ด้วย แต่ผู้พากย์บอกว่าดาเมจสู้ Low HP ไม่ได้",
+  "sources": [
+    "https://www.youtube.com/watch?v=VGZjFFV_FkY",
+    "https://wikily.gg/once-human/items/10512305/",
+    "https://wikily.gg/once-human/items/10721305",
+    "https://wikily.gg/once-human/mods/19500304",
+    "https://wikily.gg/once-human/mods/19500398",
+    "https://wikily.gg/once-human/mods/19505201",
+    "https://wikily.gg/once-human/deviations/99900001/"
+  ],
+  "primary": {
+    "name": "SN700 - Finale",
+    "image": "assets/img/items/sn700-finale.webp",
+    "wiki": "https://wikily.gg/once-human/items/10512305/",
+    "desc_th": "สไนเปอร์ไรเฟิล ฟีเจอร์ [Shrapnel]: ยิงโดนมีโอกาส 40% ทริกเกอร์ Shrapnel และยิงโดน Weakspot ทริกเกอร์ Shrapnel เสมอ (Shrapnel ไม่ยกเว้นส่วนที่ยิงโดนอีกต่อไป) ทริกเกอร์ Shrapnel แล้วได้สแตค [Reverb] 1 สแตค สูงสุด 4 สแตค แต่ละสแตคเพิ่มจำนวนส่วนที่ Shrapnel โดน +1 และลดแรงถีบ 7% (หายเมื่อรีโหลดหรือสลับอาวุธ) แต่ละสแตคเพิ่มดาเมจกระสุนนัดสุดท้ายในแม็กกาซีน 5% และถ้ามี Reverb ตั้งแต่ 3 สแตค เมื่อนัดสุดท้ายทริกเกอร์ Shrapnel จะทริกเกอร์เพิ่มตามจำนวนสแตค Reverb (อ่านจากหน้าจอในคลิปและ wikily) — ผู้พากย์บอกว่าต้องเพิ่ม Magazine Capacity (ในคลิปได้ 12% จาก Mod Mag Expansion ที่หมวกใน preset รีโหลด) แล้วถอด-ใส่อาวุธใหม่เพื่อให้มีกระสุน 10–11 นัด ถ้าไม่ทำจะได้แค่ 9 นัด",
+    "calibration_th": "Calibration: Rapid Shot Style (Bolt-pulling Speed +50%, Post-Fire Delay -50%, Reload Efficiency +15%, Attack -10%) แบบ Crit Rate — ผู้พากย์บอกให้เน้น Weapon DMG ให้สูงสุดก่อน Crit Rate ต่ำได้ (13–14%) ค่าบนหน้าอาวุธในคลิป: Crit Rate 25.9%, Crit DMG 30%, Weakspot DMG 45%",
+    "accessories": [
+      {
+        "slot": "Muzzle / Optic / Tactical / Magazine / Ammo",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปไม่ได้เปิดรายละเอียดอุปกรณ์เสริมของปืน (นาที 17:51 เห็นแค่ตัวปืน)",
+        "timestamp": 1071
+      }
+    ],
+    "mods": [
+      {
+        "name": "Shatter Them All",
+        "image": "assets/img/items/shatter-them-all.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500304",
+        "variant": "Shrapnel (ตามชีตในคลิป)",
+        "desc_th": "ยิ่ง Shrapnel โดนหลายส่วน ยิ่งได้ Shrapnel DMG เพิ่ม ส่วนละ +15% สูงสุด +45% (เลเวลสูงสุด) — ชีตในคลิประบุว่าเป็น Mod ดาเมจสูงสุดสำหรับ SN700 - Finale เพราะสแตค [Reverb] เพิ่มจำนวนส่วนที่ Shrapnel โดน ถ้าไม่มีให้ใช้แบบ Violent"
+      }
+    ],
+    "timestamp": 1071
+  },
+  "secondary": {
+    "name": "Recurve Crossbow",
+    "image": "assets/img/items/recurve-crossbow.webp",
+    "wiki": "https://wikily.gg/once-human/items/10721305",
+    "desc_th": "หน้าไม้ ฟีเจอร์ [The Bull's Eye]: ยิงโดน Weakspot ทำให้เป้าหมายติด The Bull's Eye อาวุธทุกชิ้นได้ Crit Rate +15% ต่อเป้าหมายนั้นนาน 10 วินาที (ทำงานได้ 1 ครั้งต่อเป้าหมายใน 20 วินาที) — ใช้มาร์กบอสก่อนสลับไปยิง SN700 (ผู้พากย์บอกว่าไม่ได้เอาไว้ทำดาเมจ) ค่าบนหน้าอาวุธในคลิป: Crit Rate 15.8%, Crit DMG 28%, Weakspot DMG 70% — อาวุธระยะประชิดใน preset หลักคือ Kukri ใส่ Mod Durable Territory (ใน preset รีโหลดใช้ขวานยาว และ preset ที่ 2 ใช้ Rusted Blade ที่ดรอปจากบอสโหมด Hard เช่น Shadow Hound หรือ Forsaken Giant ใส่ Durable Territory เหมือนกัน)",
+    "calibration_th": "Calibration: Portable Style (Mobility ขณะเล็ง +50%, Bow Draw Speed +50%, Weapon Switching Speed +50%, Movement Speed ขณะถืออาวุธ +12.5%) แบบ Crit Rate — ผู้พากย์บอกว่าขอแค่เป็น Portable Style ค่าอื่นอะไรก็ได้ ถ้าอยากได้ดาเมจให้เลือก Crit Rate กับ Weapon DMG สูงสุด",
+    "accessories": [],
+    "mods": [
+      {
+        "name": "Vulnerability Amplifier",
+        "image": "assets/img/items/vulnerability-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19405045",
+        "variant": "ไม่ได้เปิดรายละเอียดในคลิป",
+        "desc_th": "The Bull's Eye เพิ่ม Vulnerability +8% — ผู้พากย์บอกชื่อ Mod นี้ตอนโชว์หน้าไม้ (นาที 17:46)"
+      }
+    ],
+    "timestamp": 324
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Cage Helmet",
+      "image": "assets/img/items/cage-helmet.webp",
+      "wiki": "https://wikily.gg/once-human/items/21011805",
+      "key": true,
+      "mod": {
+        "name": "Momentum Up",
+        "image": "assets/img/items/momentum-up.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201185",
+        "variant": "Crescent (Flash)",
+        "desc_th": "Fire Rate +10% ในครึ่งแรกของแม็กกาซีน และ Weapon DMG +30% ในครึ่งหลัง (Flash Effect: Weapon DMG +2%) ค่าเสริมในคลิป (Lv.17 <Crescent>): Weapon DMG +4% และ Crit DMG +10% เพิ่มอีกตาม Shield สูงสุด +6% และ +15% (เมื่อ Shield ถึง 40%), DMG Boost ทั้งหมด +7.5%, Max HP +2.4% — ผู้พากย์บอกว่าตัวที่ดีที่สุดคือ Precise Strike <Lunar> (สะสม Weakspot DMG ได้ถึง 36% จนนัดสุดท้าย) รองลงมาคือ Momentum Up <Lunar> (สม่ำเสมอกว่า Crescent เมื่อ Shield ต่ำกว่า 40%) ถ้าไม่มี Momentum Up ให้ใช้ Weapon Symphony"
+      },
+      "core_effect_th": "Key Armor: เมื่อทริกเกอร์ Shrapnel จะทริกเกอร์เพิ่มอีก 1 ครั้ง (ข้อมูลจาก wikily) — ชีตในคลิประบุว่าทำให้จำนวนส่วนที่ Shrapnel โดนสูงสุดรวม 49 ครั้ง",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Mask",
+      "name": "Dark Resonance Mask",
+      "image": "assets/img/items/dark-resonance-mask.webp",
+      "wiki": "https://wikily.gg/once-human/items/26003805/",
+      "mod": {
+        "name": "Shrapnel Carnage",
+        "image": "assets/img/items/shrapnel-carnage.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500398",
+        "variant": "Shrapnel",
+        "desc_th": "Shrapnel Weakspot Hit Weight +100% และ Shrapnel Weakspot DMG +25% ค่าเสริมในคลิป (Lv.17 <Shrapnel>): Shrapnel DMG +6%, Shrapnel Crit DMG +25%, Shrapnel Weakspot DMG +15%, DMG Boost ทั้งหมด +3% — ผู้พากย์บอกว่าแต่ก่อนนิยม Explosive Shrapnel แต่โดนลดความแรงแล้ว ให้ใช้ Shrapnel Carnage แทน"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Dark Resonance",
+      "skin": "Starfall Cowhide"
+    },
+    {
+      "slot": "Top",
+      "name": "Dark Resonance Vest",
+      "image": "assets/img/items/dark-resonance-vest.webp",
+      "wiki": "https://wikily.gg/once-human/items/22003805",
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Lunar (Classic)",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) ค่าเสริมของ Mod แบบ Classic ในคลิป: ยิ่ง HP ต่ำยิ่งได้ Crit DMG (สูงสุด +30%), ดาเมจต่อ Great Ones +6%, Max HP +2.4%, ยิ่ง HP ต่ำยิ่งได้ Weapon DMG (สูงสุด +12%) — ผู้พากย์บอกว่าใช้ Mod นี้เพื่อได้ Shield ตอนฆ่าก้อนน้ำแข็งหรือมอนสเตอร์ ถ้าไม่มีแบบ Classic ใช้ Rejuvenating <Lunar> แบบใหม่แทนได้"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Dark Resonance",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Pants",
+      "name": "Treacherous Tides Pants",
+      "image": "assets/img/items/treacherous-tides-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23003405",
+      "mod": {
+        "name": "Reload Rampage",
+        "image": "assets/img/items/reload-rampage.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19505201",
+        "variant": "Aero (Shiny)",
+        "desc_th": "ฆ่าศัตรูแล้วเติมกระสุนจากกระสุนสำรอง 2 นัด (ไม่เกิน 50% ของความจุแม็กกาซีน) และได้ Weapon DMG กับ Status DMG +10% จนกว่าจะรีโหลดครั้งถัดไป (Shiny: Weapon/Status DMG +1.5%) — ชีตในคลิประบุว่าเป็น Mod กางเกงที่ดีที่สุดเพราะได้ Weapon DMG +10% (ฆ่าก้อนน้ำแข็งก็ได้บัฟ)"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Treacherous Tides",
+      "skin": "Deviated Shark Hide หรือ Wasteland Wolf Skin"
+    },
+    {
+      "slot": "Gloves",
+      "name": "Dark Resonance Gloves",
+      "image": "assets/img/items/dark-resonance-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25003805",
+      "mod": {
+        "name": "Crit Amplifier",
+        "image": "assets/img/items/crit-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19205125",
+        "variant": "Aero (Flash)",
+        "desc_th": "Crit Rate +10%, Crit DMG +15% (Flash Effect: Crit DMG +2%) ค่าเสริมในคลิป (Lv.17 <Aero>): Weapon DMG +6% (โจมตีกลางอากาศเพิ่มอีก +3%), Crit DMG +15% (โจมตีกลางอากาศเพิ่มอีก +7.5%), DMG Boost ทั้งหมด +7.5%, Max HP +2.4% — ผู้พากย์บอกให้ใช้ Crit Amplifier ไม่ใช่ Crit Boost แบบ Crescent ดาเมจสูงกว่าถ้า Shield ไม่หลุด แต่ Aero สม่ำเสมอกว่าเพราะชุด Dark Resonance อาจเสีย Shield"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Dark Resonance",
+      "skin": "Rabbit Fur (Lunar ก็ได้)"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Treacherous Tides Shoes",
+      "image": "assets/img/items/treacherous-tides-shoes.webp",
+      "wiki": "https://wikily.gg/once-human/items/24003405",
+      "mod": {
+        "name": "Rush Hour",
+        "image": "assets/img/items/rush-hour.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19204135",
+        "variant": "Phantasmal",
+        "desc_th": "ทุกๆ HP ที่เสียไป 10% ได้รับ Melee, Weapon และ Status DMG +4% ค่าเสริมในคลิป (Lv.17 <Phantasmal>): หลังสลับอาวุธได้ Weapon DMG +10% และ Crit DMG +25% นาน 10 วินาที, ดาเมจที่รับจากสิ่งที่ไม่ใช่ผู้เล่น -10% เมื่อ HP ต่ำกว่า 50%, DMG Boost ทั้งหมด +3% — ผู้พากย์บอกว่าใช้แบบ Downstar ไม่ได้เพราะจุดยืนของบอสอยู่ระดับเดียวกับลานต่อสู้"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Treacherous Tides",
+      "skin": "Rabbit Fur (แบบธรรมดา)"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอในคลิปและชีต (แถว MANIBUS/SUNKEN/ECHO): Key Armor หมวก Cage Helmet + Dark Resonance 3 ชิ้น (Mask, Top, Gloves) + Treacherous Tides 2 ชิ้น (Pants, Shoes) ชื่อเสื้อและกางเกง/รองเท้าอ้างจากชีต ส่วน Mod ทุกชิ้นเปิดให้ดูในเกม — เวอร์ชัน Full HP ในคลิป (นาที 2:25): Cage Helmet + Ghost Link Mask 1 ชิ้น + Bastille 4 ชิ้น ใช้ Mod Momentum Up <Rhythm> (หมวก), Shrapnel Carnage (หน้ากาก), Crit Amplifier <Aero> (ถุงมือ), Mod อะไรก็ได้แบบ Rhythm (เสื้อ), Covert Advance <Violent> (รองเท้า), Bullet Siphon <Violent> (กางเกง) และ Rabbit Fur ที่หมวก ถุงมือ เสื้อ รองเท้า เพื่อได้ Weakspot DMG +20% ขณะกระโดด ส่วนเวอร์ชัน End Game ใช้ Dark Resonance 2 ชิ้น + Savior 3 ชิ้น และเปลี่ยน Crit Amplifier เป็น Crescent",
+  "armor_timestamp": 961,
+  "set_effects_th": {
+    "key_effect": "Cage Helmet ทำให้ทุกครั้งที่ทริกเกอร์ Shrapnel จะทริกเกอร์เพิ่มอีก 1 ครั้ง — เข้ากับ SN700 - Finale ที่ทริกเกอร์ Shrapnel ซ้ำตามจำนวนสแตค [Reverb] ตอนนัดสุดท้าย",
+    "set_bonus": [
+      "Dark Resonance 1: ใช้ Ultimate แล้วได้ Shield ชั่วคราว 10% นาน 10 วินาที",
+      "Dark Resonance 2: เมื่อ Deviant Power ไม่เต็ม ได้ Weapon DMG และ Status DMG +12%",
+      "Dark Resonance 3: ไม่ได้เปิดรายละเอียดบนหน้าจอ — ผู้พากย์บอกว่า Dark Resonance 3 ชิ้นให้รวม 12% + 30% = 42%",
+      "Treacherous Tides 1: Weapon DMG Reduction +10% (ข้อมูลจาก wikily)",
+      "Treacherous Tides 2: ไม่ได้เปิดรายละเอียดบนหน้าจอ — ผู้พากย์บอกว่าได้ 54% จาก Treacherous 2 ชิ้น"
+    ],
+    "playstyle": "หลักการ (สรุปจากเสียงพากย์): เตรียม 3 preset ที่ใส่ชุดเกราะชิ้นเดียวกันในช่องเดียวกัน และให้ Cradle Deviant Energy Defense อยู่ช่องเดียวกันทุก preset เพื่อไม่ให้ Shield หายตอนสลับ preset — preset 1 (รีโหลด): ใส่ Mod Magazine Capacity ทุกชิ้น (หมวก Mag Expansion) ขวานยาวใส่ Durable Territory รองเท้า Covert Advance ใช้บรรจุ SN700 ให้ได้ 10–11 นัด / preset 2: Rusted Blade ใส่ Durable Territory และรองเท้า Ferocious Charge (ฆ่าศัตรูแล้ว Weapon DMG +20% นาน 8 วินาที) / preset 3: บิลด์หลักในหน้านี้ ก่อนเข้าบอสดื่ม Boiled Water ลด Sanity จน HP เหลือ 1 ใช้ Deviation Ice Pot ผลิตก้อน Sticky Ice Crystal ลำดับในคลิป: โยนก้อนน้ำแข็ง (ใช้อีโมต Fate Dice ยกเลิกท่าเพื่อโยนเร็วขึ้น) → เรียก Butterfly → ฟันด้วยขวาน → สลับ preset ฟันก้อนน้ำแข็งด้วย Rusted Blade → สลับ preset ฟันอีกก้อน → สลับไปหน้าไม้ ใช้ Butterfly Swarm และมาร์กบอส → สลับไป SN700 กระโดดยิงจนบอสตาย ต้องรีบเพราะถ้าเข้าเฟสลดดาเมจจะเสียเวลา 40–50 วินาที"
+  },
+  "deviation": {
+    "name": "Butterfly's Emissary",
+    "image": "assets/img/items/butterfly-s-emissary.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/99900001/",
+    "desc_th": "Deviation สายต่อสู้ โจมตีศัตรูเองและมาร์ก Weakspot ทำให้เป้าหมายรับ Weakspot DMG เพิ่ม +35% นาน 5 วินาที (เลเวลสูงสุด) — ผู้พากย์บอกว่าต้อง Skill Rating 5 / Activity Rating 5 พร้อม Trait Power Rewind II, Starry และ Moonlight Assault (ถ้าเล่น Full HP ให้ใช้ Mind Massage แทน Moonlight Assault) และเพราะใช้ Butterfly ทำให้ทุกนัดได้ Weakspot DMG เต็ม จึงเหมาะกับ Precise Strike — นอกจากนี้ใช้ Deviation Ice Pot (Skill Rating 5 พร้อม Trait Come as One) ผลิตก้อน Sticky Ice Crystal ไว้ฟันเพื่อเปิดบัฟฆ่าศัตรู หาได้จาก Securement Silo หรือซื้อจากผู้เล่นอื่น",
+    "timestamp": 708
+  },
+  "cradle": {
+    "rows": [
+      {
+        "unlock_th": "",
+        "items": [
+          {
+            "name": "Light Weapon Mastery",
+            "image": "assets/img/items/cradle-light-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
+          },
+          {
+            "name": "Heavy Weapon Mastery",
+            "image": "assets/img/items/cradle-heavy-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ไรเฟิลจู่โจม, ลูกซอง หรืออาวุธหนัก"
+          },
+          {
+            "name": "Precision Weapon Mastery",
+            "image": "assets/img/items/cradle-precision-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้สไนเปอร์, SMG หรือหน้าไม้",
+            "used": true
+          },
+          {
+            "name": "Resilience",
+            "image": "assets/img/items/cradle-resilience.webp",
+            "wiki": "",
+            "desc_th": "Shield รับดาเมจจากมอนสเตอร์ลดลง 30%"
+          },
+          {
+            "name": "Rapid Aid",
+            "image": "assets/img/items/cradle-rapid-aid.webp",
+            "wiki": "",
+            "desc_th": "คูลดาวน์การใช้ยา -30% เมื่อ HP ต่ำกว่า 40% ใช้ยาเร็วขึ้น 30% และผลการฮีลของยา +15%"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 15 หรือ Scenario Phase 2",
+        "items": [
+          {
+            "name": "Tactical Combo",
+            "image": "assets/img/items/cradle-tactical-combo.webp",
+            "wiki": "",
+            "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด",
+            "used": true
+          },
+          {
+            "name": "Status Enhancement",
+            "image": "assets/img/items/cradle-status-enhancement.webp",
+            "wiki": "",
+            "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot"
+          },
+          {
+            "name": "Deviant Energy Defense",
+            "image": "assets/img/items/cradle-deviant-energy-defense.webp",
+            "wiki": "",
+            "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)",
+            "used": true
+          },
+          {
+            "name": "Energy Surge",
+            "image": "assets/img/items/cradle-energy-surge.webp",
+            "wiki": "",
+            "desc_th": "ช่วงกลางคืน (21:00–03:00) Deviation ฟื้น Deviant Power 1 หน่วยทุก 8 วินาที"
+          },
+          {
+            "name": "Shield Protection",
+            "image": "assets/img/items/cradle-shield-protection.webp",
+            "wiki": "",
+            "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 25 หรือ Scenario Phase 3",
+        "items": [
+          {
+            "name": "Deadly Combo",
+            "image": "assets/img/items/cradle-deadly-combo.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์เอฟเฟกต์กระสุน (Bounce และ Shrapnel) ดาเมจเอฟเฟกต์กระสุน +25% นาน 4 วินาที",
+            "used": true
+          },
+          {
+            "name": "Elemental Sense",
+            "image": "assets/img/items/cradle-elemental-sense.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Steady Hand",
+            "image": "assets/img/items/cradle-steady-hand.webp",
+            "wiki": "",
+            "desc_th": "เมื่อมีบัฟ (เช่น Fortress Warfare, Fast Gunner) Weapon DMG +10% และ Weakspot DMG +25%",
+            "used": true
+          },
+          {
+            "name": "Marked Strike",
+            "image": "assets/img/items/cradle-marked-strike.webp",
+            "wiki": "",
+            "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye",
+            "used": true
+          },
+          {
+            "name": "Robust",
+            "image": "assets/img/items/cradle-robust.webp",
+            "wiki": "",
+            "desc_th": "โจมตีเบา Melee DMG +5% โจมตีหนัก Melee DMG +10% แต่ละผลซ้อนได้สูงสุด 25% นาน 8 วินาที"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Extreme Freezing",
+            "image": "assets/img/items/cradle-extreme-freezing.webp",
+            "wiki": "",
+            "desc_th": "เมื่อสร้าง Frost Elemental DMG ได้ Frost Vortex DMG +2.5% และทำให้ Deviant ติด Slowdown 3% นาน 8 วินาที ซ้อนได้ 10 สแตค ครบแล้วแช่แข็งเป้าหมาย (1 ครั้งต่อเป้าหมาย)"
+          },
+          {
+            "name": "Blazing Detonation",
+            "image": "assets/img/items/cradle-blazing-detonation.webp",
+            "wiki": "",
+            "desc_th": "ทำให้ติด Burn ซ้ำบนเป้าที่ติด Burn อยู่แล้ว จะสร้าง Burn DMG ทันที 1 ครั้ง (คูลดาวน์ 3 วินาที) และได้ Burn DMG +25% นาน 10 วินาที"
+          },
+          {
+            "name": "Invincible Strike",
+            "image": "assets/img/items/cradle-invincible-strike.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Weakspot DMG ได้ Shrapnel DMG +2.5% และ Shrapnel Crit DMG +3.5% นาน 6 วินาที ซ้อนได้ 10 สแตค ครบแล้วดาเมจ Shrapnel ที่ลดตามระยะ -50%",
+            "used": true
+          },
+          {
+            "name": "Bounce Rampage",
+            "image": "assets/img/items/cradle-bounce-rampage.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Bounce ได้ Bounce DMG +5% นาน 15 วินาที ซ้อนได้ 5 สแตค"
+          },
+          {
+            "name": "Explosives Bonus",
+            "image": "assets/img/items/cradle-explosives-bonus.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Heavy Strike",
+            "image": "assets/img/items/cradle-heavy-strike.webp",
+            "wiki": "",
+            "desc_th": "ระยะ Fortress Warfare +50% หลังเปิดใช้ได้ Weapon DMG +25% นาน 8 วินาที (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Transient Impact",
+            "image": "assets/img/items/cradle-transient-impact.webp",
+            "wiki": "",
+            "desc_th": "สร้าง Power Surge DMG แล้วได้ Power Surge DMG +2.5% นาน 6 วินาที ซ้อนได้ 10 สแตค"
+          },
+          {
+            "name": "Bounty Hunter",
+            "image": "assets/img/items/cradle-bounty-hunter.webp",
+            "wiki": "",
+            "desc_th": "มาร์กเป้าหมายครั้งแรกได้ Attack +2% นาน 15 วินาที ซ้อนได้ 5 สแตค มาร์กซ้ำได้ Weapon DMG +3% นาน 10 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Fast Pursuit",
+            "image": "assets/img/items/cradle-fast-pursuit.webp",
+            "wiki": "",
+            "desc_th": "ทริกเกอร์ Fast Gunner แล้วสุ่มได้ Attack +3%, Crit Rate +3% หรือ Crit DMG +8% นาน 12 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Brawl Boost",
+            "image": "assets/img/items/cradle-brawl-boost.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Melee DMG ได้ DMG Reduction +5% และ Movement Speed +5% นาน 6 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          }
+        ]
+      }
+    ],
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ (8 ช่อง อ่านจากเครื่องหมาย E และวงล้อ Cradle บนหน้าจอในคลิป นาที 14:15) เฟรมที่ตรวจเห็นชื่อ Precision Weapon Mastery ส่วนช่องอื่นเทียบจากไอคอนและตำแหน่งในผัง ช่อง Shield Protection ถูกหน้าต่างคำอธิบายบังแต่ไอคอนอยู่ในวงล้อ — ผู้พากย์ย้ำว่าต้องใส่ Deviant Energy Defense ไว้ช่องเดียวกันทุก preset ไม่อย่างนั้น Shield จะหายตอนสลับ preset และใช้ Cradle ชุดเดียวกันทั้ง 3 preset ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
+    "timestamp": 839
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Boiled Water",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ผู้พากย์บอกว่าต้องเป็นสาย Chef ทำจาก Dirty Water 4 + Polluted Water 4 ดื่มแล้ว Sanity ลดจนหมดเพื่อให้ HP เหลือ 1 ก่อนเข้าบอส (ในคลิปไม่ได้เปิดหน้าคำอธิบายไอเทม)"
+      },
+      {
+        "name": "Mixed Fried Hot Dog",
+        "image": "assets/img/items/mixed-fried-hot-dog.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110328",
+        "desc_th": "บัฟ Enhanced Marking: ดาเมจต่อศัตรูที่ติด The Bull's Eye +27% นาน 30 นาที — ผู้พากย์บอกให้ใส่ Pristine Deer Meat และมีโบนัส Chef 38%"
+      },
+      {
+        "name": "Canned Steak",
+        "image": "",
+        "wiki": "",
+        "desc_th": "บัฟ Shrapnel Enhancement: Shrapnel DMG +27% นาน 1800 วินาที (ค่าในคลิป) ใส่ Pristine Deer Meat ได้ดาเมจต่อเป้าหมายที่ติด The Bull's Eye +3% มีโบนัสจาก Stardust Fusion Small Stove และ Chefosaurus Rex 38%"
+      },
+      {
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ผู้พากย์เรียกว่า mushroom soup ใส่ Pristine Deer Meat แต่ไม่ได้เปิดชื่อเต็มบนหน้าจอ (เห็นเป็นชามซุปในช่อง Hotbar)",
+        "timestamp": 1251
+      },
+      {
+        "name": "Whimsical Drink",
+        "image": "assets/img/items/whimsical-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110344",
+        "desc_th": "บัฟ Status Enhancement: Status DMG +42% นาน 30 นาที — ผู้พากย์บอกว่าใช้เพื่อเพิ่ม Weapon DMG"
+      }
+    ],
+    "desc_th": "สรุปจากเสียงพากย์และหน้าจอในคลิป ตัวเลขเป็นค่าของผู้ทำคลิป (Chefosaurus Rex 38%) ผู้พากย์แนะนำให้ Chef มี Mood 100–150 แล้วนำออกจาก Containment Unit ถ้าเป็นสาย Chef ให้วาง Campfire Stove แล้วสั่งทำอาหารเพื่อให้ได้บัฟอาหารต่อเนื่อง",
+    "timestamp": 1238
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Lunar Rabbit Fur",
+        "image": "assets/img/items/lunar-rabbit-fur.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310123/",
+        "desc_th": "ใช้กับหมวกและเสื้อ — ผู้พากย์บอกว่าที่หมวกได้ DMG Reduction 7% ขณะลอยกลางอากาศ และเพิ่มเป็น 14% เมื่อ HP ต่ำกว่า 30% สำคัญมากเพราะเล่นที่ HP 1% ส่วนที่เสื้อจะใช้แบบธรรมดาก็ได้"
+      },
+      {
+        "name": "Starfall Cowhide",
+        "image": "assets/img/items/starfall-cowhide.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310133",
+        "desc_th": "ใช้กับหน้ากาก — ผู้พากย์บอกว่าขณะลอยกลางอากาศได้ Weapon DMG 16% ตราบที่ยังมี Stamina"
+      },
+      {
+        "name": "Rabbit Fur",
+        "image": "assets/img/items/rabbit-fur.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310010/",
+        "desc_th": "ใช้กับรองเท้า (แบบธรรมดา) — ผู้พากย์บอกว่า Lunar Rabbit Fur ทำให้กระโดดสูงขึ้นจนจังหวะกระโดดยิงเพี้ยน ในเวอร์ชัน Full HP ใช้ Rabbit Fur 4 ชิ้น (หมวก ถุงมือ เสื้อ รองเท้า) เพื่อได้ Weakspot DMG +20% ขณะกระโดด (ในคลิป Weakspot DMG 45% → 65%)"
+      },
+      {
+        "name": "Deviated Shark Hide",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ใช้กับกางเกง — ผู้พากย์บอกว่าให้ Stamina 30% และเป็นตัวเลือกที่ดีที่สุดสำหรับทุกบิลด์ ถ้าไม่มีให้ใช้ Wasteland Wolf Skin"
+      },
+      {
+        "name": "Wasteland Wolf Skin",
+        "image": "assets/img/items/wasteland-wolf-skin.webp",
+        "wiki": "https://wikily.gg/once-human/items/30310104/",
+        "desc_th": "ใช้กับกางเกงแทน Deviated Shark Hide — ผู้พากย์บอกว่าให้ Stamina 20"
+      }
+    ],
+    "timestamp": 238
+  }
+}
