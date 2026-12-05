@@ -204,7 +204,7 @@ const OH = (() => {
       const ids = await getJSON('data/builds/index.json');
       const builds = await Promise.all(ids.map((id) => getJSON(`data/builds/${id}.json`)));
       ul.innerHTML = builds.map((b) => `
-        <li><a class="side-link" title="${esc(b.title)}" href="build.html?id=${encodeURIComponent(b.id)}"${b.id === current ? ' aria-current="page"' : ''}>${esc(b.title)}</a></li>`).join('');
+        <li><a class="side-link" title="${esc(b.title)}" href="build.html?id=${encodeURIComponent(b.id)}"${b.id === current ? ' aria-current="page"' : ''}><span class="clamp-2">${esc(b.title)}</span></a></li>`).join('');
     } catch {
       ul.innerHTML = '<li class="muted small">โหลดรายการไม่สำเร็จ</li>';
     }
