@@ -1,6 +1,6 @@
 {
   "id": "ebr14-octopus-burn-full-hp",
-  "title": "EBR-14 Octopus! Grilled Rings! Burn — Max HP (มีเวอร์ชัน Low HP, ล่าบอส Nightmare)",
+  "title": "EBR-14 Octopus! Grilled Rings! Burn — Max HP (Max HP Build Review)",
   "youtube": "vyTNKnOMk-8",
   "source_title": "INSANE DMG EBR14 OCTOPUS BURN BEST BUILD ( MAX HP & LOW HP BUILD ) ELEMENTAL - ONCE HUMAN",
   "author": "SHANI GAMER",
@@ -8,12 +8,11 @@
   "tags": [
     "Burn",
     "Full HP",
-    "Low HP",
     "PvE",
     "Boss"
   ],
   "added": "2026-12-05",
-  "summary_th": "บิลด์สาย Burn (ธาตุ Blaze) ด้วยไรเฟิล EBR-14 - Octopus! Grilled Rings! ที่ยิงโดนมีโอกาส 50% ติด Burn และเมื่อ Burn เต็มสแตคจะเกิดวงไฟกระจายดาเมจรอบเป้า เวอร์ชันหลัก Max HP ใช้ชุด Bastille 4 ชิ้น + ถุงมือคีย์ BBQ Gloves + รองเท้า Dark Resonance คู่กับ Deviation Inky Lotus - Invincible Sun ในคลิปยังโชว์เวอร์ชัน Low HP (Savior 3 + Treacherous Tides 2 + BBQ Gloves) และชุด Mod สำหรับผู้เล่นใหม่ ผู้ทำคลิปโชว์ดาเมจกับบอส Nightmare ช่วงต้นคลิป",
+  "summary_th": "บิลด์สาย Burn (ธาตุ Blaze) ด้วยไรเฟิล EBR-14 - Octopus! Grilled Rings! ช่วง MAX HP BUILD REVIEW ของคลิป (นาที 4:47–7:20) ใช้ชุด Bastille 4 ชิ้น + ถุงมือคีย์ BBQ Gloves + รองเท้า Dark Resonance Shoes พร้อม Mod ค่าย่อยตัวท็อป (Burn/Rhythm/Aero/Crescent/Downstar) คู่กับ Deviation Inky Lotus - Invincible Sun — คลิปนี้มีทั้งหมด 4 บิลด์ อีก 3 บิลด์แยกเป็นหน้าของตัวเอง: Pro New LVL Build Mods (Low HP), New Player LVL Build Mods และ Beginner Mods Max HP Build",
   "sources": [
     "https://www.youtube.com/watch?v=vyTNKnOMk-8",
     "https://wikily.gg/once-human/items/10561405/",
@@ -76,10 +75,10 @@
         "image": "assets/img/items/flame-resonance.webp",
         "wiki": "https://wikily.gg/once-human/mods/19402015",
         "variant": "Burn Lv.17",
-        "desc_th": "Max Burn stack +2, ระยะเวลา Burn -20% — ค่าย่อย <Burn> ในคลิป: Burn DMG +6%, Burn Trigger Time +15%, Blaze DMG +6%, ดาเมจทุกประเภท +3% (สาย Beginner ใช้เวอร์ชัน Deviant Energy Lv.16: Element DMG +8%, Status DMG +6%, Magazine Capacity +9.6%)"
+        "desc_th": "Max Burn stack +2, ระยะเวลา Burn -20% — ค่าย่อย <Burn> ในคลิป: Burn DMG +6%, Burn Trigger Time +15%, Blaze DMG +6%, ดาเมจทุกประเภท +3%"
       }
     ],
-    "timestamp": 162
+    "timestamp": 287
   },
   "secondary": {
     "name": "AWS.338 - Bullseye",
@@ -112,7 +111,7 @@
         "desc_th": "Mod อาวุธสาย The Bull's Eye ช่วยเพิ่มผลของ Vulnerability ที่มาร์กไว้ — ในคลิปแสดงแค่ชื่อและค่าย่อย <Violent> ไม่ได้เปิดรายละเอียดเอฟเฟกต์"
       }
     ],
-    "timestamp": 177
+    "timestamp": 299
   },
   "armor": [
     {
@@ -154,8 +153,8 @@
         "name": "Rejuvenating",
         "image": "assets/img/items/rejuvenating.webp",
         "wiki": "https://wikily.gg/once-human/mods/19202145",
-        "variant": "Lunar Deviant Energy Lv.17",
-        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) — ค่าย่อย Lunar: ยิ่ง HP ต่ำ Elemental DMG สูงสุด +16%, Status DMG สูงสุด +12%, DMG Reduction ต่อ Deviant สูงสุด +12%"
+        "variant": "Rhythm Deviant Energy Lv.17",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) — ค่าย่อย Rhythm: Elemental DMG +8% (+8% เพิ่มเมื่อ HP ตั้งแต่ 70%), Status DMG +6% (+6% เพิ่มเมื่อ HP ตั้งแต่ 70%), Max HP +6%"
       },
       "core_effect_th": "ชิ้นส่วนเซ็ต Bastille",
       "skin": "Rabbit Fur"
@@ -207,8 +206,8 @@
       "skin": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)"
     }
   ],
-  "armor_note_th": "อ่านจากหน้าจอช่วง MAX HP BUILD REVIEW: Bastille 4 ชิ้น (หมวก, หน้ากาก, เสื้อ, กางเกง) + Key Gear ถุงมือ BBQ Gloves + รองเท้า Dark Resonance Shoes — ชุด Mod สำหรับผู้เล่นใหม่ (BEGINNER MODS) ใช้ Mod ชื่อเดิมแต่เป็นค่าย่อย Deviant Energy ทั้งหมด: อาวุธ Flame Resonance, หมวก Deviation Expert, หน้ากาก Blaze Amplifier, เสื้อ Rejuvenating, กางเกง Elemental Resonance, ถุงมือ Elemental Overload และรองเท้าเปลี่ยนเป็น Rush Hour (ทุก HP ที่เสียไป 10% ได้ Melee, Weapon และ Status DMG +4%) — ในคลิปช่วงนี้ป้ายบอกว่า Beginner แต่บางชิ้นแสดงค่าย่อย Rhythm/Lunar ดูนาที 5:27–5:48 ประกอบ",
-  "armor_timestamp": 309,
+  "armor_note_th": "อ่านจากหน้าจอช่วง MAX HP BUILD REVIEW (นาที 4:59–5:23): Bastille 4 ชิ้น (หมวก, หน้ากาก, เสื้อ, กางเกง) + Key Gear ถุงมือ BBQ Gloves + รองเท้า Dark Resonance Shoes Mod: หมวก Deviation Expert <Rhythm>, หน้ากาก Blaze Amplifier <Burn>, เสื้อ Rejuvenating <Rhythm>, กางเกง Elemental Resonance <Aero>, ถุงมือ Elemental Overload <Crescent>, รองเท้า Covered Advance <Downstar> — ถ้ายังไม่มี Mod ชุดนี้ ดูหน้าบิลด์ Beginner Mods Max HP Build",
+  "armor_timestamp": 299,
   "set_effects_th": {
     "key_effect": "BBQ Gloves ทำให้ความถี่ของ Burn เพิ่มขึ้นตามจำนวนสแตค Burn บนเป้าหมาย สูงสุด 100% — เข้ากับ EBR-14 ที่ติด Burn ได้ง่าย (โอกาส 50% ต่อนัด) และ Flame Resonance ที่เพิ่มสแตค Burn สูงสุด ทำให้ Burn ทำดาเมจถี่ขึ้นมาก",
     "set_bonus": [
@@ -224,7 +223,7 @@
     "image": "assets/img/items/inky-lotus-invincible-sun.webp",
     "wiki": "https://wikily.gg/once-human/deviations/87000130/",
     "desc_th": "Deviation สายต่อสู้ Invincible Sun (ร่างหน้าตา Inky Lotus) ระเบิดทุก 3 วินาที สร้างดาเมจ Blaze รอบตัว มีโอกาส 15% ติด Burn ทุกครั้งที่เป้าใกล้ๆ ติด Burn จะได้สแตค Burn เพิ่มดาเมจ 5% ต่อสแตค และเป้าที่โดนรับดาเมจ Blaze เพิ่มขึ้น (สูงสุด +35% ที่เลเวล 5) — ในคลิป: Skill Rating 5, Activity Rating 5 สกิล Coronal Ejection (Control) และ Falling Starcore (DMG) Trait: Power Rewind 2 (ฟื้น Deviant Power เร็วขึ้น 10%), Elemental DMG Bonus -3 (Elemental DMG Bonus +27% เมื่อเรียกใน Deviation: Survive, Capture, Preserve), Invincible Sun - Starfall Inversion (ซิงก์แล้ว Blaze Elemental DMG +5% เพิ่มขึ้น 50% ขณะลอยกลางอากาศ) และ Moonlight Assault (กลางคืนฟื้น Deviant Energy และ Mood เร็วขึ้น)",
-    "timestamp": 270
+    "timestamp": 395
   },
   "cradle": {
     "rows": [
@@ -412,11 +411,17 @@
         ]
       }
     ],
-    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ในเวอร์ชัน Max HP (8 ช่อง อ่านจากเครื่องหมาย E บนหน้าจอนาที 6:12) — เวอร์ชัน Low HP ช่วง CRADLE REVIEW (นาที 4:10) ใช้ Tactical Combo แทน Light Weapon Mastery ส่วนช่องอื่นเหมือนกัน ผู้พากย์บอกให้ลอก Cradle ตามคลิปทั้งหมด ชื่อที่คลิปเปิดให้อ่านคือ Resilience และ Blazing Detonation ช่องอื่นเทียบไอคอนและตำแหน่งกับผังแม่แบบ ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ในช่วง Max HP (8 ช่อง อ่านจากเครื่องหมาย E บนหน้าจอนาที 6:12) ผู้พากย์บอกให้ลอก Cradle ตามคลิปทั้งหมด ชื่อที่คลิปเปิดให้อ่านคือ Resilience, Status Enhancement และ Blazing Detonation ช่องอื่นเทียบไอคอนและตำแหน่งกับผังแม่แบบ ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
     "timestamp": 372
   },
   "food": {
     "items": [
+      {
+        "name": "Bone-in Deviated Sausage",
+        "image": "assets/img/items/bone-in-deviated-sausage.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110324",
+        "desc_th": "บัฟ Boss Scourge: ดาเมจต่อบอส +20% นาน 1800 วินาที (ใช้ตอนตีบอส)"
+      },
       {
         "name": "Layered Galaxy",
         "image": "assets/img/items/layered-galaxy.webp",
@@ -430,20 +435,14 @@
         "desc_th": "ในคลิปแสดงบัฟ Weapon Amplifier: Weapon DMG +16% นาน 1800 วินาที และผล Iceshake (ฟื้น Sanity) — ได้โบนัสจาก Stardust Fusion Stove, Iced Treat: Brain Freeze และ Chefosaurus"
       },
       {
-        "name": "Surprise Spring Roll",
-        "image": "",
-        "wiki": "",
-        "desc_th": "บัฟ Delicious Mix: Elemental DMG +6%–20% นาน 1800 วินาที ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 40% (ค่าจากหน้าจอในคลิป)"
-      },
-      {
         "name": "Stardust Energy Drink",
         "image": "assets/img/items/stardust-energy-drink.webp",
         "wiki": "https://wikily.gg/once-human/items/30110301",
         "desc_th": "บัฟ Skybound: กระโดดสองชั้นได้ นาน 30 นาที (ผู้พากย์บอกชื่อ ไม่ได้เปิดหน้าต่างให้ดู)"
       }
     ],
-    "desc_th": "ผู้พากย์บอกว่าใช้ Layered Galaxy, Whimsical Drink, Surprise Spring Roll และ Stardust Energy Drink (อาหาร 2 + เครื่องดื่ม 2) ต้องเลือกสาย Chef เพื่อใช้บัฟอาหาร 4 อย่างพร้อมกัน ตัวเลขในคลิปได้โบนัสจาก Stardust Fusion Stove (ผลพื้นฐาน +40%, ระยะเวลา +75%) และ Chefosaurus Rex (+38%) — ช่วงท้ายคลิปผู้พากย์พูดถึงเมนูที่ทำด้วย Ice Cube ให้ Attack +30% และ Crit Rate +15% แต่ซับฟังชื่อไม่ชัดและไม่แสดงบนหน้าจอ",
-    "timestamp": 273
+    "desc_th": "ช่วง Max HP (นาที 6:41–6:57) เปิดให้ดู Bone-in Deviated Sausage, Layered Galaxy, Whimsical Drink และ Stardust Energy Drink (อาหาร 2 + เครื่องดื่ม 2) ต้องเลือกสาย Chef เพื่อใช้บัฟอาหาร 4 อย่างพร้อมกัน ท้ายคลิป (นาที 7:05) มีป้าย KUKRI + ICE CUBE เป็นเมนูที่ให้ Increase Attack and Crit Rate แต่ไม่ได้เปิดชื่อเมนูให้อ่าน",
+    "timestamp": 401
   },
   "hides": {
     "items": [
@@ -451,36 +450,22 @@
         "name": "Rabbit Fur",
         "image": "assets/img/items/rabbit-fur.webp",
         "wiki": "https://wikily.gg/once-human/items/30310010/",
-        "desc_th": "เวอร์ชัน Max HP ใส่ที่หมวก (DMG Reduction +5% ขณะลอยกลางอากาศ) และเสื้อ (Cold Resist และ Frost Resist +5)"
+        "desc_th": "ใส่ที่หมวก (DMG Reduction +5% ขณะลอยกลางอากาศ) และเสื้อ (Cold Resist และ Frost Resist +5)"
       },
       {
         "name": "Starfall Cowhide",
         "image": "assets/img/items/starfall-cowhide.webp",
         "wiki": "https://wikily.gg/once-human/items/30310133",
-        "desc_th": "เวอร์ชัน Max HP ใส่ที่กางเกง: Max Load +20 และ Stamina ฟื้นเร็วขึ้น 5% ขณะลอยกลางอากาศ"
+        "desc_th": "ใส่ที่กางเกง: Max Load +20 และ Stamina ฟื้นเร็วขึ้น 5% ขณะลอยกลางอากาศ"
       },
       {
         "name": "Lunar Rabbit Fur",
         "image": "assets/img/items/lunar-rabbit-fur.webp",
         "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310123/",
-        "desc_th": "ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30% — เวอร์ชัน Max HP ใส่ที่ถุงมือ (Lunar Whisper Yield +20%) เวอร์ชัน Low HP ใส่ที่หมวก (DMG Reduction +7% ขณะลอยกลางอากาศ), ถุงมือ และรองเท้า (Jump Height +8%)"
-      },
-      {
-        "name": "Lunar Wolf Skin",
-        "image": "assets/img/items/lunar-wolf-skin.webp",
-        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310122/",
-        "desc_th": "เวอร์ชัน Low HP ใส่ที่เสื้อ: Max Stamina +15 และความเร็วเคลื่อนที่ขณะยิงจากสะโพก/ขณะเล็ง +5% ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%"
-      },
-      {
-        "name": "Starfall Down",
-        "image": "",
-        "wiki": "",
-        "desc_th": "เวอร์ชัน Low HP ใส่ที่หน้ากาก: Status DMG +15% ขณะลอยกลางอากาศ (ค่าจากหน้าจอในคลิป)"
+        "desc_th": "ใส่ที่ถุงมือ: Lunar Whisper Yield +20% (ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%)"
       }
     ],
-    "desc_th": "หนังของหน้ากากและรองเท้าในเวอร์ชัน Max HP และกางเกงในเวอร์ชัน Low HP คลิปไม่ได้เปิดให้ดู ผู้พากย์พูดถึง Rabbit Fur ว่าได้ Weakspot DMG +20% แต่บนหน้าจอไม่ได้บอกที่มาของบัฟนี้",
+    "desc_th": "หนังของหน้ากากและรองเท้าคลิปไม่ได้เปิดให้ดูชัด ผู้พากย์พูดถึง Rabbit Fur ว่าได้ Weakspot DMG +20% แต่บนหน้าจอไม่ได้บอกที่มาของบัฟนี้",
     "timestamp": 357
-  },
-  "low_hp_th": "เวอร์ชัน Low HP (ช่วง 2:42–4:10 ป้าย PRO NEW LVL BUILD MODS): ใช้อาวุธ, อุปกรณ์เสริม, Deviation และอาหารชุดเดียวกัน แต่เปลี่ยนเกราะเป็น Savior 3 ชิ้น (Savior Helmet ใส่ Deviation Expert <Lunar Deviant Energy>, Savior Top ใส่ Rejuvenating <Lunar Deviant Energy>, Savior Shoes ใส่ Rush Hour <Downstar Deviant Energy>) + Treacherous Tides 2 ชิ้น (Treacherous Tides Mask และ Treacherous Tides Pants ใส่ Elemental Resonance <Aero Deviant Energy>) + Key Gear BBQ Gloves — Mod ของหน้ากากและถุงมือในช่วงนี้คลิปไม่ได้เปิดให้ดู โบนัสเซ็ตในคลิป: Savior 1 Medicine Cooldown Haste 0.2, Savior 2 ขณะมี Shield Weapon และ Status DMG +10%, Savior 3 ยิงโดนใช้ HP 8% ปัจจุบันสร้าง Shield 5% ของ Max HP นาน 30 วินาที (คูลดาวน์ 0.5 วินาที) เมื่อ Shield เกิน 40% ยิงโดนจะรีเฟรชโดยไม่เสีย HP และทุกครั้งที่เสีย HP ได้ Weapon และ Status DMG +5% ซ้อนได้ 4 สแตค นาน 12 วินาที; Treacherous Tides 1 Weapon DMG Reduction 10%, Treacherous Tides 2 เมื่อ HP ต่ำกว่า 70% Weapon และ Status DMG +12% หนังใช้ Lunar Rabbit Fur (หมวก, ถุงมือ, รองเท้า), Lunar Wolf Skin (เสื้อ) และ Starfall Down (หน้ากาก) ส่วน Cradle เปลี่ยน Light Weapon Mastery เป็น Tactical Combo",
-  "low_hp_timestamp": 189
+  }
 }

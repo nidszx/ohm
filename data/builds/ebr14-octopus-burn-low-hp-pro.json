@@ -1,0 +1,471 @@
+{
+  "id": "ebr14-octopus-burn-low-hp-pro",
+  "title": "EBR-14 Octopus! Grilled Rings! Burn — Low HP (Pro New LVL Build Mods)",
+  "youtube": "vyTNKnOMk-8",
+  "source_title": "INSANE DMG EBR14 OCTOPUS BURN BEST BUILD ( MAX HP & LOW HP BUILD ) ELEMENTAL - ONCE HUMAN",
+  "author": "SHANI GAMER",
+  "author_url": "https://www.youtube.com/@shanigamer3",
+  "tags": [
+    "Burn",
+    "Low HP",
+    "PvE",
+    "Boss"
+  ],
+  "added": "2026-12-05",
+  "summary_th": "ช่วง PRO NEW LVL BUILD MODS ของคลิป (นาที 2:43–3:21) และส่วน Gears/Animal Hides/Cradle/Deviation/Food ที่ตามมา (นาที 3:41–4:44): บิลด์สาย Burn ด้วย EBR-14 - Octopus! Grilled Rings! แบบ Low HP ใช้ Savior 3 ชิ้น + Treacherous Tides 2 ชิ้น + Key Gear BBQ Gloves พร้อม Mod ค่าย่อยตัวท็อป (Burn/Lunar/Aero/Crescent/Downstar) คู่กับ Deviation Inky Lotus - Invincible Sun ผู้ทำคลิปโชว์ดาเมจกับบอส Nightmare ช่วงต้นคลิป",
+  "sources": [
+    "https://www.youtube.com/watch?v=vyTNKnOMk-8",
+    "https://wikily.gg/once-human/items/10561405/",
+    "https://wikily.gg/once-human/items/25010505/",
+    "https://wikily.gg/once-human/deviations/87000130/",
+    "https://wikily.gg/once-human/mods/19402015",
+    "https://wikily.gg/once-human/mods/19206115/",
+    "https://wikily.gg/once-human/items/26003405",
+    "https://wikily.gg/once-human/items/23003405",
+    "https://wikily.gg/once-human/items/22000905"
+  ],
+  "primary": {
+    "name": "EBR-14 - Octopus! Grilled Rings!",
+    "image": "assets/img/items/ebr-14-octopus-grilled-rings.webp",
+    "wiki": "https://wikily.gg/once-human/items/10561405/",
+    "desc_th": "สไนเปอร์ไรเฟิล (DMG 911, Fire Rate 300, MAG 20 ในคลิป) ฟีเจอร์ Burn: ยิงโดนมีโอกาส 50% ทำให้เป้าหมายติด Burn (ดาเมจธาตุ Blaze ต่อเนื่อง ซ้อนได้) เมื่อเป้าหมายมี Burn เต็มสแตคจะเกิดวงไฟกระจายดาเมจ Burn ไปยังศัตรูในรัศมี 6 เมตรตามความถี่ของ Burn — Burn DMG +75%, Max Burn stacks -3 และ Crit Rate +20%",
+    "calibration_th": "Calibration: Frugal Style (ยิงพลาดจะบรรจุกระสุนอัตโนมัติ 1 นัด และนัดถัดไปที่โดนได้ Attack +15%) — ค่าในคลิป: Crit Rate 5%, Crit DMG 40%, Weakspot DMG 50%, Elemental DMG 18% ผู้พากย์บอกว่าใช้ Elemental DMG 18% และ Weapon DMG ประมาณ 45% ขึ้นไป",
+    "accessories": [
+      {
+        "slot": "Muzzle",
+        "name": "Integrated Suppressor",
+        "image": "",
+        "wiki": "",
+        "desc_th": "Bullet Velocity +10%, Stability -12%, Range +20% ใส่ได้กับไรเฟิลจู่โจมและสไนเปอร์ (ค่าจากหน้าจอในคลิป นาที 2:49)"
+      },
+      {
+        "slot": "Optic",
+        "name": "Compact Reflex Sight",
+        "image": "assets/img/items/compact-reflex-sight.webp",
+        "wiki": "https://wikily.gg/once-human/items/16101240",
+        "desc_th": "ศูนย์เล็งซูม 2 เท่า Mobility +20%, Aiming Speed +20%, Accuracy +6% ใช้กับ R500, DE.50, DB12, S870, SMG, ไรเฟิลจู่โจม, LMG และสไนเปอร์"
+      },
+      {
+        "slot": "Tactical",
+        "name": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ในคลิปเปิดหน้าช่อง Tactics ให้เห็นไอคอนที่ติดตั้งอยู่ แต่ไม่ได้เปิดชื่อให้อ่าน",
+        "timestamp": 297
+      },
+      {
+        "slot": "Magazine",
+        "name": "Tactical SR Mag",
+        "image": "",
+        "wiki": "",
+        "desc_th": "แม็กกาซีนสำหรับสไนเปอร์ไรเฟิล Reload Speed +15%, Mobility +10%, Accuracy +8% (ค่าจากหน้าจอในคลิป)"
+      },
+      {
+        "slot": "Ammo",
+        "name": "Sniper Rifle AP Ammo",
+        "image": "assets/img/items/sniper-rifle-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150334/",
+        "desc_th": "กระสุนเจาะเกราะสำหรับสไนเปอร์ไรเฟิล (ชื่อกระสุนอ่านจากหน้าต่างข้อมูลอาวุธในคลิป)"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Flame Resonance",
+        "image": "assets/img/items/flame-resonance.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19402015",
+        "variant": "Burn Lv.17",
+        "desc_th": "Max Burn stack +2, ระยะเวลา Burn -20% — ค่าย่อย <Burn> ในคลิป: Burn DMG +6%, Burn Trigger Time +15%, Blaze DMG +6%, ดาเมจทุกประเภท +3%"
+      }
+    ],
+    "timestamp": 163
+  },
+  "secondary": {
+    "name": "AWS.338 - Bullseye",
+    "image": "assets/img/items/aws-338-bullseye.webp",
+    "wiki": "https://wikily.gg/once-human/items/10521499",
+    "desc_th": "สไนเปอร์ไรเฟิล ฟีเจอร์ The Bull's Eye: ยิงโดน Weakspot มีโอกาส 70% มาร์กเป้าหมายและทำให้ติด Vulnerability หลังสลับอาวุธ นัดแรกจะมาร์กเป้าหมาย ยิงโดนศัตรูที่ไม่ใช่ Meta-Human ได้ Weakspot DMG +25% นาน 10 วินาที (ซ้อนได้ 4 สแตค) และฆ่าด้วย Weakspot ได้ Attack +15% นาน 20 วินาที — ใช้คู่กับ Cradle และ Mod สาย Vulnerability ส่วนอาวุธระยะประชิดในคลิปไม่ได้เปิดชื่อให้ดู",
+    "calibration_th": "Calibration: Rapid Shot Style (Bolt-pulling Speed +50%, Post-Fire Delay -50%, Reload Efficiency +15%, Attack -10%) — ค่าในคลิป: Crit Rate 2%, Crit DMG 26%, Weakspot DMG 118%",
+    "accessories": [
+      {
+        "slot": "Optic",
+        "name": "Raptor Optic Sight",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ศูนย์เล็งซูม 4 เท่า Stability +5%, Accuracy +12% ใช้กับไรเฟิลจู่โจม, LMG และสไนเปอร์ (ค่าจากหน้าจอในคลิป)"
+      },
+      {
+        "slot": "Ammo",
+        "name": "Sniper Rifle AP Ammo",
+        "image": "assets/img/items/sniper-rifle-ap-ammo.webp",
+        "wiki": "https://wikily.gg/once-human/items/30150334/",
+        "desc_th": "กระสุนเจาะเกราะสำหรับสไนเปอร์ไรเฟิล"
+      }
+    ],
+    "mods": [
+      {
+        "name": "Vulnerability Amplifier",
+        "image": "assets/img/items/vulnerability-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19405045",
+        "variant": "Violent Lv.17",
+        "desc_th": "Mod อาวุธสาย The Bull's Eye ช่วยเพิ่มผลของ Vulnerability ที่มาร์กไว้ — ในคลิปแสดงแค่ชื่อและค่าย่อย <Violent> ไม่ได้เปิดรายละเอียดเอฟเฟกต์"
+      }
+    ],
+    "timestamp": 177
+  },
+  "armor": [
+    {
+      "slot": "Helmet",
+      "name": "Savior Helmet",
+      "image": "assets/img/items/savior-helmet.webp",
+      "wiki": "https://wikily.gg/once-human/items/21000905/",
+      "mod": {
+        "name": "Deviation Expert",
+        "image": "assets/img/items/deviation-expert.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19201124",
+        "variant": "Lunar Deviant Energy Lv.17",
+        "desc_th": "Range -25%, Fire Rate +10%, Status DMG +20% — ค่าย่อย Lunar: ยิ่ง HP ต่ำ Elemental DMG ยิ่งสูง สูงสุด +16%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Mask",
+      "name": "Treacherous Tides Mask",
+      "image": "",
+      "wiki": "https://wikily.gg/once-human/items/26003405",
+      "mod": {
+        "name": "Blaze Amplifier",
+        "image": "assets/img/items/blaze-amplifier.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19206115/",
+        "variant": "Burn (Flash) Lv.17",
+        "desc_th": "Burn ทุกสแตคให้ Psi Intensity DMG +3% — Flash Effect: Burn DMG +2% — ค่าย่อย <Burn>: Burn DMG +6%, Burn Trigger Time +15%, Blaze DMG +6%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Treacherous Tides",
+      "skin": "Starfall Down"
+    },
+    {
+      "slot": "Top",
+      "name": "Savior Top",
+      "image": "assets/img/items/savior-top.webp",
+      "wiki": "https://wikily.gg/once-human/items/22000905",
+      "mod": {
+        "name": "Rejuvenating",
+        "image": "assets/img/items/rejuvenating.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19202145",
+        "variant": "Lunar Deviant Energy Lv.17",
+        "desc_th": "เมื่อ Shield มากกว่า 30% ของ Max HP การฆ่าศัตรูฟื้น HP 20% ของ Max HP ส่วนเกินแปลงเป็น Shield นาน 20 วินาที (คูลดาวน์ 10 วินาที) — ค่าย่อย Lunar: ยิ่ง HP ต่ำ Elemental DMG ยิ่งสูง สูงสุด +16%"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Wolf Skin"
+    },
+    {
+      "slot": "Pants",
+      "name": "Treacherous Tides Pants",
+      "image": "assets/img/items/treacherous-tides-pants.webp",
+      "wiki": "https://wikily.gg/once-human/items/23003405",
+      "mod": {
+        "name": "Elemental Resonance",
+        "image": "assets/img/items/elemental-resonance.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500822",
+        "variant": "Aero Deviant Energy (Flash) Lv.17",
+        "desc_th": "ทุกครั้งที่สร้างดาเมจธาตุจากแม็กกาซีนก่อนหน้า แม็กกาซีนถัดไปได้ Elemental DMG +1% นาน 15 วินาทีหลังรีโหลด สูงสุด +24% — Flash Effect: Elemental DMG +2% — ค่าย่อย Aero: Status DMG +6% (+3% เมื่อยิงโดนกลางอากาศ), Elemental DMG +8% (+4% กลางอากาศ)"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Treacherous Tides",
+      "skin": "ไม่ระบุชื่อในเสียงพากย์ (ดูในคลิป)"
+    },
+    {
+      "slot": "Gloves",
+      "name": "BBQ Gloves",
+      "image": "assets/img/items/bbq-gloves.webp",
+      "wiki": "https://wikily.gg/once-human/items/25010505/",
+      "key": true,
+      "mod": {
+        "name": "Elemental Overload",
+        "image": "assets/img/items/elemental-overload.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19500648",
+        "variant": "Crescent Deviant Energy (Flash) Lv.17",
+        "desc_th": "Element DMG (Blaze, Frost, Shock, Blast) +18% (Flash Effect: Elemental DMG +2%) — ค่าย่อย Crescent: Elemental DMG +5% และเพิ่มอีก +8% ตาม Shield (ทำงานเมื่อ Shield 40%), Status DMG +4% เพิ่มตาม Shield สูงสุด +6%, ดาเมจทุกประเภท +7.5%, Max HP +2.4%"
+      },
+      "core_effect_th": "Key Gear: ความถี่ของ Burn เพิ่มขึ้นตามจำนวนสแตค Burn สูงสุด 100% (ยิ่งสแตคมาก Burn ยิ่งทำดาเมจถี่ขึ้น)",
+      "skin": "Lunar Rabbit Fur"
+    },
+    {
+      "slot": "Shoes",
+      "name": "Savior Shoes",
+      "image": "assets/img/items/savior-shoes.webp",
+      "wiki": "https://wikily.gg/once-human/items/24000905",
+      "mod": {
+        "name": "Rush Hour",
+        "image": "assets/img/items/rush-hour.webp",
+        "wiki": "https://wikily.gg/once-human/mods/19204135",
+        "variant": "Downstar Deviant Energy (Flash) Lv.17",
+        "desc_th": "ทุกๆ HP ที่เสียไป 10% ได้รับ Melee, Weapon และ Status DMG +4% — Flash Effect: Melee/Weapon/Status DMG +1.5% — ค่าย่อย Downstar: Elemental DMG +8% เพิ่มอีกสูงสุด +4% เมื่อศัตรูอยู่ต่ำกว่าเรา (สูงสุดที่ 5 เมตร)"
+      },
+      "core_effect_th": "ชิ้นส่วนเซ็ต Savior",
+      "skin": "Lunar Rabbit Fur"
+    }
+  ],
+  "armor_note_th": "อ่านจากหน้าจอช่วง PRO NEW LVL BUILD MODS (นาที 3:05–3:21) และ GEARS (นาที 3:41–3:57): Savior 3 ชิ้น (หมวก, เสื้อ, รองเท้า) + Treacherous Tides 2 ชิ้น (หน้ากาก, กางเกง) + Key Gear BBQ Gloves — ถ้ายังไม่มี Mod ชุดนี้ ดูหน้าบิลด์ New Player LVL Build Mods",
+  "armor_timestamp": 185,
+  "set_effects_th": {
+    "key_effect": "BBQ Gloves ทำให้ความถี่ของ Burn เพิ่มขึ้นตามจำนวนสแตค Burn บนเป้าหมาย สูงสุด 100% — เข้ากับ EBR-14 ที่ติด Burn ได้ง่าย (โอกาส 50% ต่อนัด) และ Flame Resonance ที่เพิ่มสแตค Burn สูงสุด ทำให้ Burn ทำดาเมจถี่ขึ้นมาก",
+    "set_bonus": [
+      "Savior 1: Medicine Cooldown Haste 0.2",
+      "Savior 2: ขณะมี Shield ได้ Weapon และ Status DMG +10%",
+      "Savior 3: ยิงโดนใช้ HP 8% ปัจจุบันสร้าง Shield 5% ของ Max HP นาน 30 วินาที (คูลดาวน์ 0.5 วินาที) เมื่อ Shield เกิน 40% ยิงโดนจะรีเฟรชโดยไม่เสีย HP และทุกครั้งที่เสีย HP ได้ Weapon และ Status DMG +5% ซ้อนได้ 4 สแตค นาน 12 วินาที",
+      "Treacherous Tides 1: Weapon DMG Reduction 10%",
+      "Treacherous Tides 2: เมื่อ HP ต่ำกว่า 70% ได้ Weapon และ Status DMG +12%"
+    ],
+    "playstyle": "หลักการ: ให้ Savior 3 ใช้ HP แลก Shield เพื่อกด HP ลงต่ำกว่า 70% (เปิด Treacherous Tides 2) และรักษา Shield ไว้สำหรับ Savior 2 กับค่าย่อย Crescent ค่าย่อย Lunar ยิ่งแรงเมื่อ HP ต่ำ, Rush Hour ให้ดาเมจตาม HP ที่เสีย ยิงให้เป้าติด Burn จนเต็มสแตคเพื่อให้เกิดวงไฟของ EBR-14 และให้ BBQ Gloves เร่งความถี่ Burn"
+  },
+  "deviation": {
+    "name": "Inky Lotus - Invincible Sun",
+    "image": "assets/img/items/inky-lotus-invincible-sun.webp",
+    "wiki": "https://wikily.gg/once-human/deviations/87000130/",
+    "desc_th": "Deviation สายต่อสู้ Invincible Sun (ร่างหน้าตา Inky Lotus) ระเบิดทุก 3 วินาที สร้างดาเมจ Blaze รอบตัว มีโอกาส 15% ติด Burn ทุกครั้งที่เป้าใกล้ๆ ติด Burn จะได้สแตค Burn เพิ่มดาเมจ 5% ต่อสแตค และเป้าที่โดนรับดาเมจ Blaze เพิ่มขึ้น (สูงสุด +35% ที่เลเวล 5) — ในคลิป: Skill Rating 5, Activity Rating 5 สกิล Coronal Ejection (Control) และ Falling Starcore (DMG) Trait: Power Rewind 2 (ฟื้น Deviant Power เร็วขึ้น 10%), Elemental DMG Bonus -3 (Elemental DMG Bonus +27% เมื่อเรียกใน Deviation: Survive, Capture, Preserve), Invincible Sun - Starfall Inversion (ซิงก์แล้ว Blaze Elemental DMG +5% เพิ่มขึ้น 50% ขณะลอยกลางอากาศ) และ Moonlight Assault (กลางคืนฟื้น Deviant Energy และ Mood เร็วขึ้น)",
+    "timestamp": 266
+  },
+  "cradle": {
+    "rows": [
+      {
+        "unlock_th": "",
+        "items": [
+          {
+            "name": "Light Weapon Mastery",
+            "image": "assets/img/items/cradle-light-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ปืนพก, ปืนกลเบา (LMG) หรืออาวุธระยะประชิด"
+          },
+          {
+            "name": "Heavy Weapon Mastery",
+            "image": "assets/img/items/cradle-heavy-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้ไรเฟิลจู่โจม, ลูกซอง หรืออาวุธหนัก"
+          },
+          {
+            "name": "Precision Weapon Mastery",
+            "image": "assets/img/items/cradle-precision-weapon-mastery.webp",
+            "wiki": "",
+            "desc_th": "ดาเมจ +15% เมื่อใช้สไนเปอร์, SMG หรือหน้าไม้",
+            "used": true
+          },
+          {
+            "name": "Resilience",
+            "image": "assets/img/items/cradle-resilience.webp",
+            "wiki": "",
+            "desc_th": "Shield รับดาเมจจากมอนสเตอร์ลดลง 30%",
+            "used": true
+          },
+          {
+            "name": "Rapid Aid",
+            "image": "assets/img/items/cradle-rapid-aid.webp",
+            "wiki": "",
+            "desc_th": "คูลดาวน์การใช้ยา -30% เมื่อ HP ต่ำกว่า 40% ใช้ยาเร็วขึ้น 30% และผลการฮีลของยา +15%"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 15 หรือ Scenario Phase 2",
+        "items": [
+          {
+            "name": "Tactical Combo",
+            "image": "assets/img/items/cradle-tactical-combo.webp",
+            "wiki": "",
+            "desc_th": "Weapon DMG +15% นาน 4 วินาที หลังสลับอาวุธหรือรีโหลด",
+            "used": true
+          },
+          {
+            "name": "Status Enhancement",
+            "image": "assets/img/items/cradle-status-enhancement.webp",
+            "wiki": "",
+            "desc_th": "Status DMG +15% นาน 3 วินาที หลังยิงโดน Weakspot",
+            "used": true
+          },
+          {
+            "name": "Deviant Energy Defense",
+            "image": "assets/img/items/cradle-deviant-energy-defense.webp",
+            "wiki": "",
+            "desc_th": "เรียกหรือถือ Deviation ได้ Shield ชั่วคราว 30% ของ Max HP นาน 30 วินาที ขณะมี Shield ได้ Weapon DMG Reduction และ Status DMG Reduction +10% (คูลดาวน์ 30 วินาที)",
+            "used": true
+          },
+          {
+            "name": "Energy Surge",
+            "image": "assets/img/items/cradle-energy-surge.webp",
+            "wiki": "",
+            "desc_th": "ช่วงกลางคืน (21:00–03:00) Deviation ฟื้น Deviant Power 1 หน่วยทุก 8 วินาที"
+          },
+          {
+            "name": "Shield Protection",
+            "image": "assets/img/items/cradle-shield-protection.webp",
+            "wiki": "",
+            "desc_th": "เมื่อ Shield มากกว่า 40% ของ Max HP ได้ Deviant DMG Reduction +10% และดาเมจต่อมอนสเตอร์ +10%",
+            "used": true
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 25 หรือ Scenario Phase 3",
+        "items": [
+          {
+            "name": "Deadly Combo",
+            "image": "assets/img/items/cradle-deadly-combo.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์เอฟเฟกต์กระสุน (Bounce และ Shrapnel) ดาเมจเอฟเฟกต์กระสุน +25% นาน 4 วินาที"
+          },
+          {
+            "name": "Elemental Sense",
+            "image": "assets/img/items/cradle-elemental-sense.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Elemental DMG ดาเมจของธาตุนั้น +25% นาน 4 วินาที",
+            "used": true
+          },
+          {
+            "name": "Steady Hand",
+            "image": "assets/img/items/cradle-steady-hand.webp",
+            "wiki": "",
+            "desc_th": "เมื่อมีบัฟ (เช่น Fortress Warfare, Fast Gunner) Weapon DMG +10% และ Weakspot DMG +25%"
+          },
+          {
+            "name": "Marked Strike",
+            "image": "assets/img/items/cradle-marked-strike.webp",
+            "wiki": "",
+            "desc_th": "Weakspot DMG +20% ต่อเป้าหมายที่ถูกมาร์กด้วย The Bull's Eye"
+          },
+          {
+            "name": "Robust",
+            "image": "assets/img/items/cradle-robust.webp",
+            "wiki": "",
+            "desc_th": "โจมตีเบา Melee DMG +5% โจมตีหนัก Melee DMG +10% แต่ละผลซ้อนได้สูงสุด 25% นาน 8 วินาที"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Extreme Freezing",
+            "image": "assets/img/items/cradle-extreme-freezing.webp",
+            "wiki": "",
+            "desc_th": "เมื่อสร้าง Frost Elemental DMG ได้ Frost Vortex DMG +2.5% และทำให้ Deviant ติด Slowdown 3% นาน 8 วินาที ซ้อนได้ 10 สแตค ครบแล้วแช่แข็งเป้าหมาย (1 ครั้งต่อเป้าหมาย)"
+          },
+          {
+            "name": "Blazing Detonation",
+            "image": "assets/img/items/cradle-blazing-detonation.webp",
+            "wiki": "",
+            "desc_th": "ทำให้ติด Burn ซ้ำบนเป้าที่ติด Burn อยู่แล้ว จะสร้าง Burn DMG ทันที 1 ครั้ง (คูลดาวน์ 3 วินาที) และได้ Burn DMG +25% นาน 10 วินาที",
+            "used": true
+          },
+          {
+            "name": "Invincible Strike",
+            "image": "assets/img/items/cradle-invincible-strike.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Weakspot DMG ได้ Shrapnel DMG +2.5% และ Shrapnel Crit DMG +3.5% นาน 6 วินาที ซ้อนได้ 10 สแตค ครบแล้วดาเมจ Shrapnel ที่ลดตามระยะ -50%"
+          },
+          {
+            "name": "Bounce Rampage",
+            "image": "assets/img/items/cradle-bounce-rampage.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Bounce ได้ Bounce DMG +5% นาน 15 วินาที ซ้อนได้ 5 สแตค"
+          },
+          {
+            "name": "Explosives Bonus",
+            "image": "assets/img/items/cradle-explosives-bonus.webp",
+            "wiki": "",
+            "desc_th": "หลังทริกเกอร์ Unstable Bomber ได้ Unstable Bomber DMG +5% นาน 8 วินาที ซ้อนได้สูงสุด 5 สแตค"
+          }
+        ]
+      },
+      {
+        "unlock_th": "ปลดล็อกที่ Lv. 35 หรือ Scenario Phase 4",
+        "items": [
+          {
+            "name": "Heavy Strike",
+            "image": "assets/img/items/cradle-heavy-strike.webp",
+            "wiki": "",
+            "desc_th": "ระยะ Fortress Warfare +50% หลังเปิดใช้ได้ Weapon DMG +25% นาน 8 วินาที (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Transient Impact",
+            "image": "assets/img/items/cradle-transient-impact.webp",
+            "wiki": "",
+            "desc_th": "สร้าง Power Surge DMG แล้วได้ Power Surge DMG +2.5% นาน 6 วินาที ซ้อนได้ 10 สแตค"
+          },
+          {
+            "name": "Bounty Hunter",
+            "image": "assets/img/items/cradle-bounty-hunter.webp",
+            "wiki": "",
+            "desc_th": "มาร์กเป้าหมายครั้งแรกได้ Attack +2% นาน 15 วินาที ซ้อนได้ 5 สแตค มาร์กซ้ำได้ Weapon DMG +3% นาน 10 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Fast Pursuit",
+            "image": "assets/img/items/cradle-fast-pursuit.webp",
+            "wiki": "",
+            "desc_th": "ทริกเกอร์ Fast Gunner แล้วสุ่มได้ Attack +3%, Crit Rate +3% หรือ Crit DMG +8% นาน 12 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          },
+          {
+            "name": "Brawl Boost",
+            "image": "assets/img/items/cradle-brawl-boost.webp",
+            "wiki": "",
+            "desc_th": "หลังสร้าง Melee DMG ได้ DMG Reduction +5% และ Movement Speed +5% นาน 6 วินาที ซ้อนได้ 5 สแตค (หายเมื่อสลับอาวุธ)"
+          }
+        ]
+      }
+    ],
+    "desc_th": "กรอบสีเหลือง = ช่องที่ผู้ทำคลิปใช้ช่วง CRADLE REVIEW (นาที 4:10–4:26) ชื่อที่คลิปเปิดให้อ่านคือ Precision Weapon Mastery, Shield Protection, Tactical Combo และ Blazing Detonation ช่องอื่นเทียบกับผังช่วง Max HP (ต่างกันที่ใช้ Tactical Combo แทน Light Weapon Mastery) ตัวเลขอาจต่างจากเวอร์ชันล่าสุดในเกม",
+    "timestamp": 250
+  },
+  "food": {
+    "items": [
+      {
+        "name": "Layered Galaxy",
+        "image": "assets/img/items/layered-galaxy.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110389",
+        "desc_th": "บัฟ Sweet Layers: Elemental DMG +41% ขณะลอยอยู่กลางอากาศ นาน 30 นาที (ผู้พากย์บอกชื่อ ไม่ได้เปิดหน้าต่างให้ดู)"
+      },
+      {
+        "name": "Whimsical Drink",
+        "image": "assets/img/items/whimsical-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110344",
+        "desc_th": "ในคลิปแสดงบัฟ Weapon Amplifier: Weapon DMG +16% นาน 1800 วินาที และผล Iceshake (ฟื้น Sanity) — ได้โบนัสจาก Stardust Fusion Stove, Iced Treat: Brain Freeze และ Chefosaurus"
+      },
+      {
+        "name": "Surprise Spring Roll",
+        "image": "",
+        "wiki": "",
+        "desc_th": "บัฟ Delicious Mix: Elemental DMG +6%–20% นาน 1800 วินาที ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 40% (ค่าจากหน้าจอในคลิป)"
+      },
+      {
+        "name": "Stardust Energy Drink",
+        "image": "assets/img/items/stardust-energy-drink.webp",
+        "wiki": "https://wikily.gg/once-human/items/30110301",
+        "desc_th": "บัฟ Skybound: กระโดดสองชั้นได้ นาน 30 นาที (ผู้พากย์บอกชื่อ ไม่ได้เปิดหน้าต่างให้ดู)"
+      }
+    ],
+    "desc_th": "ช่วง FOOD BUFF REVIEW (นาที 4:30–4:44) ผู้พากย์บอกว่าใช้ Layered Galaxy, Whimsical Drink, Surprise Spring Roll และ Stardust Energy Drink (อาหาร 2 + เครื่องดื่ม 2) ต้องเลือกสาย Chef เพื่อใช้บัฟอาหาร 4 อย่างพร้อมกัน Surprise Spring Roll ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 40% เข้ากับสาย Low HP",
+    "timestamp": 270
+  },
+  "hides": {
+    "items": [
+      {
+        "name": "Lunar Rabbit Fur",
+        "image": "assets/img/items/lunar-rabbit-fur.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310123/",
+        "desc_th": "ใส่ที่หมวก (DMG Reduction +7% ขณะลอยกลางอากาศ), ถุงมือ และรองเท้า (Jump Height +8%) ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%"
+      },
+      {
+        "name": "Lunar Wolf Skin",
+        "image": "assets/img/items/lunar-wolf-skin.webp",
+        "wiki": "https://wikily.gg/once-human/armor-crafting-materials/30310122/",
+        "desc_th": "ใส่ที่เสื้อ: Max Stamina +15 และความเร็วเคลื่อนที่ขณะยิงจากสะโพก/ขณะเล็ง +5% ผลเพิ่มเป็นสองเท่าเมื่อ HP ต่ำกว่า 30%"
+      },
+      {
+        "name": "Starfall Down",
+        "image": "",
+        "wiki": "",
+        "desc_th": "ใส่ที่หน้ากาก: Status DMG +15% ขณะลอยกลางอากาศ (ค่าจากหน้าจอในคลิป)"
+      }
+    ],
+    "desc_th": "ช่วง ANIMAL HIDES (นาที 3:57–4:10) หนังของกางเกงคลิปไม่ได้เปิดให้ดู",
+    "timestamp": 237
+  }
+}
